@@ -1,0 +1,330 @@
+The goal for this page is to completely document the packet protocol used in Artemis 2.0. This document is being built gradually as the protocol is discovered, and thus should not be considered complete or totally accurate. The documentation assumes that anything that we haven't discovered to have changed in Artemis 2.0 will be the same as in Artemis 1.7; thus, later discoveries as we explore the protocol may overturn these assumptions. Contributions are welcome.
+
+# Data Types
+The following is a complete list of the data types currently believed to exist:
+* byte
+* short (2 bytes)
+* char (2 bytes)
+* int (4 bytes)
+* float (4 bytes)
+* long (8 bytes)
+
+All multi-byte data types are little-endian (least-significant byte first).
+
+Strings are transmitted by first sending an int giving the length of the string in characters, then the characters themselves, then a null (``0x00``). The value transmitted for the string length includes the null. Since characters are two bytes each, the number of bytes to read after the string length is the number of characters times two.
+
+
+# Common Packet Structure
+All Artemis packets contain the following parts in order:
+
+## Header (int)
+The first four bytes constitute a header which identifies the packet as an Artemis packet. These four bytes should always be ``0xDEADBEEF``.
+
+## Packet length (int)
+Gives the total length of the packet in bytes.
+
+## Packet mode (int)
+Unsure what this is for at this time; referred to as packet mode in Artemis 1.7 API, with the only possible values being 1 and 2.
+
+## Unknown (int)
+The Artemis 1.7 API asserts that this int is always 0. It is unknown at this time what it's for.
+
+## Flags (int)
+This is a bit field, although it's not certain what exactly is stored here.
+
+## Packet type (int)
+This value identifies the type of this packet. Different packet types communicate different information in their payloads. The known packet types are documented and the details of their payloads are recorded later in this document.
+
+## Payload (variant)
+The remaining bytes in the packet contain the payload. Its format will vary depending on the packet type. See the packet type documentation below.
+
+
+# Packet Types
+The known packet types and their payload structures are listed below. The type names derived from API project class names. The value used to identify the packet type is given in hex after its name.
+
+TODO Document outgoing packets
+
+## AllShipSettingsPacket (``0xf754c8fe``, subtype ``0x0f``)
+Communicates the list of available player ships.
+
+### Message type (byte)
+As documented under GameMessagePacket. Always ``0x0f``.
+
+### Ships (variant)
+A list of the eight available player ships. Each ship is structured as follows:
+* Drive type (int): 0 = warp, 1 = jump
+* Ship type (int): 0 = light cruiser, 1 = scout, 2 = battleship, 3 = missile cruiser, 4 = dreadnought
+* Unknown (int): So far, the only value that has been observed here is 1
+* Name (string): Name of the ship
+
+
+## CommsIncomingPacket (``0xd672c35f``)
+Carries a single incoming message to display at the COMMS station.
+
+### Priority (int)
+Lower values indicate higher priority. The Artemis 1.7 API comments indicate that the values typically range between 3 and 8 inclusive.
+
+### Sender (string)
+The name of the entity (ship or station) that send the message.
+
+### Message (string)
+The contents of the incoming message. The carat symbol (``^``) in the message indicates a line break.
+
+
+## EngGridUpdatePacket (``0x077e9f3c``)
+Updates damage to the various system grids on the ship. Also believed to provide DAMCON team locations and status.
+
+TODO Document payload structure
+
+
+## IncomingAudioPacket (``0xae88e058``)
+Informs the client of incoming audio messages (used in custom scenarios).
+
+### ID (int)
+The audio message ID.
+
+### Audio Mode (int)
+There are two possible values: 1 = playing, 2 = incoming. "Incoming" means that COMMS is to be notified that an audio message is available. "Playing" is given in response to COMMS giving the instruction to play the message, and notifies that the message is now being played by the server.
+
+### Title (string, only for incoming mode)
+Title of the incoming message
+
+### File (string, only for incoming mode)
+The filename for the audio clip.
+
+
+## DestroyObjectPacket (``0xcc5a3e30``)
+Notifies the client that an object has been removed from play.
+
+TODO Document payload structure
+
+
+## EnemyUpdatePacket (``0x80803df9``, subtype ``0x04``)
+
+
+## EngPlayerUpdatePacket (``0x80803df9``, subtype ``0x03``)
+
+
+## GameMessagePacket (``0xf754c8fe``)
+A generic packet containing various types of status messages from the game. The API has several different packet classes for this type of packet; the one produced depends on the message type.
+
+### Message type (byte)
+Indicates what type of message this is. Known possible values and the corresponding packet type class in the API are:
+* ``0x00``: GameStartPacket
+* ``0x06``: GameMessagePacket (game over)
+* ``0x0a``: GameMessagePacket (text message)
+* ``0x0c``: JumpStatusPacket (jump beginning)
+* ``0x0d``: JumpStatusPacket (jump complete)
+* ``0x0f``: AllShipSettingsPacket
+
+The rest of the packet is handled depending on the message type. For those which are covered by GameMessagePacket, the format is detailed below. Otherwise, see the corresponding packet type class.
+
+### Message text (string)
+The message to display (on the main viewscreen?)
+
+
+## GameStartPacket (``0xf754c8fe``, subtype ``0x00``)
+Sent when the simulation starts.
+
+### Unknown (int)
+
+### Unknown (int)
+Speculated to be the starting offset value for ship IDs.
+
+
+## GenericMeshPacket (``0x80803df9``, subtype ``0x0e``?)
+
+
+## GenericUpdatePacket (``0x80803df9``, subtypes ``0x07``, ``0x08``, ``0x0a``-``0x0d``, ``0x0f``, ``0x0a``)
+
+
+## JumpStatusPacket (``0xf754c8fe``, subtypes ``0x0c`` and ``0x0d``)
+Notifies the client that a jump has started or completed.
+
+### Jump event type (byte)
+Indicates whether this is the start (``0x0c``) or end (``0x0d``) of the jump.
+
+
+## MainPlayerUpdatePacket (``0x80803df9``, subtype ``0x01``)
+Provides an update on the status of the player ship.
+
+### Object type (byte)
+As documented under Object status update packet. Always ``0x01``.
+
+### Target type (byte)
+
+### Target ID (int)
+
+### Bit field (5 bytes)
+This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. The bits are (from most to least significant):
+
+Byte 1:
+
+1. energy
+2. unknown (warp speed?)
+3. unknown
+4. turn rate
+5. top speed
+6. steering slider
+7. impulse slider
+8. unknown
+
+Byte 2:
+
+1. unused?
+2. unused?
+3. unused?
+4. unused?
+5. reverse
+6. scan progress
+7. scan object ID
+8. drive type
+
+Byte 3:
+
+1. captain target
+2. science target
+3. available coolant
+4. unknown
+5. main screen
+6. unknown
+7. red alert
+8. docking station
+
+Byte 4:
+
+1. aft shield max
+2. aft shield
+3. fore shield max
+4. fore shield
+5. ship name
+6. unknown
+7. velocity
+8. bearing
+
+Byte 5:
+
+1. unknown
+2. unknown
+3. Z position
+4. Y position
+5. X position
+6. hull ID?
+7. ship number
+8. shield state
+
+The remaining fields are only present if the corresponding bit in the bit field is set to 1.
+
+### Unknown (bit 1.8, int)
+
+### Impulse slider (bit 1.7, float)
+
+### Steering slider (bit 1.6, float)
+
+### Top speed (bit 1.5, float)
+
+### Turn rate (bit 1.4, float)
+
+### Unknown (bit 1.3, byte)
+
+### Unknown (warp speed?) (bit 1.2, byte)
+
+### Energy (bit 1.1, float)
+
+### Shield state (bit 5.8, short)
+
+### Ship number (bit 5.7, int)
+
+### Hull ID? (bit 5.6, int)
+
+### X position (bit 5.5, float)
+
+### Y position (bit 5.4, float)
+
+### Z position (bit 5.3, float)
+
+### Unknown (bit 5.2, int)
+
+### Unknown (bit 5.1, int)
+
+### Bearing (bit 4.8, float)
+
+### Velocity (bit 4.7, float)
+
+### Unknown (bit 4.6, short)
+
+### Ship name (bit 4.5, string)
+
+### Fore shields (bit 4.4, float)
+
+### Fore shields max (bit 4.3, float)
+
+### Aft shields (bit 4.2, float)
+
+### Aft shields max (bit 4.1, float)
+
+### Docking station (bit 3.8, int)
+
+### Red alert (bit 3.7, byte)
+
+### Unknown (bit 3.6, int)
+
+### Main screen (bit 3.5, byte)
+
+### Unknown (bit 3.4, byte)
+
+### Available coolant (bit 3.3, byte)
+
+### Science target (bit 3.2, int)
+
+### Captain target (bit 3.1, int)
+
+### Drive type (bit 2.8, byte)
+
+### Scanning ID (bit 2.7, int)
+
+### Scan progress (bit 2.6, float)
+
+### Reverse (bit 2.5, byte)
+
+## Object status update packet (``0x80803df9``)
+Provides an update on the status of some object in the game world. Note that there is no generic class for this packet; there are instead multiple packet classes for its various subtypes.
+
+### Object type (byte)
+Indicates type of object is being reported on by this packet. Known possible values and the corresponding packet type class in the API are:
+* ``0x00``: unknown
+* ``0x01``: MainPlayerUpdatePacket
+* ``0x02``: WeapPlayerUpdatePacket
+* ``0x03``: EngPlayerUpdatePacket
+* ``0x04``: EnemyUpdatePacket
+* ``0x05``: StationPacket? (was OtherShipUpdatePacket in Artemis 1.7)
+* ``0x06``: OtherShipUpdatePacket? (was StationPacket in Artemis 1.7)
+* ``0x07``: GenericUpdatePacket (mine)
+* ``0x08``: GenericUpdatePacket (anomaly?)
+* ``0x09``: unused?
+* ``0x0a``: GenericUpdatePacket (nebula)
+* ``0x0b``: GenericUpdatePacket (torpedo)
+* ``0x0c``: GenericUpdatePacket (black hole)
+* ``0x0d``: GenericUpdatePacket (asteroid)
+* ``0x0e``: GenericMeshPacket? (unsure what this is for)
+* ``0x0f``: GenericUpdatePacket (monster?)
+* ``0x10``: GenericUpdatePacket (whale?)
+
+
+## OtherShipUpdatePacket (``0x80803df9``, subtype ``0x06``?)
+
+
+## StationPacket (``0x80803df9``, subtype ``0x05``?)
+
+
+## StationStatusPacket (``0x19c6e2d4``)
+Indicates that a change has occurred in which bridge stations are available. This only applies to HELM, SCI, and ENG, where only one client may occupy that station. (Artemis permits multiple clients at the other stations.)
+
+TODO Document payload structure
+
+
+## WeapPlayerUpdatePacket (``0x80803df9``, subtype ``0x02``)
+
+
+### Object type (byte)
+As documented under Object status update packet. Always ``0x01``.
