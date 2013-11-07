@@ -4,7 +4,7 @@ The goal for this page is to completely document the packet protocol used in Art
 The following is a complete list of the data types currently believed to exist:
 * byte
 * short (2 bytes)
-* char (2 bytes)
+* char (2 bytes, UTF-16)
 * int (4 bytes)
 * float (4 bytes)
 * long (8 bytes)
