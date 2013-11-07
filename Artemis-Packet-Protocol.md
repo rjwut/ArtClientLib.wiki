@@ -136,6 +136,7 @@ Byte 2:
 8. Y position
 
 Byte 3:
+
 1. unknown (elite abilities?)
 2. unknown (elite?)
 3. unknown
@@ -146,6 +147,7 @@ Byte 3:
 8. fore shield
 
 Byte 4:
+
 1. unknown
 2. unknown
 3. unknown
@@ -156,6 +158,7 @@ Byte 4:
 8. scanned?
 
 Byte 5:
+
 1. unknown
 2. Shield frequency E
 3. Shield frequency D
