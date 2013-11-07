@@ -1,4 +1,4 @@
-The goal for this page is to completely document the packet protocol used in Artemis 2.0. This document is being built gradually as the protocol is discovered, and thus should not be considered complete or totally accurate. The documentation assumes that anything that we haven't discovered to have changed in Artemis 2.0 will be the same as in Artemis 1.7; thus, later discoveries as we explore the protocol may overturn these assumptions. Contributions are welcome.
+The goal for this page is to completely document the packet protocol used in Artemis 2.0. This document is being built gradually as the protocol is discovered, and thus should not be considered complete or totally accurate. The documentation assumes that anything that we haven't discovered to have changed in Artemis 2.0 will be the same as in Artemis 1.7; thus, later discoveries as we explore the protocol may overturn these assumptions. By convention, hexadecimal numbers are prefixed with ``0x`` to disambiguate them from decimal values. Contributions to this documentation are welcome.
 
 # Data Types
 The following is a complete list of the data types currently believed to exist:
@@ -14,8 +14,28 @@ All multi-byte data types are little-endian (least-significant byte first).
 Strings are transmitted by first sending an int giving the length of the string in characters, then the characters themselves, then a null (``0x00``). The value transmitted for the string length includes the null. Since characters are two bytes each, the number of bytes to read after the string length is the number of characters times two.
 
 
+# Object types
+When a packet needs to refer to a type of object in Artemis, it uses the following codes stored as a byte:
+* ``0x00``: unknown
+* ``0x01``: player ship
+* ``0x02``: weapons bridge station
+* ``0x03``: engineering bridge station
+* ``0x04``: enemy ship
+* ``0x05``: space station? (was civilian ship in Artemis 1.7)
+* ``0x06``: civilian ship? (was space station in Artemis 1.7)
+* ``0x07``: mine
+* ``0x08``: anomaly?
+* ``0x09``: unused?
+* ``0x0a``: nebula
+* ``0x0b``: torpedo
+* ``0x0c``: black hole
+* ``0x0d``: asteroid
+* ``0x0e``: generic mesh? (unsure what this is for)
+* ``0x0f``: monster?
+* ``0x10``: whale?
+
 # Common Packet Structure
-All Artemis packets contain the following parts in order:
+Artemis packets contain the following parts in order:
 
 ## Header (int)
 The first four bytes constitute a header which identifies the packet as an Artemis packet. These four bytes should always be ``0xDEADBEEF``.
@@ -30,12 +50,12 @@ Unsure what this is for at this time; referred to as packet mode in Artemis 1.7 
 The Artemis 1.7 API asserts that this int is always 0. It is unknown at this time what it's for.
 
 ## Flags (int)
-This is a bit field, although it's not certain what exactly is stored here.
+This is supposedly a bit field, although it's not certain what exactly is stored here.
 
 ## Packet type (int)
 This value identifies the type of this packet. Different packet types communicate different information in their payloads. The known packet types are documented and the details of their payloads are recorded later in this document.
 
-## Payload (variant)
+## Payload (compound)
 The remaining bytes in the packet contain the payload. Its format will vary depending on the packet type. See the packet type documentation below.
 
 
@@ -50,11 +70,11 @@ Communicates the list of available player ships.
 ### Message type (byte)
 As documented under GameMessagePacket. Always ``0x0f``.
 
-### Ships (variant)
+### Ships (array)
 A list of the eight available player ships. Each ship is structured as follows:
 * Drive type (int): 0 = warp, 1 = jump
 * Ship type (int): 0 = light cruiser, 1 = scout, 2 = battleship, 3 = missile cruiser, 4 = dreadnought
-* Unknown (int): So far, the only value that has been observed here is 1
+* Unknown (int): So far, the only value that has been observed here is 1. This field is new as of Artemis 2.0.
 * Name (string): Name of the ship
 
 
@@ -71,10 +91,189 @@ The name of the entity (ship or station) that send the message.
 The contents of the incoming message. The carat symbol (``^``) in the message indicates a line break.
 
 
-## EngGridUpdatePacket (``0x077e9f3c``)
-Updates damage to the various system grids on the ship. Also believed to provide DAMCON team locations and status.
+## DestroyObjectPacket (``0xcc5a3e30``)
+Notifies the client that an object has been removed from play.
 
-TODO Document payload structure
+### Target type (byte)
+Indicates the type of object being destroyed (see the "Object types" section above).
+
+### Target ID (int)
+ID of the object being destroyed.
+
+
+## EnemyUpdatePacket (``0x80803df9``, subtype ``0x04``)
+Provides updates on enemy status.
+
+### Object type (byte)
+As documented under Object status update packet. Always ``0x04``.
+
+### Object ID (int)
+A unique identifier assigned to the player object.
+
+### Bit field (5 bytes)
+This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. The bits are (from most to least significant):
+
+Byte 1:
+
+1. X position
+2. Hull ID
+3. Fleet?
+4. unknown
+5. unknown
+6. unknown
+7. unknown
+8. Name
+
+Byte 2:
+
+1. unknown
+2. unknown
+3. Velocity
+4. Bearing
+5. Steering?
+6. unknown
+7. Z position
+8. Y position
+
+Byte 3:
+1. unknown (elite abilities?)
+2. unknown (elite?)
+3. unknown
+4. unknown
+5. aft shield max
+6. aft shield
+7. fore shield max
+8. fore shield
+
+Byte 4:
+1. unknown
+2. unknown
+3. unknown
+4. unknown
+5. unknown
+6. unknown
+7. unknown
+8. scanned?
+
+Byte 5:
+1. unknown
+2. Shield frequency E
+3. Shield frequency D
+4. Shield frequency C
+5. Shield frequency B
+6. Shield frequency A
+7. unknown
+8. unknown
+
+### Unknown (byte)
+
+The remaining fields are only present if the corresponding bit in the bit field is set to 1.
+
+### Name (bit 1.8, string)
+Name assigned to the enemy vessel
+
+### Unknown (bit 1.7, int)
+
+### Unknown (bit 1.6, int)
+
+### Unknown (bit 1.5, float)
+
+### Unknown (bit 1.4, float)
+
+### Fleet? (bit 1.3, int)
+
+### Hull ID (bit 1.2, int)
+
+### X position (bit 1.1, float)
+
+### Y position (bit 2.8, float)
+
+### Z position (bit 2.7, float)
+
+### Unknown (bit 2.6, float)
+
+### Steering? (bit 2.5, float)
+
+### Bearing (bit 2.4, float)
+
+### Velocity (bit 2.3, float)
+
+### Unknown (bit 2.2, byte)
+
+### Unknown (bit 2.1, short)
+
+### Fore shields (bit 3.8, float)
+
+### Fore shields max (bit 3.7, float)
+
+### Aft shields (bit 3.6, float)
+
+### Aft shields max (bit 3.5, float)
+
+### Unknown (bit 3.4, short)
+
+### Unknown (bit 3.3, byte)
+
+### Elite? (bit 3.2, int)
+
+### Elite abilities? (bit 3.1, int)
+
+### Scanned? (bit 4.8, byte)
+
+### Unknown (bit 4.7, short)
+
+### Unknown (bit 4.6, int)
+
+### Unknown (bit 4.5, int)
+
+### Unknown (bit 4.4, int)
+
+### Unknown (bit 4.3, int)
+
+### Unknown (bit 4.2, int)
+
+### Unknown (bit 4.1, int)
+
+### Unknown (bit 5.8, int)
+
+### Unknown (bit 5.7, int)
+
+### Shield frequency A (bit 5.6, float)
+
+### Shield frequency B (bit 5.5, float)
+
+### Shield frequency C (bit 5.4, float)
+
+### Shield frequency D (bit 5.3, float)
+
+### Shield frequency E (bit 5.2, float)
+
+### Unknown (bit 5.1, unknown)
+
+
+## EngGridUpdatePacket (``0x077e9f3c``)
+Updates damage to the various system grids on the ship and DAMCON team locations and status.
+
+### System grid status (array)
+This contains a list of system nodes, terminated with ``0xff``. Each system node is formatted as follows:
+
+1. X coordinate (byte)
+2. Y coordinate (byte)
+3. Z coordinate (byte)
+4. Damage (float)
+
+### DAMCON team status (array)
+This contains a list of DAMCON teams, terminated with ``0xfe``. Each DAMCON team is formatted as follows:
+
+1. Team number (byte, this value minus ``0x0a``)
+2. Goal X coordinate (int)
+3. Current X coordinate (int)
+4. Goal Y coordinate (int)
+5. Current Y coordinate (int)
+6. Goal Z coordinate (int)
+7. Current Z coordinate (int)
+8. Progress (float)
+9. Number of team members (int)
 
 
 ## IncomingAudioPacket (``0xae88e058``)
@@ -91,15 +290,6 @@ Title of the incoming message
 
 ### File (string, only for incoming mode)
 The filename for the audio clip.
-
-
-## DestroyObjectPacket (``0xcc5a3e30``)
-Notifies the client that an object has been removed from play.
-
-TODO Document payload structure
-
-
-## EnemyUpdatePacket (``0x80803df9``, subtype ``0x04``)
 
 
 ## EngPlayerUpdatePacket (``0x80803df9``, subtype ``0x03``)
@@ -151,9 +341,8 @@ Provides an update on the status of the player ship.
 ### Object type (byte)
 As documented under Object status update packet. Always ``0x01``.
 
-### Target type (byte)
-
-### Target ID (int)
+### Object ID (int)
+A unique identifier assigned to the player object.
 
 ### Bit field (5 bytes)
 This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. The bits are (from most to least significant):
@@ -291,24 +480,25 @@ The remaining fields are only present if the corresponding bit in the bit field 
 Provides an update on the status of some object in the game world. Note that there is no generic class for this packet; there are instead multiple packet classes for its various subtypes.
 
 ### Object type (byte)
-Indicates type of object is being reported on by this packet. Known possible values and the corresponding packet type class in the API are:
-* ``0x00``: unknown
+Indicates type of object is being reported on by this packet (see "Object types" section above). The list below gives the corresponding packet type class in the API for each type; refer to that class to find out what data is stored in the rest of the packet:
+
+* ``0x00``: none
 * ``0x01``: MainPlayerUpdatePacket
 * ``0x02``: WeapPlayerUpdatePacket
 * ``0x03``: EngPlayerUpdatePacket
 * ``0x04``: EnemyUpdatePacket
 * ``0x05``: StationPacket? (was OtherShipUpdatePacket in Artemis 1.7)
 * ``0x06``: OtherShipUpdatePacket? (was StationPacket in Artemis 1.7)
-* ``0x07``: GenericUpdatePacket (mine)
-* ``0x08``: GenericUpdatePacket (anomaly?)
+* ``0x07``: GenericUpdatePacket
+* ``0x08``: GenericUpdatePacket
 * ``0x09``: unused?
-* ``0x0a``: GenericUpdatePacket (nebula)
-* ``0x0b``: GenericUpdatePacket (torpedo)
-* ``0x0c``: GenericUpdatePacket (black hole)
-* ``0x0d``: GenericUpdatePacket (asteroid)
-* ``0x0e``: GenericMeshPacket? (unsure what this is for)
-* ``0x0f``: GenericUpdatePacket (monster?)
-* ``0x10``: GenericUpdatePacket (whale?)
+* ``0x0a``: GenericUpdatePacket
+* ``0x0b``: GenericUpdatePacket
+* ``0x0c``: GenericUpdatePacket
+* ``0x0d``: GenericUpdatePacket
+* ``0x0e``: GenericMeshPacket?
+* ``0x0f``: GenericUpdatePacket
+* ``0x10``: GenericUpdatePacket
 
 
 ## OtherShipUpdatePacket (``0x80803df9``, subtype ``0x06``?)
