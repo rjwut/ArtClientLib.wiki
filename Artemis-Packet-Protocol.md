@@ -312,7 +312,7 @@ Indicates what type of message this is. Known possible values and the correspond
 
 The rest of the packet is handled depending on the message type. For those which are covered by GameMessagePacket, the format is detailed below. Otherwise, see the corresponding packet type class.
 
-### Message text (string)
+### Message text (string, only for message type ``0x0a``)
 The message to display (on the main viewscreen?)
 
 
