@@ -279,6 +279,40 @@ This contains a list of DAMCON teams, terminated with ``0xfe``. Each DAMCON team
 9. Number of team members (int)
 
 
+## EngPlayerUpdatePacket (``0x80803df9``, subtype ``0x03``)
+Engineering-related player status updates.
+
+### Object type (byte)
+As documented under Object status update packet. Always ``0x03``.
+
+### Object ID (byte)
+A unique identifier assigned to this object.
+
+### Bit field (4 bytes)
+This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. Each byte represents a particular category, and each bit represents a system within that category:
+
+Bytes:
+
+1. Heat (float)
+2. Energy allocation (float)
+3. Coolant (byte)
+4. unknown, probably unused
+
+Bits:
+
+1. Aft shields
+2. Fore shields
+3. Warp/jump drive
+4. Impulse drive
+5. Maneuvering
+6. Sensors
+7. Torpedoes
+8. Beams
+
+### Values (two-dimensional array)
+The protocol iterates over the categories, then the systems in each category from least to most significant bit (i.e., starting with beams and ending with aft shields). If the corresponding bit in the bit field for the category/system combination is set to 1, the value for that system is read off the packet. Otherwise, it is skipped.
+
+
 ## IncomingAudioPacket (``0xae88e058``)
 Informs the client of incoming audio messages (used in custom scenarios).
 
@@ -293,9 +327,6 @@ Title of the incoming message
 
 ### File (string, only for incoming mode)
 The filename for the audio clip.
-
-
-## EngPlayerUpdatePacket (``0x80803df9``, subtype ``0x03``)
 
 
 ## GameMessagePacket (``0xf754c8fe``)
@@ -326,9 +357,140 @@ Speculated to be the starting offset value for ship IDs.
 
 
 ## GenericMeshPacket (``0x80803df9``, subtype ``0x0e``?)
+This packet appears to contain an array of objects in 3-dimensional space, but what exactly they are used for is unknown at this time. Be warned, the API code for Artemis 1.7 for this packet class was full of comments containing "Huh?", "WTF?" and question marks.
+
+### Object type (byte)
+
+As documented under Object status update packet. Always ``0x01``.
+
+### Object ID (int)
+
+A unique identifier assigned to this object.
+
+### Bit field (4 bytes)
+
+This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. The bits are (from most to least significant):
+
+Byte 1:
+
+1. unknown
+2. unknown
+3. unknown
+4. unknown
+5. unknown
+6. Z position
+7. Y position
+8. X position
+
+Byte 2:
+
+1. unknown
+2. unknown
+3. unknown
+4. Mesh
+5. unused?
+6. Name
+7. unknown
+8. unknown
+
+Byte 3:
+
+1. unknown
+2. unknown
+3. unknown
+4. Aft shields
+5. Fore shields
+6. unused?
+7. unused?
+8. Color
+
+Byte 4:
+
+1. unused?
+2. unused?
+3. unused?
+4. unused?
+5. unused?
+6. unused?
+7. unknown
+8. unknown
+
+### Mesh array
+This array is terminated by a null (``0x00``) or the end of the packet. For each iteration, the following fields are read in order if their corresponding bit in the bit field is 1:
+
+* X position (bit 1.8, float)
+* Y position (bit 1.7, float)
+* Z position (bit 1.6, float)
+* Unknown (bit 1.5, int)
+* Unknown (bit 1.4, int)
+* Unknown (bit 1.3, long)
+* Unknown (bit 1.2, int)
+* Unknown (bit 1.1, int)
+* Unknown (bit 2.8, int)
+* Unknown (bit 2.7, long)
+* Name (bit 2.6, string)
+* Mesh name (bit 2.4, string)
+* Texture name (bit 2.4, string, note that this uses the same bit as mesh name)
+* Unknown (bit 2.3, int)
+* Unknown (bit 2.2, short)
+* Unknown (bit 2.1, byte)
+* Red color channel (bit 3.8, float)
+* Green color channel (bit 3.8, float)
+* Blue color channel (bit 3.8, float)
+* Fore shields (bit 3.5, float)
+* Aft shields (bit 3.4, float)
+* Unknown (bit 3.3, byte)
+* Unknown (bit 3.2, int)
+* Unknown (bit 3.1, int)
+* Unknown (bit 4.8, int)
+* Unknown (bit 4.7, int)
 
 
-## GenericUpdatePacket (``0x80803df9``, subtypes ``0x07``, ``0x08``, ``0x0a``-``0x0d``, ``0x0f``, ``0x0a``)
+## GenericUpdatePacket (``0x80803df9``, subtypes ``0x07``, ``0x08``, ``0x0a``-``0x0d``, ``0x0f``)
+This packet updates the status of miscellaneous objects (mines, anomalies, nebulae, torpedoes, black holes, asteroids, and monsters). Note that this packet class is also used in the API for space whales, but as they are stored quite differently from other object types and should probably be broken off into a separate packet class, I have documented their packet format separately.
+
+### Object type (byte)
+
+As documented under Object status update packet. (See the list of object type values in the "Object types" section above.)
+
+Object ID (int)
+
+A unique identifier assigned to this object.
+
+Bit field (byte)
+
+This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. The bits are (from most to least significant):
+
+1. unknown (torpedo?)
+2. unknown (torpedo?)
+3. unknown
+4. unknown
+5. Name
+6. Z position
+7. Y position
+8. X position
+
+### Unknown (byte)
+
+### X position (bit 8, float)
+
+### Y position (bit 7, float)
+
+### Z position (bit 6, float)
+
+### Name (bit 5, string) (anomalies, black holes and monsters only)
+
+### Unknown (bit 5, int) (mines, nebulae, torpedoes, and asteroids only)
+
+### Unknown (bit 4, int)
+
+### Unknown (bit 3, int)
+
+### Unknown (bit 2, int)
+Appears to relate to torpedoes.
+
+### Unknown (bit 1, int)
+Appears to relate to torpedoes.
 
 
 ## JumpStatusPacket (``0xf754c8fe``, subtypes ``0x0c`` and ``0x0d``)
@@ -518,6 +680,71 @@ TODO Document payload structure
 
 ## WeapPlayerUpdatePacket (``0x80803df9``, subtype ``0x02``)
 
+### Object type (byte)
+As documented under Object status update packet. Always ``0x02``.
+
+TODO Document remaining packet structure
+
+
+## Whale update packet (``0x80803df9``, subtype ``0x10``?)
+Provides status updates for space whales. Note that currently, the API uses the GenericUpdatePacket class to parse this data, but whales are different enough from other generic objects that they should really have their own class.
 
 ### Object type (byte)
-As documented under Object status update packet. Always ``0x01``.
+
+As documented under Object status update packet. Always ``0x10``.
+
+Object ID (int)
+
+A unique identifier assigned to this whale.
+
+Bit field (2 bytes)
+
+This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. The bits are (from most to least significant):
+
+Byte 1:
+
+1. unused?
+2. unused?
+3. unused?
+4. unknown
+5. unknown
+6. unknown
+7. unknown
+8. Bearing
+
+Byte 2:
+
+1. unknown
+2. unknown
+3. Z position
+4. Y position
+5. X position
+6. unknown
+7. unknown
+8. Name
+
+### Name (bit 2.8, string)
+
+### Unknown (bit 2.7, int)
+
+### Unknown (bit 2.6, int)
+
+### X position (bit 2.5, float)
+
+### Y position (bit 2.4, float)
+
+### Z position (bit 2.3, float)
+
+### Unknown (bit 2.2, int)
+
+### Unknown (bit 2.1, int)
+
+### Bearing (bit 1.8, float)
+
+### Unknown (bit 1.7, int)
+
+### Unknown (bit 1.6, int)
+
+### Unknown (bit 1.5, int)
+
+### Unknown (bit 1.4, int)
