@@ -16,7 +16,7 @@ The Artemis 1.7 API asserts that this int is always 0. It is unknown at this tim
 This is supposedly a bit field, although it's not certain what exactly is stored here.
 
 ## Packet type (int)
-This value identifies the type of this packet. Different packet types communicate different information in their payloads. The known packet types are documented and the details of their payloads are recorded later in this document.
+This value identifies the type of this packet. Different packet types communicate different information in their payloads. See: [[Packet Types|Artemis Packet Protocol: Packet Types]]
 
 ## Payload (compound)
-The remaining bytes in the packet contain the payload. Its format will vary depending on the [[packet type|Artemis Packet Protocol: Common Packet Structure]].
+The remaining bytes in the packet contain the payload. Its format will vary depending on the [[packet type|Artemis Packet Protocol: Packet Types]].
