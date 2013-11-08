@@ -3,6 +3,9 @@ _Packet type:_ ``0xf754c8fe``, _message type:_ ``0x00``
 Sent when the simulation starts.
 
 # Payload
+## Message type (byte)
+Always ``0x00`` for this packet class.
+
 ## Unknown (int)
 
 ## Unknown (int)
