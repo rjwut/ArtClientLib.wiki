@@ -1,0 +1,34 @@
+_Packet type:_ ``0x80803df9``, _subtype:_ ``0x03``
+
+Engineering-related player status updates.
+
+# Payload
+## Object type (byte)
+As documented under Object status update packet. Always ``0x03``.
+
+## Object ID (byte)
+A unique identifier assigned to this object.
+
+## Bit field (4 bytes)
+This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. Each byte represents a particular category, and each bit represents a system within that category:
+
+Bytes:
+
+1. Heat (float values)
+2. Energy allocation (float values)
+3. Coolant (byte values)
+4. unused?
+
+Bits:
+
+1. Aft shields
+2. Fore shields
+3. Warp/jump drive
+4. Impulse drive
+5. Maneuvering
+6. Sensors
+7. Torpedoes
+8. Beams
+
+## Values (two-dimensional array)
+The protocol iterates over the categories, then the systems in each category from least to most significant bit (i.e., starting with beams and ending with aft shields). If the corresponding bit in the bit field for the category/system combination is set to 1, the value for that system is read off the packet. Otherwise, it is skipped.
