@@ -4,7 +4,7 @@ Engineering-related player status updates.
 
 # Payload
 ## Object type (byte)
-As documented under Object status update packet. Always ``0x03``.
+Always ``0x03`` (engineering bridge station).
 
 ## Object ID (byte)
 A unique identifier assigned to this object.
