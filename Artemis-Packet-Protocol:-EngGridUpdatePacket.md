@@ -1,4 +1,5 @@
-_Packet type:_ (``0x077e9f3c``)
+_Packet type:_ ``0x077e9f3c``
+
 Updates damage to the various system grids on the ship and DAMCON team locations and status.
 
 # Payload
