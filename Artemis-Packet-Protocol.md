@@ -453,11 +453,11 @@ This packet updates the status of miscellaneous objects (mines, anomalies, nebul
 
 As documented under Object status update packet. (See the list of object type values in the "Object types" section above.)
 
-Object ID (int)
+### Object ID (int)
 
 A unique identifier assigned to this object.
 
-Bit field (byte)
+### Bit field (byte)
 
 This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. The bits are (from most to least significant):
 
@@ -640,6 +640,7 @@ The remaining fields are only present if the corresponding bit in the bit field 
 ### Scan progress (bit 2.6, float)
 
 ### Reverse (bit 2.5, byte)
+
 
 ## Object status update packet (``0x80803df9``)
 Provides an update on the status of some object in the game world. Note that there is no generic class for this packet; there are instead multiple packet classes for its various subtypes.
