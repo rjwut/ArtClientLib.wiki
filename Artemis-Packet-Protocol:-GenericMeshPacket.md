@@ -5,7 +5,7 @@ This packet appears to contain an array of objects in 3-dimensional space, but w
 # Payload
 ## Object type (byte)
 
-As documented under Object status update packet. Always ``0x01``.
+Always ``0x0e`` (generic mesh?).
 
 ## Object ID (int)
 
