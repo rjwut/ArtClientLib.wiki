@@ -4,7 +4,7 @@ Provides updates on enemy status.
 
 # Protocol
 ## Object type (byte)
-As documented under Object status update packet. Always ``0x04``.
+Always ``0x04`` (enemy ship).
 
 ## Object ID (int)
 A unique identifier assigned to the player object.
