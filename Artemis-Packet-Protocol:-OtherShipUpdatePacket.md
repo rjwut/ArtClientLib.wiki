@@ -1,6 +1,6 @@
 _Packet type:_ ``0x80803df9``, _subtype:_ ``0x06``?
 
-Provides an update on the status of a civilian ship.
+Provides an update on the status of civilian ships. Note: Currently, the Artemis 1.7 API code indicates that this packet can contain updates for multiple civilian ships, yet provides only one object ID. This cannot be right; either the object ID is actually encoded in one of the unknown fields for each ship, or this packet can only contain data for one ship.
 
 # Payload
 
