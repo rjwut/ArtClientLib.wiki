@@ -5,10 +5,6 @@ The known packet types and their payload structures are listed below. The type n
 * [[CommsOutgoingPacket|Artemis Packet Protocol: CommsOutgoingPacket]] (``0x574c4c4b``) [out]
 * [[DestroyObjectPacket|Artemis Packet Protocol: DestroyObjectPacket]] (``0xcc5a3e30``) [in]
 * [[EngGridUpdatePacket|Artemis Packet Protocol: EngGridUpdatePacket]] (``0x077e9f3c``) [in]
-* [[EngSetEnergyPacket|Artemis Packet Protocol: EngSetEnergyPacket]] (``0x0351a5ac``) [out]
-* [[HelmJumpPacket|Artemis Packet Protocol: HelmJumpPacket]] (``0x0351a5ac``) [out]
-* [[HelmSetImpulsePacket|Artemis Packet Protocol: HelmSetImpulsePacket]] (``0x0351a5ac``) [out]
-* [[HelmSetSteeringPacket|Artemis Packet Protocol: HelmSetSteeringPacket]] (``0x0351a5ac``) [out]
 * [[IncomingAudioPacket|Artemis Packet Protocol: IncomingAudioPacket]] (``0xae88e058``) [in]
 * Game message packet (``0xf754c8fe``) [in]
 * ... [[AllShipSettingsPacket|Artemis Packet Protocol: AllShipSettingsPacket]] (subtype ``0x0f``)
@@ -50,4 +46,9 @@ The known packet types and their payload structures are listed below. The type n
 * ... [[EngSendDamconPacket|Artemis Packet Protocol: EngSendDamconPacket]] (subtype ``0x04``)
 * ... [[EngSetCoolantPacket|Artemis Packet Protocol: EngSetCoolantPacket]] (subtype ``0x00``)
 * ... [[LoadTubePacket|Artemis Packet Protocol: LoadTubePacket]] (subtype ``0x02``)
+* Ship action packet 3 (``0x0351a5ac``) [out]
+* ... [[EngSetEnergyPacket|Artemis Packet Protocol: EngSetEnergyPacket]] (subtype ``0x03``)
+* ... [[HelmJumpPacket|Artemis Packet Protocol: HelmJumpPacket]] (subtype ``0x04``)
+* ... [[HelmSetImpulsePacket|Artemis Packet Protocol: HelmSetImpulsePacket]] (subtype ``0x00``)
+* ... [[HelmSetSteeringPacket|Artemis Packet Protocol: HelmSetSteeringPacket]] (subtype ``0x01``)
 * [[StationStatusPacket|Artemis Packet Protocol: StationStatusPacket]] (``0x19c6e2d4``) [in]
