@@ -1,4 +1,4 @@
-The known packet types and their payload structures are listed below. The type names derived from API project class names. The value used to identify the packet type is given in hex after its name, followed by the direction the packet travels (in = server to client, out = client to server).
+The known packet types are listed below. The type names derived from API project class names. The value used to identify the packet type is given in hex after its name, followed by the direction the packet travels (in = server to client, out = client to server).
 
 * [[AudioCommandPacket|Artemis Packet Protocol: AudioCommandPacket]] (``0x6aadc57f``) [out]
 * [[CommsIncomingPacket|Artemis Packet Protocol: CommsIncomingPacket]] (``0xd672c35f``) [in]
