@@ -1,17 +1,21 @@
-The known packet types and their payload structures are listed below. The type names derived from API project class names. The value used to identify the packet type is given in hex after its name.
+The known packet types and their payload structures are listed below. The type names derived from API project class names. The value used to identify the packet type is given in hex after its name, followed by the direction the packet travels (in = server to client, out = client to server).
 
-TODO Document outgoing packets
-
-* [[CommsIncomingPacket|Artemis Packet Protocol: CommsIncomingPacket]] (``0xd672c35f``)
-* [[DestroyObjectPacket|Artemis Packet Protocol: DestroyObjectPacket]] (``0xcc5a3e30``)
-* [[EngGridUpdatePacket|Artemis Packet Protocol: EngGridUpdatePacket]] (``0x077e9f3c``)
-* [[IncomingAudioPacket|Artemis Packet Protocol: IncomingAudioPacket]] (``0xae88e058``)
-* Game message packet (``0xf754c8fe``)
+* [[AudioCommandPacket|Artemis Packet Protocol: AudioCommandPacket]] (``0x6aadc57f``) [out]
+* [[CommsIncomingPacket|Artemis Packet Protocol: CommsIncomingPacket]] (``0xd672c35f``) [in]
+* [[CommsOutgoingPacket|Artemis Packet Protocol: CommsOutgoingPacket]] (``0x574c4c4b``) [out]
+* [[DestroyObjectPacket|Artemis Packet Protocol: DestroyObjectPacket]] (``0xcc5a3e30``) [in]
+* [[EngGridUpdatePacket|Artemis Packet Protocol: EngGridUpdatePacket]] (``0x077e9f3c``) [in]
+* [[EngSetEnergyPacket|Artemis Packet Protocol: EngSetEnergyPacket]] (``0x0351a5ac``) [out]
+* [[HelmJumpPacket|Artemis Packet Protocol: HelmJumpPacket]] (``0x0351a5ac``) [out]
+* [[HelmSetImpulsePacket|Artemis Packet Protocol: HelmSetImpulsePacket]] (``0x0351a5ac``) [out]
+* [[HelmSetSteeringPacket|Artemis Packet Protocol: HelmSetSteeringPacket]] (``0x0351a5ac``) [out]
+* [[IncomingAudioPacket|Artemis Packet Protocol: IncomingAudioPacket]] (``0xae88e058``) [in]
+* Game message packet (``0xf754c8fe``) [in]
 * ... [[AllShipSettingsPacket|Artemis Packet Protocol: AllShipSettingsPacket]] (subtype ``0x0f``)
 * ... [[GameMessagePacket|Artemis Packet Protocol: GameMessagePacket]] (subtypes ``0x06`` and ``0x0a``)
 * ... [[GameStartPacket|Artemis Packet Protocol: GameStartPacket]] (subtype ``0x00``)
 * ... [[JumpStatusPacket|Artemis Packet Protocol: JumpStatusPacket]] (subtypes ``0x0c`` and ``0x0d``)
-* Object status update packet (``0x80803df9``)
+* Object status update packet (``0x80803df9``) [in]
 * ... [[EnemyUpdatePacket|Artemis Packet Protocol: EnemyUpdatePacket]] (subtype ``0x04``)
 * ... [[EngPlayerUpdatePacket|Artemis Packet Protocol: EngPlayerUpdatePacket]] (subtype ``0x03``)
 * ... [[GenericMeshPacket|Artemis Packet Protocol: GenericMeshPacket]] (subtype ``0x0e``?)
@@ -21,4 +25,29 @@ TODO Document outgoing packets
 * ... [[StationPacket|Artemis Packet Protocol: StationPacket]] (subtype ``0x05``?)
 * ... [[WeapPlayerUpdatePacket|Artemis Packet Protocol: WeapPlayerUpdatePacket]] (subtype ``0x02``)
 * ... [[WhaleUpdatePacket|Artemis Packet Protocol: WhaleUpdatePacket]] (subtype ``0x10``?)
-* [[StationStatusPacket|Artemis Packet Protocol: StationStatusPacket]] (``0x19c6e2d4``)
+* Ship action packet (``0x4c821d3c``) [out]
+* ... [[CaptainSelectPacket|Artemis Packet Protocol: CaptainSelectPacket]] (subtype ``0x11``)
+* ... [[EngSetAutoDamconPacket|Artemis Packet Protocol: EngSetAutoDamconPacket]] (subtype ``0x0c``)
+* ... [[FireTubePacket|Artemis Packet Protocol: FireTubePacket]] (subtype ``0x08``)
+* ... [[HelmRequestDockPacket|Artemis Packet Protocol: HelmRequestDockPacket]] (subtype ``0x07``)
+* ... [[HelmSetWarpPacket|Artemis Packet Protocol: HelmSetWarpPacket]] (subtype ``0x00``)
+* ... [[HelmToggleReversePacket|Artemis Packet Protocol: HelmToggleReversePacket]] (subtype ``0x18``)
+* ... [[ReadyPacket|Artemis Packet Protocol: ReadyPacket]] (subtype ``0x0f``)
+* ... [[ReadyPacket2|Artemis Packet Protocol: ReadyPacket2]] (subtype ``0x19``)
+* ... [[SciScanPacket|Artemis Packet Protocol: SciScanPacket]] (subtype ``0x13``)
+* ... [[SciSelectPacket|Artemis Packet Protocol: SciSelectPacket]] (subtype ``0x10``)
+* ... [[SetBeamFreqPacket|Artemis Packet Protocol: SetBeamFreqPacket]] (subtype ``0x0b``)
+* ... [[SetMainScreenPacket|Artemis Packet Protocol: SetMainScreenPacket]] (subtype ``0x01``)
+* ... [[SetShipPacket|Artemis Packet Protocol: SetShipPacket]] (subtype ``0x0d``)
+* ... [[SetShipSettingsPacket|Artemis Packet Protocol: SetShipSettingsPacket]] (subtype ``0x16``)
+* ... [[SetStationPacket|Artemis Packet Protocol: SetStationPacket]] (subtype ``0x0e``)
+* ... [[SetWeaponsTargetPacket|Artemis Packet Protocol: SetWeaponsTargetPacket]] (subtype ``0x02``)
+* ... [[ToggleRedAlertPacket|Artemis Packet Protocol: ToggleRedAlertPacket]] (subtype ``0x0a``)
+* ... [[ToggleShieldsPacket|Artemis Packet Protocol: ToggleShieldsPacket]] (subtype ``0x04``)
+* ... [[UnloadTubePacket|Artemis Packet Protocol: UnloadTubePacket]] (subtype ``0x09``)
+* Ship action packet 2 (``0x69cc01d9``) [out]
+* ... [[ConvertTorpedoPacket|Artemis Packet Protocol: ConvertTorpedoPacket]] (subtype ``0x03``)
+* ... [[EngSendDamconPacket|Artemis Packet Protocol: EngSendDamconPacket]] (subtype ``0x04``)
+* ... [[EngSetCoolantPacket|Artemis Packet Protocol: EngSetCoolantPacket]] (subtype ``0x00``)
+* ... [[LoadTubePacket|Artemis Packet Protocol: LoadTubePacket]] (subtype ``0x02``)
+* [[StationStatusPacket|Artemis Packet Protocol: StationStatusPacket]] (``0x19c6e2d4``) [in]
