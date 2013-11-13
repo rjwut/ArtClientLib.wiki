@@ -1,4 +1,4 @@
-_Packet type:_ ``0x80803df9``, _subtype:_ ``0x04``
+_Packet type:_ ``0x80803df9``, _subtype:_ ``0x04``, _direction:_ in
 
 Provides updates on enemy status.
 
@@ -28,7 +28,7 @@ Byte 2:
 1. unknown
 2. unknown
 3. Velocity
-4. Bearing
+4. Heading
 5. Steering?
 6. unknown
 7. Z position
