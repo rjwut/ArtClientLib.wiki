@@ -7,4 +7,4 @@ Sets the beam frequency.
 Always ``0x0b``.
 
 ## Frequency index (int)
-Indicates the frequency to set (0 = A, 1 = B, 2 = C, 3 = D, 4 = E).
+Indicates the frequency to set. (see [[Enumerations|Artemis Packet Protocol: Enumerations]])
