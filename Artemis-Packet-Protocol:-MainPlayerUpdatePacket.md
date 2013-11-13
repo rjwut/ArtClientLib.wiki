@@ -1,4 +1,4 @@
-_Packet type:_ ``0x80803df9``, _subtype:_ ``0x01``
+_Packet type:_ ``0x80803df9``, _subtype:_ ``0x01``, _direction:_ in
 
 Provides an update on the status of the player ship.
 
@@ -54,7 +54,7 @@ Byte 4:
 5. ship name
 6. unknown
 7. velocity
-8. bearing
+8. heading
 
 Byte 5:
 
@@ -101,7 +101,7 @@ The remaining fields are only present if the corresponding bit in the bit field 
 
 ## Unknown (bit 5.1, int)
 
-## Bearing (bit 4.8, float)
+## Heading (bit 4.8, float)
 
 ## Velocity (bit 4.7, float)
 
@@ -134,6 +134,7 @@ The remaining fields are only present if the corresponding bit in the bit field 
 ## Captain target (bit 3.1, int)
 
 ## Drive type (bit 2.8, byte)
+What type of drive the ship has. (see [[Enumerations|Artemis Packet Protocol: Enumerations]])
 
 ## Scanning ID (bit 2.7, int)
 
