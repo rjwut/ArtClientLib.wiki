@@ -1,4 +1,4 @@
-_Packet type:_ ``0x80803df9``, _subtype:_ ``0x02``
+_Packet type:_ ``0x80803df9``, _subtype:_ ``0x02``, _direction:_ in
 
 Weapons-related player status updates.
 
@@ -58,4 +58,4 @@ This array contains six float elements. Each element gives the (un)load time for
 This array contains six byte elements. Each element indicates the occupation status of each tube. A zero value means the tube is empty, while a value greater than zero indicates the tube is in use. A value less than zero means the tube's state is unknown.
 
 ### Tube contents (bits 3.7-3.2, array)
-This array contains six byte elements. Each element indicates the type of ordinance in each tube. The value of this field is undefined if the tube's "in use" status is empty or unknown. Otherwise, the ordinance type is as follows: 0 = homing missile, 1 = nuke, 2 = mine, 3 = ECM.
+This array contains six byte elements. Each element indicates the type of ordinance in each tube. The value of this field is undefined if the tube's "in use" status is empty or unknown. Otherwise, it corresponds to the ordinance values on the [[Enumerations|Artemis Packet Protocol: Enumerations]] page.
