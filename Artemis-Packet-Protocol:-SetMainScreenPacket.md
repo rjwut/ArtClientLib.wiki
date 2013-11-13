@@ -7,4 +7,4 @@ Sets the view to display on the main screen.
 Always ``0x01``.
 
 ## View (int)
-Indicates which view to display: 0 = fore, 1 = port, 2 = starboard, 3 = aft, 4 = tactical, 5 = long range, 6 = status
+Indicates which view to display. (see [[Enumerations|Artemis Packet Protocol: Enumerations]])
