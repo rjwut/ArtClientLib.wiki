@@ -1,4 +1,4 @@
-_Packet type:_ ``0xf754c8fe``, _message type:_ ``0x00``
+_Packet type:_ ``0xf754c8fe``, _message type:_ ``0x00``, _direction:_ in
 
 Sent when the simulation starts.
 
