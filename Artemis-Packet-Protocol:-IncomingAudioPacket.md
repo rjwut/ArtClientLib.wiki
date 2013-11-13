@@ -1,4 +1,4 @@
-_Packet type:_ ``0xae88e058``
+_Packet type:_ ``0xae88e058``, _direction:_ in
 
 Informs the client of incoming audio messages (used in custom scenarios).
 
