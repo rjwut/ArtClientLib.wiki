@@ -1,0 +1,13 @@
+_Packet type:_ ``0x69cc01d9``, _subtype:_ ``0x00``, direction: out
+
+Sets the amount of coolant to be allocated to a system.
+
+# Payload
+## Action type (int)
+Always ``0x00``.
+
+## System (int)
+A value indicating which system's coolant level is being adjusted: 0 = beams, 1 = torpedoes, 2 = sensors, 3 = maneuvering, 4 = impulse, 5 = warp/jump drive, 6 = fore shields, 7 = aft shields.
+
+## Value (int)
+The number of coolant units to allocate to the system (0 to 8 inclusive).
