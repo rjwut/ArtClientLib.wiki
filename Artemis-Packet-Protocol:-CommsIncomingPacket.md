@@ -1,4 +1,4 @@
-_Packet type:_ ``0xd672c35f``
+_Packet type:_ ``0xd672c35f``, _direction:_ in
 
 Carries a single incoming message to display at the COMMS station.
 
