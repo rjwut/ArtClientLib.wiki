@@ -59,7 +59,7 @@ To other ships:
 
 # Drive type
 * ``0x00``: warp
-* ``0x00``: jump
+* ``0x01``: jump
 
 # Main screen view
 * ``0x00``: fore
