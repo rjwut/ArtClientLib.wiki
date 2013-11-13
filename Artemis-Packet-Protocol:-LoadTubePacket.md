@@ -10,4 +10,4 @@ Always ``0x02``.
 Indicates which tube is to be loaded.
 
 ## Ordinance type (int)
-The type of ordinance to load into the tube: 0 = homing missile, 1 = nuke, 2 = mine, 3 = ECM.
+The type of ordinance to load into the tube. (see [[Enumerations|Artemis Packet Protocol: Enumerations]])
