@@ -1,4 +1,4 @@
-_Packet type:_ ``0x077e9f3c``
+_Packet type:_ ``0x077e9f3c``, _direction:_ in
 
 Updates damage to the various system grids on the ship and DAMCON team locations and status.
 
