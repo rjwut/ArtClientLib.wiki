@@ -7,10 +7,10 @@ Sets the name, ship type and drive type for the currently-selected ship.
 Always ``0x16``.
 
 ## Drive type (int)
-0 = warp, 1 = jump
+The desired drive type. (see [[Enumerations|Artemis Packet Protocol: Enumerations]])
 
-## Hull ID (int)
-0 = light cruiser, 1 = scout, 2 = battleship, 3 = missile cruiser, 4 = dreadnought
+## Ship type (int)
+The desired ship type. (see [[Enumerations|Artemis Packet Protocol: Enumerations]])
 
 ## Name (string)
 The ship's name.
