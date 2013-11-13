@@ -1,4 +1,4 @@
-_Packet type:_ ``0x80803df9``, _subtype:_ ``0x03``
+_Packet type:_ ``0x80803df9``, _subtype:_ ``0x03``, _direction:_ in
 
 Engineering-related player status updates.
 
