@@ -1,4 +1,4 @@
-_Packet type:_ ``0xf754c8fe``, _message types:_ ``0x06``, ``0x0a``
+_Packet type:_ ``0xf754c8fe``, _message types:_ ``0x06``, ``0x0a``, _direction:_ in
 
 A packet which carries a message from the game, either to inform the client that the game is over, or to transmit a text message.
 
