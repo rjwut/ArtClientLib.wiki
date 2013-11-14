@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > GenericUpdatePacket
+
 _Packet type:_ ``0x80803df9``, _subtypes:_ ``0x07``, ``0x08``, ``0x0a``-``0x0d``, ``0x0f``, _direction:_ in
 
 This packet updates the status of miscellaneous objects (mines, anomalies, nebulae, torpedoes, black holes, asteroids, and monsters). Note that this packet class is also used in the API for space whales, but as they are stored quite differently from other object types and should probably be broken off into a separate packet class, I have documented their packet format separately.
