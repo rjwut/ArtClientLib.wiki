@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > CommsOutgoingPacket
+
 _Packet type:_ ``0x574c4c4b``, _direction:_ out
 
 Sends a COMMs message to the server.
