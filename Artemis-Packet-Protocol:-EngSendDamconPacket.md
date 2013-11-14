@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > EngSendDamconPacket
+
 _Packet type:_ ``0x69cc01d9``, _subtype:_ ``0x04``, direction: out
 
 Directs a DAMCON team to go to a particular grid location on the ship.
