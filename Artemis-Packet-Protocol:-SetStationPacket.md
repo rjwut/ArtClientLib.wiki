@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > SetStationPacket
+
 _Packet type:_ ``0x4c821d3c``, _subtype:_ ``0x0e``, direction: out
 
 Sets whether or not this client will serve at a particular station.
