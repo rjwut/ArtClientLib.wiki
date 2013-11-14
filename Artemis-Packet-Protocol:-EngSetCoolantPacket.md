@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > EngSetCoolantPacket
+
 _Packet type:_ ``0x69cc01d9``, _subtype:_ ``0x00``, direction: out
 
 Sets the amount of coolant to be allocated to a system.
