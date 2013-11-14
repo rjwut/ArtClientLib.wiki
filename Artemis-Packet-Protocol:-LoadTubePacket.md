@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > LoadTubePacket
+
 _Packet type:_ ``0x69cc01d9``, _subtype:_ ``0x02``, direction: out
 
 Loads a tube with a particular type of ordinance.
