@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > HelmSetSteeringPacket
+
 _Packet type:_ ``0x0351a5ac``, _subtype:_ ``0x01``, direction: out
 
 Sets the rate of turn for the ship.
