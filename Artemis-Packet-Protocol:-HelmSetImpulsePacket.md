@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > HelmSetImpulsePacket
+
 _Packet type:_ ``0x0351a5ac``, _subtype:_ ``0x00``, direction: out
 
 Sets impulse velocity.
