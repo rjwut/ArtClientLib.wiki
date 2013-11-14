@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > AllShipSettingsPacket
+
 _Packet type:_ ``0xf754c8fe``, _message type:_ ``0x0f``, _direction:_ in
 
 Communicates the list of available player ships.
