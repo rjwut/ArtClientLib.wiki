@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > Enumerations
+
 When the protocol needs to refer to an item from a static list (enumeration), it will use a predefined value to represent it. This page documents these enumerations.
 
 # Beam frequency
