@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > AudioCommandPacket
+
 _Packet type:_ ``0xf754c8fe``, _direction:_ out
 
 Instructs the server to play or dismiss an audio message.
