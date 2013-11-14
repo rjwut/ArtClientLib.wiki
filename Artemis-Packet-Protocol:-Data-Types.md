@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > Data Types
+
 The following is a complete list of the data types currently believed to exist:
 * byte
 * short (2 bytes)
