@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > EnemyUpdatePacket
+
 _Packet type:_ ``0x80803df9``, _subtype:_ ``0x04``, _direction:_ in
 
 Provides updates on enemy status.
