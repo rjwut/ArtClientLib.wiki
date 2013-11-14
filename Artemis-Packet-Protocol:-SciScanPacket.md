@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > SciScanPacket
+
 _Packet type:_ ``0x4c821d3c``, _subtype:_ ``0x13``, direction: out
 
 Starts a science scan of the given target.
