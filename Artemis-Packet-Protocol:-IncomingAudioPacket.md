@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > IncomingAudioPacket
+
 _Packet type:_ ``0xae88e058``, _direction:_ in
 
 Informs the client of incoming audio messages (used in custom scenarios).
