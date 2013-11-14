@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > SetBeamFreqPacket
+
 _Packet type:_ ``0x4c821d3c``, _subtype:_ ``0x0b``, direction: out
 
 Sets the beam frequency.
