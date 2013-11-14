@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > SetShipPacket
+
 _Packet type:_ ``0x4c821d3c``, _subtype:_ ``0x0d``, direction: out
 
 Sets which ship the client will be on. This should be sent before [[SetStationPacket|Artemis Packet Protocol: SetStationPacket]].
