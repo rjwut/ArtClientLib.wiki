@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > WhaleUpdatePacket
+
 _Packet type:_ ``0x80803df9``, _subtype:_ ``0x10``?, _direction:_ in
 
 Provides status updates for space whales. Note that currently this class does not exist; the API uses the GenericUpdatePacket class to parse this data. However, whales are different enough from other generic objects that they should really have their own class.
