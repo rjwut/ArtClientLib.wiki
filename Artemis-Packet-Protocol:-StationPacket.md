@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > StationPacket
+
 _Packet type:_ ``0x80803df9``, _subtype:_ ``0x05``?, _direction:_ in
 
 Provides an update on the status of space stations. Note: Currently, the Artemis 1.7 API code indicates that this packet can contain updates for multiple stations, yet provides only one object ID. This cannot be right; either the object ID is actually encoded in one of the unknown fields for each station, or this packet can only contain data for one station.
