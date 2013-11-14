@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > MainPlayerUpdatePacket
+
 _Packet type:_ ``0x80803df9``, _subtype:_ ``0x01``, _direction:_ in
 
 Provides an update on the status of the player ship.
