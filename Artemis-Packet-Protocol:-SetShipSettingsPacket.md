@@ -1,3 +1,5 @@
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > SetShipSettingsPacket
+
 _Packet type:_ ``0x4c821d3c``, _subtype:_ ``0x16``, direction: out
 
 Sets the name, ship type and drive type for the currently-selected ship.
