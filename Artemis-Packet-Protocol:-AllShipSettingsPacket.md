@@ -5,7 +5,7 @@ _Packet type:_ ``0xf754c8fe``, _message type:_ ``0x0f``, _direction:_ in
 Communicates the list of available player ships.
 
 # Protocol
-## Message type (byte)
+## Message type (int)
 Always ``0x0f`` for this packet class.
 
 ## Ships (array)
