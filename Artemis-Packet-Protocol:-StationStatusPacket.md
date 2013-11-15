@@ -2,13 +2,23 @@
 
 _Packet type:_ ``0x19c6e2d4``, _direction:_ in
 
-Indicates that a change has occurred in which bridge stations are available. This only applies to HELM, WEAP, and ENG, where only one client may occupy that station. (Artemis permits multiple clients at the other stations.)
+Indicates that a change has occurred in the availability status of one or more bridge stations.
 
 # Payload
 ## Ship number (int)
 The number of the ship whose stations are being described. (1 = Artemis, ...)
 
-## Unknown (byte)
-
 ## Bridge station status (array)
-This array contains three byte elements. Each element indicates the status of a bridge station, in the following order: HELM, WEAP, ENG. (see [[Enumerations|Artemis Packet Protocol: Enumerations]])
+This array contains nine elements of one byte each. Each element indicates the status of a bridge station (see [[Enumerations|Artemis Packet Protocol: Enumerations]]: Bridge station status), in the following order:
+
+1. Main screen
+2. Helm
+3. Weapons
+4. Engineering
+5. Science
+6. Comms
+7. Observer
+8. Captain's map
+9. Game master
+
+Note that the helm, weapons, engineering, and game master stations permit only one client to claim them. Once they've been claimed, their status will report as unavailable to other clients. All other stations will remain available to other clients when claimed.
