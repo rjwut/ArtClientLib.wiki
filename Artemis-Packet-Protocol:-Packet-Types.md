@@ -54,3 +54,10 @@ The known packet types are listed below. The type names derived from API project
 * ... [[HelmSetImpulsePacket|Artemis Packet Protocol: HelmSetImpulsePacket]] (subtype ``0x00``)
 * ... [[HelmSetSteeringPacket|Artemis Packet Protocol: HelmSetSteeringPacket]] (subtype ``0x01``)
 * [[StationStatusPacket|Artemis Packet Protocol: StationStatusPacket]] (``0x19c6e2d4``) [in]
+* [[VersionPacket|Artemis Packet Protocol: VersionPacket]] (``0xe548e74a``) [in]
+* [[WelcomePacket|Artemis Packet Protocol: WelcomePacket]] (``0x6d04b3da``) [in]
+
+The following packet types are known to exist, but their function is unknown. They are all given around the time that a player marks themselves ready and the game starts, so it may be related to that. The old ones listed above might no longer be used, but further testing is required to confirm.
+
+* ``0x3de66711``
+* ``0xf754c8fe`` subtypes ``0x08`` and ``0x09``
