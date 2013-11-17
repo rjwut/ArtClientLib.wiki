@@ -4,5 +4,5 @@ The goal for this section is to completely document the packet protocol used in 
 
 * [[Data types|Artemis Packet Protocol: Data Types]]
 * [[Enumerations|Artemis Packet Protocol: Enumerations]]
-* [[Common Packet Structure|Artemis Packet Protocol: Common Packet Structure]]
-* [[Packet Types|Artemis Packet Protocol: Packet Types]]
+* [[Common packet structure|Artemis Packet Protocol: Common Packet Structure]]
+* [[Packet types|Artemis Packet Protocol: Packet Types]]
