@@ -52,8 +52,8 @@ The known packet types are listed below. The type names derived from API project
 * ... [[EngSetCoolantPacket|Artemis Packet Protocol: EngSetCoolantPacket]] (subtype ``0x00``)
 * ... [[LoadTubePacket|Artemis Packet Protocol: LoadTubePacket]] (subtype ``0x02``)
 * Ship action packet 3 (``0x0351a5ac``) [out]
-* ... [[EngSetEnergyPacket|Artemis Packet Protocol: EngSetEnergyPacket]] (subtype ``0x03``; maybe ``0x04`` in 2.0)
-* ... [[HelmJumpPacket|Artemis Packet Protocol: HelmJumpPacket]] (subtype ``0x04``, maybe something else in 2.0)
+* ... [[EngSetEnergyPacket|Artemis Packet Protocol: EngSetEnergyPacket]] (subtype ``0x04``)
+* ... [[HelmJumpPacket|Artemis Packet Protocol: HelmJumpPacket]] (subtype ``0x05``)
 * ... [[HelmSetImpulsePacket|Artemis Packet Protocol: HelmSetImpulsePacket]] (subtype ``0x00``)
 * ... [[HelmSetSteeringPacket|Artemis Packet Protocol: HelmSetSteeringPacket]] (subtype ``0x01``)
 * [[StationStatusPacket|Artemis Packet Protocol: StationStatusPacket]] (``0x19c6e2d4``) [in]
