@@ -8,8 +8,8 @@ The first four bytes constitute a header which identifies the packet as an Artem
 ## Packet length (int)
 Gives the total length of the packet in bytes.
 
-## Packet mode (int)
-Unsure what this is for at this time; referred to as packet mode in Artemis 1.7 API, with the only possible values being 1 and 2.
+## Origin (int)
+Indicates whether this packet originates from the server (1) or the client (2).
 
 ## Unknown (int)
 The Artemis 1.7 API asserts that this int is always 0. It is unknown at this time what it's for.
