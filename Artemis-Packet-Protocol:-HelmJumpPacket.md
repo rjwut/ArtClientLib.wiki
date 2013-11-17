@@ -9,7 +9,7 @@ Initiates a jump.
 Always ``0x04``.
 
 ## Bearing (float)
-The direction to jump.
+The direction to jump, expressed as a value between 0.0 and 1.0. (Compute this by taking the desired bearing in degrees and dividing by 360.)
 
 ## Distance (float)
-The distance to jump.
+The distance to jump, expressed as a value between 0.0 and 1.0. (Compute this by taking the desired distance in kilometers and dividing by 50.)
