@@ -25,6 +25,7 @@ The known packet types are listed below. The type names derived from API project
 * ... [[WhaleUpdatePacket|Artemis Packet Protocol: WhaleUpdatePacket]] (subtype ``0x10``?)
 * Ship action packet (``0x4c821d3c``) [out]
 * ... [[CaptainSelectPacket|Artemis Packet Protocol: CaptainSelectPacket]] (subtype ``0x11``)
+* ... [[DiveRisePacket|Artemis Packet Protocol: RiseDivePaket]] (subtype ``0x1b``)
 * ... [[EngSetAutoDamconPacket|Artemis Packet Protocol: EngSetAutoDamconPacket]] (subtype ``0x0c``)
 * ... [[FireTubePacket|Artemis Packet Protocol: FireTubePacket]] (subtype ``0x08``)
 * ... [[HelmRequestDockPacket|Artemis Packet Protocol: HelmRequestDockPacket]] (subtype ``0x07``)
@@ -40,6 +41,8 @@ The known packet types are listed below. The type names derived from API project
 * ... [[SetShipSettingsPacket|Artemis Packet Protocol: SetShipSettingsPacket]] (subtype ``0x16``)
 * ... [[SetStationPacket|Artemis Packet Protocol: SetStationPacket]] (subtype ``0x0e``)
 * ... [[SetWeaponsTargetPacket|Artemis Packet Protocol: SetWeaponsTargetPacket]] (subtype ``0x02``)
+* ... [[ToggleAutoBeamsPacket|Artemis Packet Protocol: ToggleAutoBeamsPacket]] (subtype ``0x03``)
+* ... [[TogglePerspectivePacket|Artemis Packet Protocol: TogglePerspectivePacket]] (subtype ``0x1a``)
 * ... [[ToggleRedAlertPacket|Artemis Packet Protocol: ToggleRedAlertPacket]] (subtype ``0x0a``)
 * ... [[ToggleShieldsPacket|Artemis Packet Protocol: ToggleShieldsPacket]] (subtype ``0x04``)
 * ... [[UnloadTubePacket|Artemis Packet Protocol: UnloadTubePacket]] (subtype ``0x09``)
@@ -49,8 +52,8 @@ The known packet types are listed below. The type names derived from API project
 * ... [[EngSetCoolantPacket|Artemis Packet Protocol: EngSetCoolantPacket]] (subtype ``0x00``)
 * ... [[LoadTubePacket|Artemis Packet Protocol: LoadTubePacket]] (subtype ``0x02``)
 * Ship action packet 3 (``0x0351a5ac``) [out]
-* ... [[EngSetEnergyPacket|Artemis Packet Protocol: EngSetEnergyPacket]] (subtype ``0x03``)
-* ... [[HelmJumpPacket|Artemis Packet Protocol: HelmJumpPacket]] (subtype ``0x04``)
+* ... [[EngSetEnergyPacket|Artemis Packet Protocol: EngSetEnergyPacket]] (subtype ``0x03``; maybe ``0x04`` in 2.0)
+* ... [[HelmJumpPacket|Artemis Packet Protocol: HelmJumpPacket]] (subtype ``0x04``, maybe something else in 2.0)
 * ... [[HelmSetImpulsePacket|Artemis Packet Protocol: HelmSetImpulsePacket]] (subtype ``0x00``)
 * ... [[HelmSetSteeringPacket|Artemis Packet Protocol: HelmSetSteeringPacket]] (subtype ``0x01``)
 * [[StationStatusPacket|Artemis Packet Protocol: StationStatusPacket]] (``0x19c6e2d4``) [in]
