@@ -1,3 +1,5 @@
+[[Home]] > Disclaimer
+
 ArtClientLib is completely **unofficial** and **unsupported**, with all packet structures derived through experiment, observation, educated guesses, and luck. Because of this, new releases of the official Artemis game are likely to break this library until a contributor can figure out what changes were made and update things accordingly.
 
 This software is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; not even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. Use this software at your own risk.
