@@ -1,6 +1,6 @@
 [[Home]] > [[Artemis Packet Protocol]] > Packet Types
 
-The known packet types are listed below. The type names derived from API project class names. The value used to identify the packet type is given in hex after its name
+The known packet types are listed below. The type names derived from API project class names. The value used to identify the packet type is given in hex after its name. Note: The subtype values for object status update packets correspond to the object type [[enumeration|Artemis Packet Protocol: Enumerations]], which changed significantly in Artemis 2.0. The new type values are still being confirmed.
 
 # Server to Client
 * [[CommsIncomingPacket|Artemis Packet Protocol: CommsIncomingPacket]] (``0xd672c35f``)
@@ -14,15 +14,15 @@ The known packet types are listed below. The type names derived from API project
 * ... [[JumpStatusPacket|Artemis Packet Protocol: JumpStatusPacket]] (subtypes ``0x0c`` and ``0x0d``)
 * ... Unknown (subtypes ``0x08`` and ``0x09``)
 * Object status update packet (``0x80803df9``)
-* ... [[EnemyUpdatePacket|Artemis Packet Protocol: EnemyUpdatePacket]] (subtype ``0x04``)
+* ... [[EnemyUpdatePacket|Artemis Packet Protocol: EnemyUpdatePacket]] (subtype ``0x04``; now apparently used for both enemies and civilians)
 * ... [[EngPlayerUpdatePacket|Artemis Packet Protocol: EngPlayerUpdatePacket]] (subtype ``0x03``)
-* ... [[GenericMeshPacket|Artemis Packet Protocol: GenericMeshPacket]] (subtype ``0x0e``?)
-* ... [[GenericUpdatePacket|Artemis Packet Protocol: GenericUpdatePacket]] (subtypes ``0x07``, ``0x08``, ``0x0a``-``0x0d``, ``0x0f``)
+* ... [[GenericMeshPacket|Artemis Packet Protocol: GenericMeshPacket]] (subtype ``0x0d``?)
+* ... [[GenericUpdatePacket|Artemis Packet Protocol: GenericUpdatePacket]] (subtypes ``0x06``, ``0x07``, ``0x09``-``0x0c``, ``0x0e``?)
 * ... [[MainPlayerUpdatePacket|Artemis Packet Protocol: MainPlayerUpdatePacket]] (subtype ``0x01``)
-* ... [[OtherShipUpdatePacket|Artemis Packet Protocol: OtherShipUpdatePacket]] (subtype ``0x06``?)
+* ... [[OtherShipUpdatePacket|Artemis Packet Protocol: OtherShipUpdatePacket]] (subtype ``0x06`` under Artemis 1.7, now defunct?)
 * ... [[StationPacket|Artemis Packet Protocol: StationPacket]] (subtype ``0x05``?)
 * ... [[WeapPlayerUpdatePacket|Artemis Packet Protocol: WeapPlayerUpdatePacket]] (subtype ``0x02``)
-* ... [[WhaleUpdatePacket|Artemis Packet Protocol: WhaleUpdatePacket]] (subtype ``0x10``?)
+* ... [[WhaleUpdatePacket|Artemis Packet Protocol: WhaleUpdatePacket]] (subtype ``0x0f``?)
 * [[StationStatusPacket|Artemis Packet Protocol: StationStatusPacket]] (``0x19c6e2d4``)
 * [[VersionPacket|Artemis Packet Protocol: VersionPacket]] (``0xe548e74a``)
 * [[WelcomePacket|Artemis Packet Protocol: WelcomePacket]] (``0x6d04b3da``)
