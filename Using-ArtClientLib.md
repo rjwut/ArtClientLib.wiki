@@ -10,9 +10,9 @@ server.addOnPacketListener(new OnPacketListener() {
     System.out.println(pkt);
   }
 });
-server.start()
-net.send(new SetStationPacket(StationType.SCIENCE, true));
-net.send(new ReadyPacket());
+server.start();
+server.send(new SetStationPacket(StationType.SCIENCE, true));
+server.send(new ReadyPacket());
 ```
 
 1. Create the object that is used to communicate with the server. The `ThreadedArtemisNetworkInterface` class kicks off two threads, one of which listens to incoming packets from the server, while the other sends packets you give it to the server. You must provide it with a host (either a hostname or an IP address) and a port. By default, Artemis servers listen for connections on port 2010, but this can be changed in the Artemis .ini file.
