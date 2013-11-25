@@ -104,6 +104,7 @@ The remaining fields are only present if the corresponding bit in the bit field 
 ## Unknown (bit 5.1, int)
 
 ## Heading (bit 4.8, float)
+A value from pi to negative pi. A value of pi corresponds to a heading of 0 degrees. The ship turns to port as the value decreases. A value of 0 corresponds to a heading of 180 degrees.
 
 ## Velocity (bit 4.7, float)
 
