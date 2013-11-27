@@ -11,7 +11,7 @@ Always ``0x04`` (enemy ship).
 ## Object ID (int)
 A unique identifier assigned to the player object.
 
-## Bit field (5 bytes)
+## Bit field (6 bytes)
 This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. The bits are (from most to least significant):
 
 Byte 1:
@@ -69,7 +69,16 @@ Byte 5:
 7. unknown
 8. unknown
 
-## Unknown (byte)
+Byte 6:
+
+1. unknown
+2. unknown
+3. unknown
+4. unknown
+5. unknown
+6. unknown
+7. unknown
+8. unknown
 
 _The remaining fields are only present if the corresponding bit in the bit field is set to 1._
 
@@ -153,3 +162,19 @@ Name assigned to the enemy vessel
 ## Shield frequency E (bit 5.2, float)
 
 ## Unknown (bit 5.1, unknown)
+
+## Unknown (bit 6.8)
+
+## Unknown (bit 6.7)
+
+## Unknown (bit 6.6)
+
+## Unknown (bit 6.5)
+
+## Unknown (bit 6.4)
+
+## Unknown (bit 6.3)
+
+## Unknown (bit 6.2)
+
+## Unknown (bit 6.1)
