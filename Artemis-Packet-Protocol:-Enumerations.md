@@ -14,21 +14,20 @@ When the protocol needs to refer to an item from a static list (enumeration), it
 * ``0x01``: yours
 * ``0x02``: unavailable
 
-# COMMS messages
+# COMM messages
 To players:
-
-* ``0x00``: Yes
-* ``0x01``: No
-* ``0x02``: Help
-* ``0x03``: Greetings
+* ``0x00``: Yes.
+* ``0x01``: No.
+* ``0x02``: Help!
+* ``0x03``: Greetings.
 * ``0x04``: Die!
-* ``0x05``: We're leaving the sector
-* ``0x06``: Ready to go
-* ``0x07``: Please follow us
-* ``0x08``: We'll follow you
-* ``0x09``: We're badly damaged
-* ``0x0a``: We're headed back to the station
-* ``0x0b``: Sorry, please disregard
+* ``0x05``: We're leaving the sector. Bye.
+* ``0x06``: Ready to go.
+* ``0x07``: Please follow us.
+* ``0x08``: We'll follow you.
+* ``0x09``: We're badly damaged.
+* ``0x0a``: We're headed back to the station.
+* ``0x0b``: Sorry, please disregard.
 
 To enemies:
 * ``0x00``: Will you surrender?
@@ -37,15 +36,14 @@ To enemies:
 * ``0x03``: Taunt #3 (varies by race)
 
 To stations:
-* ``0x00``: Request docking
-* ``0x01``: Request status
+* ``0x00``: Stand by for docking.
+* ``0x01``: Please report status.
 * ``0x02``: Build homing missiles
 * ``0x03``: Build nukes
 * ``0x04``: Build mines
-* ``0x05``: Build ECMs
+* ``0x05``: Build EMPs
 
 To other ships:
-
 * ``0x00``: Report status
 * ``0x01``: Turn to heading 0
 * ``0x02``: Turn to heading 90
@@ -144,7 +142,7 @@ _The values below are presented in big-endian order, as they would be written in
 * ``0x02``: weapons
 * ``0x03``: engineering
 * ``0x04``: science
-* ``0x05``: comms
+* ``0x05``: communications
 * ``0x06``: observer
 * ``0x07``: captain's map
 * ``0x08``: game master
