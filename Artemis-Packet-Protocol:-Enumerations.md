@@ -108,34 +108,34 @@ Note: This enumeration has changed significantly in Artemis 2.0 and is still bei
 * ``0x07``: aft shields
 
 # Ship type
-``0x0000`` = TSN Light Cruiser
-``0x0001`` = TSN Scout
-``0x0002`` = TSN Battleship
-``0x0003`` = TSN Missile Cruiser
-``0x0004`` = TSN Dreadnought
-``0x03e8`` = TSN Base
-``0x05dc`` = Civilian Escort
-``0x05dd`` = Civilian Destroyer
-``0x05de`` = Civilian Science Vessel
-``0x05df`` = Civilian Bulk Cargo
-``0x05e0`` = Civilian Luxury Liner
-``0x05e1`` = Civilian Transport
-``0x07d0`` = Kralien Cruiser
-``0x07d1`` = Kralien Battleship
-``0x07d2`` = Kralien Dreadnought
-``0x0bb8`` = Arvonian Fighter
-``0x0bb9`` = Arvonian Light Carrier
-``0x0bba`` = Arvonian Carrier
-``0x0fa0`` = Torgoth Goliath
-``0x0fa1`` = Torgoth Leviathan
-``0x0fa2`` = Torgoth Behemoth
-``0x1388`` = Skaraan Defiler
-``0x1389`` = Skaraan Enforcer
-``0x138a`` = Skaraan Executor
-``0x1770`` = Biomech (Infant)
-``0x1771`` = Biomech (Child)
-``0x1772`` = Biomech (Adolescent)
-``0x1773`` = Biomech (Adult)
+* ``0x0000`` = TSN Light Cruiser
+* ``0x0001`` = TSN Scout
+* ``0x0002`` = TSN Battleship
+* ``0x0003`` = TSN Missile Cruiser
+* ``0x0004`` = TSN Dreadnought
+* ``0x03e8`` = TSN Base
+* ``0x05dc`` = Civilian Escort
+* ``0x05dd`` = Civilian Destroyer
+* ``0x05de`` = Civilian Science Vessel
+* ``0x05df`` = Civilian Bulk Cargo
+* ``0x05e0`` = Civilian Luxury Liner
+* ``0x05e1`` = Civilian Transport
+* ``0x07d0`` = Kralien Cruiser
+* ``0x07d1`` = Kralien Battleship
+* ``0x07d2`` = Kralien Dreadnought
+* ``0x0bb8`` = Arvonian Fighter
+* ``0x0bb9`` = Arvonian Light Carrier
+* ``0x0bba`` = Arvonian Carrier
+* ``0x0fa0`` = Torgoth Goliath
+* ``0x0fa1`` = Torgoth Leviathan
+* ``0x0fa2`` = Torgoth Behemoth
+* ``0x1388`` = Skaraan Defiler
+* ``0x1389`` = Skaraan Enforcer
+* ``0x138a`` = Skaraan Executor
+* ``0x1770`` = Biomech (Infant)
+* ``0x1771`` = Biomech (Child)
+* ``0x1772`` = Biomech (Adolescent)
+* ``0x1773`` = Biomech (Adult)
 
 # Station type
 * ``0x00``: main screen
