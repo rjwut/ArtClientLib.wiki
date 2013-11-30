@@ -73,7 +73,7 @@ To other ships:
 * ``0x06``: status
 
 # Object type
-Note: This enumeration has changed significantly in Artemis 2.0 and is still being evaluated. It has not yet been confirmed that these values are accurate.
+_This enumeration has changed significantly in Artemis 2.0 and is still being evaluated. It has not yet been confirmed that these values are accurate._
 * ``0x00``: unknown
 * ``0x01``: player ship
 * ``0x02``: weapons bridge station
@@ -108,6 +108,7 @@ Note: This enumeration has changed significantly in Artemis 2.0 and is still bei
 * ``0x07``: aft shields
 
 # Ship type
+_The values below are presented in big-endian order, as they would be written in Java source code. In the packets themselves, they are little-endian._
 * ``0x0000`` = TSN Light Cruiser
 * ``0x0001`` = TSN Scout
 * ``0x0002`` = TSN Battleship
