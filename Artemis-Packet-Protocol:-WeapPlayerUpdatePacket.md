@@ -21,7 +21,7 @@ Byte 1:
 2. Tube 2 (un)load time
 3. Tube 1 (un)load time
 4. unknown
-5. ECMs
+5. EMPs
 6. Mines
 7. Nukes
 8. Homing missiles
@@ -49,7 +49,7 @@ Byte 3:
 8. Tube 6 in use
 
 ### Ordinance counts (bits 1.8-1.5, array)
-This array contains four byte elements. Each element gives how many of a particular ordinance are stored on the ship, in the following order: homing missiles, nukes, mines, ECMs.
+This array contains four byte elements. Each element gives how many of a particular ordinance are stored on the ship, in the following order: homing missiles, nukes, mines, EMPs.
 
 ### Unknown (bit 1.4, byte)
 
