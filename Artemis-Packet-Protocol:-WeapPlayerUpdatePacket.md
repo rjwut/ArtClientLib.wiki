@@ -18,13 +18,13 @@ This bit field indicates what field values are in this packet. This allows packe
 ## Ordnance counts (bits 1.1-1.4, array)
 This array contains four byte elements. Each element gives how many of a particular ordinance are stored on the ship, in the following order: homing missiles, nukes, mines, EMPs.
 
-### Unknown (bit 1.5, byte)
+## Unknown (bit 1.5, byte)
 
-### Tube (un)load times (bits 1.6-2.3, array)
+## Tube (un)load times (bits 1.6-2.3, array)
 This array contains six float elements. Each element gives the (un)load time for the corresponding tube.
 
-### Tubes in use (bits 2.4-3.1, array)
+## Tubes in use (bits 2.4-3.1, array)
 This array contains six byte elements. Each element indicates the occupation status of each tube. A zero value means the tube is empty, while a value greater than zero indicates the tube is in use. A value less than zero means the tube's state is unknown.
 
-### Tube contents (bits 3.2-3.7, array)
+## Tube contents (bits 3.2-3.7, array)
 This array contains six byte elements. Each element indicates the type of ordnance in each tube. The value of this field is undefined if the tube's "in use" status is empty or unknown. Otherwise, it corresponds to the ordnance values on the [[Enumerations|Artemis Packet Protocol: Enumerations]] page.
