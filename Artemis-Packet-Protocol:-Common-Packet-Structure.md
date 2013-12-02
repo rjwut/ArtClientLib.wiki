@@ -3,7 +3,7 @@
 Artemis packets contain the following parts in order:
 
 ## Header (int)
-The first four bytes constitute a header which identifies the packet as an Artemis packet. These four bytes should always be ``0xdeadbeef``.
+The first four bytes constitute a header which identifies the packet as an Artemis packet. This value should always be ``0xdeadbeef``.
 
 ## Packet length (int)
 Gives the total length of the packet in bytes.
