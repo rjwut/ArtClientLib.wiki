@@ -12,135 +12,78 @@ Always ``0x01`` (player ship).
 A unique identifier assigned to the player object.
 
 ## Bit field (5 bytes)
-This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. The bits are (from most to least significant):
+This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. (Each subsequent field indicates the bit in this bit field to which it corresponds.)
 
-Byte 1:
+## Unknown (bit 1.1, int)
 
-1. energy
-2. unknown (warp speed?)
-3. unknown
-4. turn rate
-5. top speed
-6. steering slider
-7. impulse slider
-8. unknown
+## Impulse (bit 1.2, float)
 
-Byte 2:
+## Rudder (bit 1.3, float)
 
-1. unused?
-2. unused?
-3. unused?
-4. unused?
-5. reverse
-6. scan progress
-7. scan object ID
-8. drive type
+## Top speed (bit 1.4, float)
 
-Byte 3:
+## Turn rate (bit 1.5, float)
 
-1. captain target
-2. science target
-3. available coolant
-4. unknown
-5. main screen
-6. unknown
-7. red alert
-8. docking station
+## Unknown (bit 1.6, byte)
 
-Byte 4:
+## Warp (bit 1.7, byte)
 
-1. aft shield max
-2. aft shield
-3. fore shield max
-4. fore shield
-5. ship name
-6. unknown
-7. velocity
-8. heading
+## Energy (bit 1.8, float)
 
-Byte 5:
+## Shield state (bit 2.1, short)
 
-1. unknown
-2. unknown
-3. Z position
-4. Y position
-5. X position
-6. hull ID?
-7. ship number
-8. shield state
+## Ship number (bit 2.2, int)
 
-The remaining fields are only present if the corresponding bit in the bit field is set to 1.
+## Ship type? (bit 2.3, int)
 
-## Unknown (bit 1.8, int)
+## X position (bit 2.4, float)
 
-## Impulse slider (bit 1.7, float)
+## Y position (bit 2.5, float)
 
-## Steering slider (bit 1.6, float)
+## Z position (bit 2.6, float)
 
-## Top speed (bit 1.5, float)
+## Unknown (bit 2.7, int)
 
-## Turn rate (bit 1.4, float)
+## Unknown (bit 2.8, int)
 
-## Unknown (bit 1.3, byte)
-
-## Unknown (warp speed?) (bit 1.2, byte)
-
-## Energy (bit 1.1, float)
-
-## Shield state (bit 5.8, short)
-
-## Ship number (bit 5.7, int)
-
-## Hull ID? (bit 5.6, int)
-
-## X position (bit 5.5, float)
-
-## Y position (bit 5.4, float)
-
-## Z position (bit 5.3, float)
-
-## Unknown (bit 5.2, int)
-
-## Unknown (bit 5.1, int)
-
-## Heading (bit 4.8, float)
+## Heading (bit 3.1, float)
 A value from pi to negative pi. A value of pi corresponds to a heading of 0 degrees. The ship turns to port as the value decreases. A value of 0 corresponds to a heading of 180 degrees.
 
-## Velocity (bit 4.7, float)
+## Velocity (bit 3.2, float)
 
-## Unknown (bit 4.6, short)
+## Unknown (bit 3.3, short)
 
-## Ship name (bit 4.5, string)
+## Ship name (bit 3.4, string)
 
-## Fore shields (bit 4.4, float)
+## Fore shields (bit 3.5, float)
 
-## Fore shields max (bit 4.3, float)
+## Fore shields max (bit 3.6, float)
 
-## Aft shields (bit 4.2, float)
+## Aft shields (bit 3.7, float)
 
-## Aft shields max (bit 4.1, float)
+## Aft shields max (bit 3.8, float)
 
-## Docking station (bit 3.8, int)
+## Docking station (bit 4.1, int)
 
-## Red alert (bit 3.7, byte)
+## Red alert (bit 4.2, byte)
 
-## Unknown (bit 3.6, int)
+## Unknown (bit 4.3, int)
 
-## Main screen (bit 3.5, byte)
+## Main screen (bit 4.4, byte)
 
-## Unknown (bit 3.4, byte)
+## Unknown (bit 4.5, byte)
 
-## Available coolant (bit 3.3, byte)
+## Available coolant (bit 4.6, byte)
 
-## Science target (bit 3.2, int)
+## Science target (bit 4.7, int)
 
-## Captain target (bit 3.1, int)
+## Captain target (bit 4.8, int)
 
-## Drive type (bit 2.8, byte)
+## Drive type (bit 5.1, byte)
 What type of drive the ship has. (see [[Enumerations|Artemis Packet Protocol: Enumerations]])
 
-## Scanning ID (bit 2.7, int)
+## Scanning ID (bit 5.2, int)
 
-## Scan progress (bit 2.6, float)
+## Scan progress (bit 5.3, float)
 
-## Reverse (bit 2.5, byte)
+## Reverse (bit 5.4, byte)
