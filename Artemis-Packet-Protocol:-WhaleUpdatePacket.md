@@ -15,52 +15,30 @@ A unique identifier assigned to this whale.
 
 ## Bit field (2 bytes)
 
-This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. The bits are (from most to least significant):
+This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. (Each subsequent field indicates the bit in this bit field to which it corresponds.)
 
-Byte 1:
+## Name (bit 1.1, string)
 
-1. unused?
-2. unused?
-3. unused?
-4. unknown
-5. unknown
-6. unknown
-7. unknown
-8. Bearing
+## Unknown (bit 1.2, int)
 
-Byte 2:
+## Unknown (bit 1.3, int)
 
-1. unknown
-2. unknown
-3. Z position
-4. Y position
-5. X position
-6. unknown
-7. unknown
-8. Name
+## X position (bit 1.4, float)
 
-## Name (bit 2.8, string)
+## Y position (bit 1.5, float)
 
-## Unknown (bit 2.7, int)
-
-## Unknown (bit 2.6, int)
-
-## X position (bit 2.5, float)
-
-## Y position (bit 2.4, float)
-
-## Z position (bit 2.3, float)
-
-## Unknown (bit 2.2, int)
-
-## Unknown (bit 2.1, int)
-
-## Bearing (bit 1.8, float)
+## Z position (bit 1.6, float)
 
 ## Unknown (bit 1.7, int)
 
-## Unknown (bit 1.6, int)
+## Unknown (bit 1.8, int)
 
-## Unknown (bit 1.5, int)
+## Bearing (bit 2.1, float)
 
-## Unknown (bit 1.4, int)
+## Unknown (bit 2.2, int)
+
+## Unknown (bit 2.3, int)
+
+## Unknown (bit 2.4, int)
+
+## Unknown (bit 2.5, int)
