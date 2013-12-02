@@ -1,6 +1,6 @@
 [[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > GenericMeshPacket
 
-_Packet type:_ ``0x80803df9``, _subtype:_ ``0x0e``?, _direction:_ in
+_Packet type:_ ``0x80803df9``, _subtype:_ ``0x0d``?, _direction:_ in
 
 This packet appears to contain an array of objects in 3-dimensional space, but what exactly they are used for is unknown at this time. Be warned, the API code for Artemis 1.7 for this packet class was full of comments containing "Huh?", "WTF?" and question marks.
 
