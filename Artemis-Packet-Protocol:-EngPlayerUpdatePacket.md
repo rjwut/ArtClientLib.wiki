@@ -21,16 +21,16 @@ Bytes:
 3. Coolant (byte values)
 4. unused?
 
-Bits:
+Bits (little-endian order):
 
-1. Aft shields
-2. Fore shields
-3. Warp/jump drive
-4. Impulse drive
-5. Maneuvering
-6. Sensors
-7. Torpedoes
-8. Beams
+1. Beams
+2. Torpedoes
+3. Sensors
+4. Maneuvering
+5. Impulse drive
+6. Warp/jump drive
+7. Fore shields
+8. Aft shields
 
 ## Values (two-dimensional array)
 The protocol iterates over the categories, then the systems in each category from least to most significant bit (i.e., starting with beams and ending with aft shields). If the corresponding bit in the bit field for the category/system combination is set to 1, the value for that system is read off the packet. Otherwise, it is skipped.
