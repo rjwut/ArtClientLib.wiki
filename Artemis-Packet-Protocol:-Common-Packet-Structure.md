@@ -9,7 +9,7 @@ The first four bytes constitute a header which identifies the packet as an Artem
 Gives the total length of the packet in bytes.
 
 ## Origin (int)
-Indicates whether this packet originates from the server (1) or the client (2).
+Indicates whether this packet originates from the server (``0x01``) or the client (``0x02``).
 
 ## Unknown (int)
 The Artemis 1.7 API asserts that this int is always 0. It is unknown at this time what it's for.
