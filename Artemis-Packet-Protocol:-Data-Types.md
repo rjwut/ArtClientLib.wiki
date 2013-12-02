@@ -8,6 +8,6 @@ The following is a complete list of the data types currently believed to exist:
 * float (4 bytes)
 * long (8 bytes)
 
-All multi-byte data types are little-endian (least-significant byte first).
+All multi-byte data types are transmitted in little-endian order (least-significant byte first). (Note: Java numeric literals are big-endian.)
 
 Strings are transmitted by first sending an int giving the length of the string in characters, then the characters themselves, then a null character (``0x0000``). The value transmitted for the string length includes the null. Since characters are two bytes each, the number of bytes to read after the string length is the number of characters times two.
