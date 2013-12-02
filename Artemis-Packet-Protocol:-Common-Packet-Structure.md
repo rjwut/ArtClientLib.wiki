@@ -12,7 +12,7 @@ Gives the total length of the packet in bytes.
 Indicates whether this packet originates from the server (``0x01``) or the client (``0x02``).
 
 ## Unknown (int)
-The Artemis 1.7 API asserts that this int is always 0. It is unknown at this time what it's for.
+The Artemis 1.7 API asserts that this int is always ``0x00``. It is unknown at this time what it's for.
 
 ## Flags (int)
 This is supposedly a bit field, although it's not certain what exactly is stored here. It seems that this field can be safely ignored for all incoming packets. Most outgoing packets set this to ``0x0c``, but there are some exceptions:
