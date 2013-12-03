@@ -2,7 +2,7 @@
 
 _Packet type:_ ``0x4c821d3c``, _subtype:_ ``0x09``, direction: out
 
-Removes whatever ordinance is loaded in a tube.
+Removes whatever ordnance is loaded in a tube.
 
 # Payload
 ## Action type (int)
