@@ -5,7 +5,7 @@ _Packet type:_ ``0x80803df9``, _subtype:_ ``0x0d``?, _direction:_ in
 This packet appears to contain objects in 3-dimensional space, but what exactly they are used for is unknown at this time. Be warned, the API code for Artemis 1.7 for this packet class was full of comments containing "Huh?", "WTF?" and question marks.
 
 # Payload
-The payload consists of an array of generic mesh entries. Parsing continues in a loop until the end of the packet is reached, or the object type byte is 0x00. The fields for each mesh entry are in the following order:
+The payload consists of an array of generic mesh entries. Parsing continues in a loop until the end of the packet is reached, or the object type byte is ``0x00``. The fields for each mesh entry are in the following order:
 
 ## Object type (byte)
 Always ``0x0d`` (generic mesh?).
