@@ -89,7 +89,7 @@ _This enumeration has changed significantly in Artemis 2.0 and is still being ev
 * ``0x0e``: monster?
 * ``0x0f``: whale?
 
-# Ordinance type
+# Ordnance type
 * ``0x00``: homing missile
 * ``0x01``: nuke
 * ``0x02``: mine
