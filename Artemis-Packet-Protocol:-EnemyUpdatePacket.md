@@ -95,20 +95,21 @@ Name assigned to the enemy vessel
 
 ## Shield frequency E (bit 5.7, float)
 
-## Unknown (bit 5.8, unknown)
+## Unknown (bit 5.8, float)
 
-## Unknown (bit 6.1)
+## Unknown (bit 6.1, float)
 
-## Unknown (bit 6.2)
+## Unknown (bit 6.2, float)
 
-## Unknown (bit 6.3)
+## Unknown (bit 6.3, float)
 
-## Unknown (bit 6.4)
+## Unknown (bit 6.4, float)
 
-## Unknown (bit 6.5)
+## Unknown (bit 6.5, float)
+Note: This field may be omitted for the last ship in the packet, even if the corresponding bit is on. Test to make sure that the least significant byte is not ``0x00`` before reading this field.
 
 ## Unknown (bit 6.6)
+Note: This field may be omitted for the last ship in the packet, even if the corresponding bit is on. Test to make sure that the least significant byte is not ``0x00`` before reading this field.
 
 ## Unknown (bit 6.7)
-
-## Unknown (bit 6.8)
+Note: This field may be omitted for the last ship in the packet, even if the corresponding bit is on. Test to make sure that the least significant byte is not ``0x00`` before reading this field.
