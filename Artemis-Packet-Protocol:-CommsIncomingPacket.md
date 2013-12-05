@@ -6,7 +6,7 @@ Carries a single incoming message to display at the COMMS station.
 
 # Payload
 ## Priority (int)
-Values appear to range from 0 (high priority) to 8 (low priority). In the stock client, this affects the message's background color.
+Values appear to range from ``0x00`` (high priority) to ``0x08`` (low priority). In the stock client, this affects the message's background color.
 
 ## Sender (string)
 The name of the entity (ship or station) that send the message.
