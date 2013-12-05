@@ -5,7 +5,7 @@ _Packet type:_ ``0x80803df9``, _subtype:_ ``0x04``, _direction:_ in
 Provides updates on enemy ship status. As of Artemis 2, this packet contains updates for civilian ships, as well.
 
 # Payload
-The payload consists of an array of ship entries. Parsing continues in a loop until the end of the packet is reached, or the object type byte is 0x00. The fields for each ship entry are in the following order:
+The payload consists of an array of ship entries, followed by four null (``0x00``) bytes. Since the first byte of each ship is always ``0x04``, you'll know you've reached the end when you read the first byte and get ``0x00`` instead. The fields for each ship entry are in the following order:
 
 ## Object type (byte)
 Always ``0x04`` (other ship).
