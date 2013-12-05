@@ -6,7 +6,7 @@ Carries a single incoming message to display at the COMMS station.
 
 # Payload
 ## Priority (int)
-Lower values indicate higher priority. The Artemis 1.7 API comments indicate that the values typically range between 3 and 8 inclusive.
+Values appear to range from 0 (high priority) to 8 (low priority). In the stock client, this affects the message's background color.
 
 ## Sender (string)
 The name of the entity (ship or station) that send the message.
