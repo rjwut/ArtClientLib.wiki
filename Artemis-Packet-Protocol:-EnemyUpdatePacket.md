@@ -108,8 +108,8 @@ Name assigned to the enemy vessel
 ## Unknown (bit 6.5, float)
 Note: This field may be omitted for the last ship in the packet, even if the corresponding bit is on. Test to make sure that the least significant byte is not ``0x00`` before reading this field.
 
-## Unknown (bit 6.6)
+## Unknown (bit 6.6, float)
 Note: This field may be omitted for the last ship in the packet, even if the corresponding bit is on. Test to make sure that the least significant byte is not ``0x00`` before reading this field.
 
-## Unknown (bit 6.7)
+## Unknown (bit 6.7, float)
 Note: This field may be omitted for the last ship in the packet, even if the corresponding bit is on. Test to make sure that the least significant byte is not ``0x00`` before reading this field.
