@@ -24,7 +24,7 @@ This bit field indicates what field values are in this packet. This allows packe
 
 ## Turn rate (bit 1.5, float)
 
-## Unknown (bit 1.6, byte)
+## Auto beams (bit 1.6, byte)
 
 ## Warp (bit 1.7, byte)
 
