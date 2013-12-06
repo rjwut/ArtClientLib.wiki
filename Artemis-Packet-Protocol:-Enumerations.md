@@ -106,7 +106,7 @@ _This enumeration has changed significantly in Artemis 2.0 and is still being ev
 * ``0x07``: aft shields
 
 # Ship type
-_The values below are presented in big-endian order, as they would be written in Java source code. In the packets themselves, they are little-endian._
+_Modifications to the vesselData.xml file may result in changes to this list: ship types can be added, removed or modified. This list reflects the ship types available in a stock Artemis install. Values are presented in big-endian order, as they would be written in Java source code. In the packets themselves, they are little-endian._
 * ``0x0000``: TSN Light Cruiser
 * ``0x0001``: TSN Scout
 * ``0x0002``: TSN Battleship
