@@ -71,7 +71,7 @@ A value from pi to negative pi. A value of pi corresponds to a heading of 0 degr
 
 ## Main screen (bit 4.4, byte)
 
-## Unknown (bit 4.5, byte)
+## Beam frequency (bit 4.5, byte)
 
 ## Available coolant (bit 4.6, byte)
 
