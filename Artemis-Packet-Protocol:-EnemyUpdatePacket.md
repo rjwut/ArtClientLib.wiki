@@ -27,7 +27,8 @@ Name assigned to the enemy vessel
 
 ## Unknown (bit 1.5, float)
 
-## Fleet? (bit 1.6, int)
+## Friend/Enemy? (bit 1.6, int)
+This bit appears to always be ``0x00`` for friendly ships and ``0x01`` for hostile ships.
 
 ## Hull ID (bit 1.7, int)
 
@@ -65,9 +66,10 @@ Name assigned to the enemy vessel
 
 ## Elite abilities? (bit 3.8, int)
 
-## Scanned? (bit 4.1, byte)
+## Scanned? (bit 4.1, int)
 
-## Unknown (bit 4.2, short)
+## Side? (bit 4.2, int)
+This field appears to contain a different value for each side in the conflict. Ships with the same value will be friendly to each other.
 
 ## Unknown (bit 4.3, int)
 
