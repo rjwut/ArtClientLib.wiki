@@ -28,7 +28,7 @@ Name assigned to the enemy vessel
 ## Unknown (bit 1.5, float)
 
 ## Friend/Enemy? (bit 1.6, int)
-This bit appears to always be ``0x00`` for friendly ships and ``0x01`` for hostile ships.
+This field appears to be ``0x00`` for friendly ships and ``0x01`` for hostile ships. This only works for solo and co-op games; in PvP and scripted games, this field is always set to ``0x01``, regardless of whether an NPC ship is hostile or not.
 
 ## Hull ID (bit 1.7, int)
 
