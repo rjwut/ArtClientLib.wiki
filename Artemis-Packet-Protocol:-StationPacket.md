@@ -21,7 +21,7 @@ This bit field indicates what field values are in this packet. This allows packe
 ## Fore shields (bit 1.2, float)
 
 ## Aft shields (bit 1.3, float)
-Note that stations only have one shield, so the fore shields field is used for this and the aft shields are always 0.
+Note that stations only have one shield, so the fore shields field value is used in the game. This value is ignored.
 
 ## Unknown (bit 1.4, int)
 
