@@ -17,12 +17,8 @@ Indicates whether this packet originates from the server (``0x01``) or the clien
 ## Unknown (int)
 The Artemis 1.7 API asserts that this int is always ``0x00``. It is unknown at this time what it's for.
 
-## Flags (int)
-This is supposedly a bit field, although it's not certain what exactly is stored here. It seems that this field can be safely ignored for all incoming packets. Most outgoing packets set this to ``0x0c``, but there are some exceptions:
-
-* ``0x10``: [[EngSetEnergyPacket|Artemis Packet Protocol: EngSetEnergyPacket]], [[HelmJumpPacket|Artemis Packet Protocol: HelmJumpPacket]], [[SetStationPacket|Artemis Packet Protocol: SetStationPacket]]
-* ``0x18``: [[CommsOutgoingPacket|Artemis Packet Protocol: CommsOutgoingPacket]], [[ConvertTorpedoPacket|Artemis Packet Protocol: ConvertTorpedoPacket]], [[EngSendDamconPacket|Artemis Packet Protocol: EngSendDamconPacket]], [[EngSetCoolantPacket|Artemis Packet Protocol: EngSetCoolantPacket]], [[LoadTubePacket|Artemis Packet Protocol: LoadTubePacket]]
-* ``0x26``: [[SetShipSettingsPacket|Artemis Packet Protocol: SetShipSettingsPacket]]
+## Payload length (int)
+The number of bytes following this field in the packet, including the 4 bytes in the packet type field. This is the packet length minus 16.
 
 ## Packet type (int)
 This value identifies the type of this packet. Different packet types communicate different information in their payloads. See: [[Packet Types|Artemis Packet Protocol: Packet Types]]
