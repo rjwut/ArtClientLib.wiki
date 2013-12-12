@@ -9,4 +9,4 @@ Causes the ship to dive or rise.
 Always ``0x1b``.
 
 ## Direction (int)
-Indicates the change in the ship's direction: ``0x00000001`` for down, ``0xffffffff`` for up. For example, if the ship is diving when the instruction to go up is received, the ship will level out. If a second up command is received, the ship will start rising.
+Indicates the change in the ship's direction: ``0x00000001`` (1) for down, ``0xffffffff`` (-1) for up. For example, if the ship is diving when the instruction to go up is received, the ship will level out. If a second up command is received, the ship will start rising.
