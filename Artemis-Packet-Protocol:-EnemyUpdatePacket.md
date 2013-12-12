@@ -17,7 +17,7 @@ A unique identifier assigned to the object.
 This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. (Each subsequent field indicates the bit in this bit field to which it corresponds.)
 
 ## Name (bit 1.1, string)
-Name assigned to the enemy vessel
+Name assigned to the enemy vessel.
 
 ## Unknown (bit 1.2, int)
 
@@ -30,7 +30,8 @@ Name assigned to the enemy vessel
 ## Friend/Enemy? (bit 1.6, int)
 This field appears to be ``0x00`` for friendly ships and ``0x01`` for hostile ships. This only works for solo and co-op games; in PvP and scripted games, this field is always set to ``0x01``, regardless of whether an NPC ship is hostile or not.
 
-## Hull ID (bit 1.7, int)
+## Ship type (bit 1.7, int)
+Indicates what type of ship this is. (see [[Enumerations|Artemis Packet Protocol: Enumerations]])
 
 ## X position (bit 1.8, float)
 
@@ -42,7 +43,7 @@ This field appears to be ``0x00`` for friendly ships and ``0x01`` for hostile sh
 
 ## Steering? (bit 2.4, float)
 
-## Bearing (bit 2.5, float)
+## Heading (bit 2.5, float)
 
 ## Velocity (bit 2.6, float)
 
