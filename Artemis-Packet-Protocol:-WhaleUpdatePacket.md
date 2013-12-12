@@ -1,6 +1,6 @@
 [[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > WhaleUpdatePacket
 
-_Packet type:_ ``0x80803df9``, _subtype:_ ``0x0f``?, _direction:_ in
+_Packet type:_ ``0x80803df9``, _subtype:_ ``0x0f``, _direction:_ in
 
 Provides status updates for space whales. Note that currently this class does not exist; the API uses the GenericUpdatePacket class to parse this data. However, whales are different enough from other generic objects that they should really have their own class.
 
@@ -18,6 +18,7 @@ A unique identifier assigned to this whale.
 This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. (Each subsequent field indicates the bit in this bit field to which it corresponds.)
 
 ## Name (bit 1.1, string)
+Always "WHALE" in non-custom missions.
 
 ## Unknown (bit 1.2, int)
 
@@ -33,7 +34,7 @@ This bit field indicates what field values are in this packet. This allows packe
 
 ## Unknown (bit 1.8, int)
 
-## Bearing (bit 2.1, float)
+## Heading (bit 2.1, float)
 
 ## Unknown (bit 2.2, int)
 
