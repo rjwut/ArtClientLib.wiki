@@ -9,4 +9,4 @@ Notifies the server that DAMCON team autonomy has been togged on/off.
 Always ``0x0c``.
 
 ## Autonomous (int)
-Indicates whether DAMCON team autonomy is on (1) or off (0).
+Indicates whether DAMCON team autonomy is on (``0x01``) or off (``0x00``).
