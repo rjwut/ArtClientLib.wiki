@@ -9,4 +9,4 @@ Instructs the server to play or dismiss an audio message.
 The ID for the audio message. This is given by the [[IncomingAudioPacket|Artemis Packet Protocol: IncomingAudioPacket]].
 
 ## Command (int)
-A value indicating the desired action: 0 = play, 1 = dismiss.
+A value indicating the desired action: ``0x00`` (play) or ``0x01`` (dismiss).
