@@ -6,7 +6,7 @@ Indicates that a change has occurred in the availability status of one or more b
 
 # Payload
 ## Ship number (int)
-The number of the ship whose stations are being described. (1 = Artemis, ...)
+The number of the ship whose stations are being described. (``0x01`` = Artemis, ...)
 
 ## Bridge station status (array)
 This array contains nine elements of one byte each. Each element indicates the status of a bridge station (see [[Enumerations|Artemis Packet Protocol: Enumerations]]: Bridge station status), in the following order:
@@ -16,7 +16,7 @@ This array contains nine elements of one byte each. Each element indicates the s
 3. Weapons
 4. Engineering
 5. Science
-6. Comms
+6. Communications
 7. Observer
 8. Captain's map
 9. Game master
