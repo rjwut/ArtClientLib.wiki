@@ -17,11 +17,13 @@ A unique identifier assigned to the station.
 This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. (Each subsequent field indicates the bit in this bit field to which it corresponds.)
 
 ## Name (bit 1.1, string)
+The name assigned to this station.
 
-## Fore shields (bit 1.2, float)
+## Shields (bit 1.2, float)
+The current strength of the station's shields.
 
-## Aft shields (bit 1.3, float)
-Note that stations only have one shield, so the fore shields field value is used in the game. This value is ignored.
+## Aft shields (unused) (bit 1.3, float)
+Stations only have one shield, but all shielded objects in Artemis are encoded with fore and aft shields. Therefore, this value is ignored.
 
 ## Unknown (bit 1.4, int)
 
