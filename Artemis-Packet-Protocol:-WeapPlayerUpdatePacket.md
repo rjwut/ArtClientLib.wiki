@@ -9,7 +9,7 @@ Weapons-related player status updates.
 ## Object type (byte)
 Always ``0x02`` (weapons bridge station).
 
-## Object ID (byte)
+## Object ID (int)
 A unique identifier assigned to this object.
 
 ## Bit field (3 bytes)
