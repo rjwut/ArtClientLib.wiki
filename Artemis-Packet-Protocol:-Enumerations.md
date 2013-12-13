@@ -88,6 +88,7 @@ _This enumeration has changed significantly in Artemis 2.0 and is still being ev
 * ``0x0d``: generic mesh? (unsure what this is for)
 * ``0x0e``: monster
 * ``0x0f``: whale
+* ``0x10``: drone
 
 # Ordnance type
 * ``0x00``: homing missile
