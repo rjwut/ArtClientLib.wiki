@@ -82,7 +82,7 @@ _This enumeration has changed significantly in Artemis 2.0 and is still being ev
 * ``0x07``: anomaly
 * ``0x08``: unused?
 * ``0x09``: nebula
-* ``0x0a``: torpedo?
+* ``0x0a``: torpedo
 * ``0x0b``: black hole
 * ``0x0c``: asteroid
 * ``0x0d``: generic mesh? (unsure what this is for)
