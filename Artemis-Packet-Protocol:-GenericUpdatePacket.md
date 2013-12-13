@@ -2,7 +2,7 @@
 
 _Packet type:_ ``0x80803df9``, _subtypes:_ ``0x06``, ``0x07``, ``0x09``-``0x0c``, ``0x0e``, _direction:_ in
 
-This packet updates the status of miscellaneous objects (mines, anomalies, nebulae, torpedoes, black holes, asteroids, and monsters). Note that this packet class is also used in the API for space whales, but as they are stored quite differently from other object types and should probably be broken off into a separate packet class, their packet format has been documented separately.
+This packet updates the status of miscellaneous objects (mines, anomalies, nebulae, torpedoes, black holes, asteroids, and monsters). Note that this packet class is also used in the API for space whales and drones, but as they are stored quite differently from other object types and should probably be broken off into a separate packet class, their packet format has been documented separately.
 
 # Payload
 The payload consists of an array of object entries. Parsing continues in a loop until the end of the packet is reached, or the object type byte is ``0x00``. The fields for each object entry are in the following order:
