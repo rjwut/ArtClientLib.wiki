@@ -18,7 +18,7 @@ Indicates whether this packet originates from the server (``0x01``) or the clien
 The Artemis 1.7 API asserts that this int is always ``0x00``. It is unknown at this time what it's for.
 
 ## Remaining bytes (int)
-The number of bytes following this field in the packet. This is the length of the packet type field (4) plus the length of the payload, or the length of the entire packet minus 16.
+The number of bytes following this field in the packet. This is the length of the packet type field (4) plus the length of the payload, or the length of the entire packet minus 20.
 
 ## Packet type (int)
 This value identifies the type of this packet. Different packet types communicate different information in their payloads. See: [[Packet Types|Artemis Packet Protocol: Packet Types]]
