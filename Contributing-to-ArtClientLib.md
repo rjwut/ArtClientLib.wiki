@@ -14,6 +14,8 @@ It's easier to capture packets with Wireshark when you run the client and the se
 route add <your_ip> mask 255.255.255.255 <gateway_ip> metric 1
 ```
 
+(You can find the IP addresses for your computer and the gateway by typing ``ipconfig`` at the command line. Your IP address is located on the line that reads "IPv4 Address." Your gateway's IP address is located on the line that reads "Default Gateway."
+
 Since local traffic is sent out from your machine through the gateway and back, you'll see each packet twice. Also be aware that this may significantly increase traffic on your gateway, so when you're done you'll want to remove the new route with this command:
 
 ```batchfile
