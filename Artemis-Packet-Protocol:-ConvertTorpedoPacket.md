@@ -10,3 +10,5 @@ Always ``0x03``.
 
 ## Direction (float; why?)
 Indicates whether we are converting a torpedo to energy (0.0) or energy to a torpedo (1.0).
+
+## Unknown (12 bytes)
