@@ -6,6 +6,7 @@ It is recommended that you read the [[disclaimer|Disclaimer]] before using ArtCl
 
 * [[Getting ArtClientLib]]
 * [[Using ArtClientLib]]
-* [[Contributing to ArtClientLib]]
 * [[Development Roadmap]]
+* [[Known Issues]]
+* [[Contributing to ArtClientLib]]
 * [[Artemis Packet Protocol]]
