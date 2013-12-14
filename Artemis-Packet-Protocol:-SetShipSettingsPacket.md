@@ -14,5 +14,8 @@ The desired drive type. (see [[Enumerations|Artemis Packet Protocol: Enumeration
 ## Ship type (int)
 The desired ship type. (see [[Enumerations|Artemis Packet Protocol: Enumerations]])
 
+## Unknown (int)
+Always seems to be ``0x01``.
+
 ## Name (string)
 The ship's name.
