@@ -34,7 +34,7 @@ The known packet types are listed below. The type names derived from API project
 * [[CommsOutgoingPacket|Artemis Packet Protocol: CommsOutgoingPacket]] (``0x574c4c4b``)
 * Ship action packet (``0x4c821d3c``)
 * ... [[CaptainSelectPacket|Artemis Packet Protocol: CaptainSelectPacket]] (subtype ``0x11``)
-* ... [[DiveRisePacket|Artemis Packet Protocol: RiseDivePacket]] (subtype ``0x1b``)
+* ... [[ClimbDivePacket|Artemis Packet Protocol: ClimbDivePacket]] (subtype ``0x1b``)
 * ... [[EngSetAutoDamconPacket|Artemis Packet Protocol: EngSetAutoDamconPacket]] (subtype ``0x0c``)
 * ... [[FireTubePacket|Artemis Packet Protocol: FireTubePacket]] (subtype ``0x08``)
 * ... [[HelmRequestDockPacket|Artemis Packet Protocol: HelmRequestDockPacket]] (subtype ``0x07``)
