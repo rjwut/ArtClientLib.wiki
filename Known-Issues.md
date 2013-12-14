@@ -1,3 +1,5 @@
+[[Home]] > Known Issues
+
 This is a list of known issues with ArtClientLib:
 
 * Many of the fields in the Artemis protocol are still unknown. Any data encoded in those fields will be unavailable to consumers of ArtClientLib.
