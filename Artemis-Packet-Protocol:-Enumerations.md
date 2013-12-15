@@ -71,8 +71,6 @@ To other ships:
 * ``0x06``: status
 
 # Object type
-_This enumeration has changed significantly in Artemis 2.0 and is still being evaluated. It has not yet been confirmed that these values are accurate._
-* ``0x00``: unknown
 * ``0x01``: player ship
 * ``0x02``: weapons bridge station
 * ``0x03``: engineering bridge station
@@ -80,12 +78,11 @@ _This enumeration has changed significantly in Artemis 2.0 and is still being ev
 * ``0x05``: space station
 * ``0x06``: mine
 * ``0x07``: anomaly
-* ``0x08``: unused?
 * ``0x09``: nebula
 * ``0x0a``: torpedo
 * ``0x0b``: black hole
 * ``0x0c``: asteroid
-* ``0x0d``: generic mesh? (unsure what this is for)
+* ``0x0d``: generic mesh
 * ``0x0e``: monster
 * ``0x0f``: whale
 * ``0x10``: drone
