@@ -7,3 +7,4 @@ This is a list of known issues with ArtClientLib:
 * Cannot determine when a station's tractor beam has finished pulling the ship in for docking. (You can fake this by looking for a COMMs message starting with the words "Docking complete, ".)
 * No information on NPC systems damage, elite abilities, captain personality or ship modifiers.
 * No 3D support. In particular, toggling between automatic and manual beams is supported, but firing manual beams is not.
+* In multi-bridge scenarios, at least one player ship appears to be missing.
