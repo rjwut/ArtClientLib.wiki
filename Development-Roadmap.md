@@ -9,12 +9,12 @@ _Make ArtClientLib compatible with Artemis 2. Break backwards compatibility only
 
 # Phase II: Usability, convenience and safety
 _Make ArtClientLib easier to use correctly and harder to use incorrectly. Break backwards compatibility as much as needed._
-* Create enums for discrete property values to improve code readability and provide compile-time checking; eliminate any remaining "magic numbers."
+* **[IN PROGRESS]** Create enums for discrete property values to improve code readability and provide compile-time checking; eliminate any remaining "magic numbers."
 * Create a consistent mechanism for determining whether a value is unknown.
 * Make explicit accessors for packet property values; make member variables private.
-* Refactor packet classes where it makes sense to do so. (For example, space whale updates are handled by the GenericUpdatePacket class, but they are quite different. It might be better to have a separate class to handle them.)
+* **[IN PROGRESS]** Refactor packet classes where it makes sense to do so. (For example, space whale updates are handled by the GenericUpdatePacket class, but they are quite different. It might be better to have a separate class to handle them.)
 * Create a world object repository that makes it easy for developers to store, look up, iterate and update world objects. Developers should be able to easily fetch the player ship, fetch any object by ID, iterate all objects, iterate all objects of a particular type, and update objects from a packet.
-* Make packets aware of their type (server or client), and enforce packet type correctness to catch errors. (A connection to an Artemis server will emit incoming server packets and is sent client packets.)
+* **[DONE]** Make packets aware of their type (server or client), and enforce packet type correctness to catch errors. (A connection to an Artemis server will emit incoming server packets and is sent client packets.)
 * Replace the current packet listener mechanism with a more sophisticated one: Create an annotation that marks packet listener methods. Eligible methods must accept a single packet argument and return void. Classes with annotated listener methods need not implement any particular interface. Listener methods will receive only those packets whose types are compatible with the argument's type.
 
 # Phase III: Enabling advanced functionality
