@@ -20,7 +20,6 @@ The known packet types are listed below. The type names derived from API project
 * ... [[GenericMeshPacket|Artemis Packet Protocol: GenericMeshPacket]] (subtype ``0x0d``?)
 * ... [[GenericUpdatePacket|Artemis Packet Protocol: GenericUpdatePacket]] (subtypes ``0x06``, ``0x07``, ``0x09``-``0x0c``, ``0x0e``)
 * ... [[MainPlayerUpdatePacket|Artemis Packet Protocol: MainPlayerUpdatePacket]] (subtype ``0x01``)
-* ... [[OtherShipUpdatePacket|Artemis Packet Protocol: OtherShipUpdatePacket]] (subtype ``0x06`` under Artemis 1.7, now defunct?)
 * ... [[StationPacket|Artemis Packet Protocol: StationPacket]] (subtype ``0x05``)
 * ... [[WeapPlayerUpdatePacket|Artemis Packet Protocol: WeapPlayerUpdatePacket]] (subtype ``0x02``)
 * ... [[WhaleUpdatePacket|Artemis Packet Protocol: WhaleUpdatePacket]] (subtype ``0x0f``)
