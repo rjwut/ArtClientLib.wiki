@@ -67,7 +67,7 @@ A value from pi to negative pi. A value of pi corresponds to a heading of 0 degr
 
 ## Red alert (bit 4.2, byte)
 
-## Unknown (bit 4.3, int)
+## Unknown (bit 4.3, float)
 
 ## Main screen (bit 4.4, byte)
 
