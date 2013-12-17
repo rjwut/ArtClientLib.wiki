@@ -86,4 +86,4 @@ What type of drive the ship has. (see [[Enumerations|Artemis Packet Protocol: En
 
 ## Scan progress (bit 5.3, float)
 
-## Reverse (bit 5.4, byte)
+## Reverse (bit 5.4, int)
