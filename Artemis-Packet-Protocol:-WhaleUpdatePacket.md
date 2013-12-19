@@ -2,7 +2,7 @@
 
 _Packet type:_ ``0x80803df9``, _subtype:_ ``0x0f``, _direction:_ in
 
-Provides status updates for space whales. Note that currently this class does not exist; the API uses the GenericUpdatePacket class to parse this data. However, whales are different enough from other generic objects that they should really have their own class.
+Provides status updates for space whales. Note that this class only exists in the latest development version; ArtClientLib 2.0.0 beta and earlier uses the GenericUpdatePacket class to parse this data. The change was made due to the whale packet format being very different from other generic objects.
 
 # Payload
 ## Object type (byte)
