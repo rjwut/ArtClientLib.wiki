@@ -14,6 +14,17 @@ When the protocol needs to refer to an item from a static list (enumeration), it
 * ``0x01``: yours
 * ``0x02``: unavailable
 
+# Bridge station type
+* ``0x00``: main screen
+* ``0x01``: helm
+* ``0x02``: weapons
+* ``0x03``: engineering
+* ``0x04``: science
+* ``0x05``: communications
+* ``0x06``: observer
+* ``0x07``: captain's map
+* ``0x08``: game master
+
 # COMM messages
 To players:
 * ``0x00``: Yes.
@@ -133,14 +144,3 @@ _Modifications to the vesselData.xml file may result in changes to this list: sh
 * ``0x1771``: Biomech (Child)
 * ``0x1772``: Biomech (Adolescent)
 * ``0x1773``: Biomech (Adult)
-
-# Station type
-* ``0x00``: main screen
-* ``0x01``: helm
-* ``0x02``: weapons
-* ``0x03``: engineering
-* ``0x04``: science
-* ``0x05``: communications
-* ``0x06``: observer
-* ``0x07``: captain's map
-* ``0x08``: game master
