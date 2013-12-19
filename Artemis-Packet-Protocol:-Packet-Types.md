@@ -15,7 +15,7 @@ The known packet types are listed below. The type names derived from API project
 * ... Unknown (subtypes ``0x08`` and ``0x09``)
 * Object status update packet (``0x80803df9``)
 * ... [[DroneUpdatePacket|Artemis Packet Protocol: DroneUpdatePacket]] (subtype ``0x10``)
-* ... [[EnemyUpdatePacket|Artemis Packet Protocol: EnemyUpdatePacket]] (subtype ``0x04``; now apparently used for both enemies and civilians)
+* ... [[EnemyUpdatePacket|Artemis Packet Protocol: EnemyUpdatePacket]] (subtype ``0x04``; now apparently used for both enemies and civilians; called NpcUpdatePacket in current development version)
 * ... [[EngPlayerUpdatePacket|Artemis Packet Protocol: EngPlayerUpdatePacket]] (subtype ``0x03``)
 * ... [[GenericMeshPacket|Artemis Packet Protocol: GenericMeshPacket]] (subtype ``0x0d``?)
 * ... [[GenericUpdatePacket|Artemis Packet Protocol: GenericUpdatePacket]] (subtypes ``0x06``, ``0x07``, ``0x09``-``0x0c``, ``0x0e``)
