@@ -19,9 +19,9 @@ This bit field indicates what field values are in this packet. This allows packe
 ## Name (bit 1.1, string)
 Name assigned to the enemy vessel.
 
-## Unknown (bit 1.2, int)
+## Unknown (bit 1.2, float)
 
-## Unknown (bit 1.3, int)
+## Unknown (bit 1.3, float)
 
 ## Unknown (bit 1.4, float)
 
