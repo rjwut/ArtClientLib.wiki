@@ -35,7 +35,7 @@ First, create the object that is used to communicate with the server. The `Threa
 
 Next, add one or more listeners. These are objects which will be notified of incoming packets from the server. In the version 2.0.0 beta release, this was done by making the listener implement the `OnPacketListener` interface, then passing it into the `addOnPacketListener()` method.
 
-The current development version has replaced this with a more sophisticated mechanism. Now you pass any `Object` you want into the `addPacketListener()` method (note the different name), and annotate one or more of its methods with the `@PacketListener` annotation. These methods must be public, return `void`, and have exactly one argument which is of type ArtemisPacket or any of its subtypes. (A listener method will only be notified of packets that are assignable to its argument's type.)
+The current development version has replaced this with a more sophisticated mechanism. Now you pass any `Object` you want into the `addPacketListener()` method (note the different name), and annotate one or more of its methods with the `@PacketListener` annotation. These methods must be public, return `void`, and have exactly one argument which is of type `ArtemisPacket` or any of its subtypes. (A listener method will only be notified of packets that are assignable to its argument's type.)
 
 The examples above simply print every packet they receive to `System.out`.
 
