@@ -25,7 +25,8 @@ The current strength of the station's shields.
 ## Aft shields (unused) (bit 1.3, float)
 Stations only have one shield, but all shielded objects in Artemis are encoded with fore and aft shields. Therefore, this value is ignored.
 
-## Unknown (bit 1.4, int)
+## Index (bit 1.4, int)
+The index of this station. Each station will have a unique index from 0 to (number of stations - 1). In a standard solo game, DS1 is 0, DS2 is 1, DS3 is 2, and DS4 is 3.
 
 ## Unknown (bit 1.5, int)
 
