@@ -68,6 +68,16 @@ To other ships:
 * ``0x0f``: Turn 25 degrees to port
 * ``0x10``: Turn 25 degrees to starboard
 
+# COMM target type
+* ``0x00``: player
+* ``0x01``: enemy
+* ``0x02``: station
+* ``0x03``: other
+
+# Connection type
+* ``0x01``: server
+* ``0x02``: client
+
 # Drive type
 * ``0x00``: warp
 * ``0x01``: jump
