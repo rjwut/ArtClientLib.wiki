@@ -23,9 +23,9 @@ Name assigned to the enemy vessel.
 
 ## Unknown (bit 1.3, float)
 
-## Unknown (bit 1.4, float)
+## Max impulse (bit 1.4, float)
 
-## Unknown (bit 1.5, float)
+## Max turn rate (bit 1.5, float)
 
 ## Friend/Enemy? (bit 1.6, int)
 This field appears to be ``0x00`` for friendly ships and ``0x01`` for hostile ships. This only works for solo and co-op games; in PvP and scripted games, this field is always set to ``0x01``, regardless of whether an NPC ship is hostile or not.
