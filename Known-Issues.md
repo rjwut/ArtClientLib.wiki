@@ -1,10 +1,7 @@
 [[Home]] > Known Issues
 
-This is a list of known issues with ArtClientLib:
+Visit the [issue tracker](https://github.com/rjwut/ArtClientLib/issues) to see the current list of open issues or to submit your own.
 
-* Many of the fields in the Artemis protocol are still unknown. Any data encoded in those fields will be unavailable to consumers of ArtClientLib.
-* Friendly and enemy NPCs can only be distinguished in solo mode.
-* Cannot determine when a station's tractor beam has finished pulling the ship in for docking. (You can fake this by looking for a COMMs message starting with the words "Docking complete, ".)
-* No information on NPC systems damage, elite abilities, captain personality or ship modifiers.
-* No 3D support. In particular, toggling between automatic and manual beams is supported, but firing manual beams is not.
-* In multi-bridge scenarios, at least one player ship appears to be missing.
+ArtClientLib does not offer 3D support, and has no current plans to do so. In particular, firing manual beams is not supported (although toggling between auto and manual beams is supported).
+
+Many of the fields in the Artemis protocol are still unknown. Any data encoded in those fields will be unavailable to consumers of ArtClientLib. If you are aware of a particular piece of information not yet exposed by ArtClientLib, you are encouraged to submit an issue for it.
