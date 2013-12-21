@@ -12,7 +12,8 @@ The known packet types are listed below. The type names derived from API project
 * ... [[GameMessagePacket|Artemis Packet Protocol: GameMessagePacket]] (subtypes ``0x06`` and ``0x0a``)
 * ... [[GameStartPacket|Artemis Packet Protocol: GameStartPacket]] (subtype ``0x00``)
 * ... [[JumpStatusPacket|Artemis Packet Protocol: JumpStatusPacket]] (subtypes ``0x0c`` and ``0x0d``)
-* ... Unknown (subtypes ``0x08`` and ``0x09``)
+* ... GameTypePacket (subtype ``0x09``) Includes an int type enumeration property indicating the type of game (solo, PVP, co-op, scripted).
+* ... Unknown (subtypes ``0x08``) (GameStartPacket??)
 * Object status update packet (``0x80803df9``)
 * ... [[DroneUpdatePacket|Artemis Packet Protocol: DroneUpdatePacket]] (subtype ``0x10``)
 * ... [[EnemyUpdatePacket|Artemis Packet Protocol: EnemyUpdatePacket]] (subtype ``0x04``; now apparently used for both enemies and civilians; called NpcUpdatePacket in current development version)
@@ -26,7 +27,8 @@ The known packet types are listed below. The type names derived from API project
 * [[StationStatusPacket|Artemis Packet Protocol: StationStatusPacket]] (``0x19c6e2d4``)
 * [[VersionPacket|Artemis Packet Protocol: VersionPacket]] (``0xe548e74a``)
 * [[WelcomePacket|Artemis Packet Protocol: WelcomePacket]] (``0x6d04b3da``)
-* Unknown (``0x3de66711``, ``0xf5821226``)
+* Unknown (``0x3de66711``) (GameStart??)
+* Unknown (``0xf5821226``)
 
 # Client to Server
 * [[AudioCommandPacket|Artemis Packet Protocol: AudioCommandPacket]] (``0x6aadc57f``)
