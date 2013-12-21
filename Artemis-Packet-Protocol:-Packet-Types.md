@@ -7,6 +7,7 @@ The known packet types are listed below. The type names derived from API project
 * [[DestroyObjectPacket|Artemis Packet Protocol: DestroyObjectPacket]] (``0xcc5a3e30``)
 * [[EngGridUpdatePacket|Artemis Packet Protocol: EngGridUpdatePacket]] (``0x077e9f3c``)
 * [[IncomingAudioPacket|Artemis Packet Protocol: IncomingAudioPacket]] (``0xae88e058``)
+* [[IntelPacket|Artemis Packet Protocol: IntelPacket]] (``0xee665279``)
 * Game message packet (``0xf754c8fe``)
 * ... [[AllShipSettingsPacket|Artemis Packet Protocol: AllShipSettingsPacket]] (subtype ``0x0f``)
 * ... [[GameMessagePacket|Artemis Packet Protocol: GameMessagePacket]] (subtypes ``0x06`` and ``0x0a``)
