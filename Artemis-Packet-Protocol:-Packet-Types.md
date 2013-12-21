@@ -13,7 +13,7 @@ The known packet types are listed below. The type names derived from API project
 * ... [[GameStartPacket|Artemis Packet Protocol: GameStartPacket]] (subtype ``0x00``)
 * ... [[JumpStatusPacket|Artemis Packet Protocol: JumpStatusPacket]] (subtypes ``0x0c`` and ``0x0d``)
 * ... GameTypePacket (subtype ``0x09``) Includes an int type enumeration property indicating the type of game (solo, PVP, co-op, scripted).
-* ... Unknown (subtypes ``0x08``) (GameStartPacket??)
+* ... Unknown (subtypes ``0x08``) Includes a single float type property of unknown meaning.
 * Object status update packet (``0x80803df9``)
 * ... [[DroneUpdatePacket|Artemis Packet Protocol: DroneUpdatePacket]] (subtype ``0x10``)
 * ... [[EnemyUpdatePacket|Artemis Packet Protocol: EnemyUpdatePacket]] (subtype ``0x04``; now apparently used for both enemies and civilians; called NpcUpdatePacket in current development version)
