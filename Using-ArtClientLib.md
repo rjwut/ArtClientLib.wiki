@@ -21,7 +21,6 @@ server.send(new ReadyPacket());
 ArtemisNetworkInterface server = new ThreadedArtemisNetworkInterface(host, port);
 server.addPacketListener(new Object() {
   @PacketListener
-  @Override
   public void onPacket(ArtemisPacket pkt) {
     System.out.println(pkt);
   }
