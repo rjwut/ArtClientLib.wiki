@@ -27,7 +27,7 @@ server.addPacketListener(new Object() {
   }
 });
 server.start();
-server.send(new SetStationPacket(StationType.SCIENCE, true));
+server.send(new SetStationPacket(BridgeStation.SCIENCE, true));
 server.send(new ReadyPacket());
 ```
 
