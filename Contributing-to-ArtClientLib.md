@@ -23,7 +23,7 @@ route delete <your_ip>
 ```
 
 # Hex Editor
-A good hex editor is also useful, especially one which will allow you to select a sequence of bytes and show you various interpretations of them. ([Hex Field](http://ridiculousfish.com/hexfiend/) is recommended for Mac users.)
+A good hex editor is also useful, especially one which will allow you to select a sequence of bytes and show you various interpretations of them. ([Hex Fiend](http://ridiculousfish.com/hexfiend/) is recommended for Mac users.)
 
 # Utility Classes
 The original author of ArtClientLib created several utility classes that you might find useful. Here are his notes on them:
