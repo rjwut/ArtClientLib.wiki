@@ -13,7 +13,7 @@ The known packet types are listed below. The type names are derived from API pro
 * ... [[GameMessagePacket|Artemis Packet Protocol: GameMessagePacket]] (subtypes ``0x06`` and ``0x0a``)
 * ... [[GameStartPacket|Artemis Packet Protocol: GameStartPacket]] (subtype ``0x00``)
 * ... [[JumpStatusPacket|Artemis Packet Protocol: JumpStatusPacket]] (subtypes ``0x0c`` and ``0x0d``)
-* ... GameTypePacket (subtype ``0x09``) Includes an int type enumeration property indicating the type of game (solo, PVP, co-op, scripted).
+* ... [[GameTypePacket|Artemis Packet Protocol: GameTypePacket]] (subtype ``0x09``)
 * ... Unknown (subtype ``0x08``) Includes a single float type property of unknown meaning.
 * ... Unknown (subtypes ``0x05``, ``0x07``)
 * Object status update packet (``0x80803df9``)
