@@ -74,13 +74,13 @@ This field appears to contain a different value for each side in the conflict. S
 
 ## Unknown (bit 4.3, int)
 
-## Unknown (bit 4.4, int)
+## Unknown (bit 4.4, byte)
 
-## Unknown (bit 4.5, int)
+## Unknown (bit 4.5, byte)
 
-## Unknown (bit 4.6, int)
+## Unknown (bit 4.6, byte)
 
-## Unknown (bit 4.7, int)
+## Unknown (bit 4.7, byte)
 
 ## Unknown (bit 4.8, int)
 
@@ -99,21 +99,17 @@ This field appears to contain a different value for each side in the conflict. S
 ## Shield frequency E (bit 5.7, float)
 
 ## Unknown (bit 5.8, float)
-Note: field type may be shorter--is presumed float until more is known.  Because of the larger size of these unknown fields, the bytes tend to run out before all properties are defined.
+
 ## Unknown (bit 6.1, float)
-Note: field type may be shorter--is presumed float until more is known.  Because of the larger size of these unknown fields, the bytes tend to run out before all properties are defined.
+
 ## Unknown (bit 6.2, float)
-Note: field type may be shorter--is presumed float until more is known.  Because of the larger size of these unknown fields, the bytes tend to run out before all properties are defined.
+
 ## Unknown (bit 6.3, float)
-Note: field type may be shorter--is presumed float until more is known.  Because of the larger size of these unknown fields, the bytes tend to run out before all properties are defined.
+
 ## Unknown (bit 6.4, float)
-Note: field type may be shorter--is presumed float until more is known.  Because of the larger size of these unknown fields, the bytes tend to run out before all properties are defined.
+
 ## Unknown (bit 6.5, float)
-Note: This field may be omitted for the last ship in the packet, even if the corresponding bit is on. Test to make sure that the least significant byte is not ``0x00`` before reading this field.
-Note: field type may be shorter--is presumed float until more is known.  Because of the larger size of these unknown fields, the bytes tend to run out before all properties are defined.
+
 ## Unknown (bit 6.6, float)
-Note: This field may be omitted for the last ship in the packet, even if the corresponding bit is on. Test to make sure that the least significant byte is not ``0x00`` before reading this field.
-Note: field type may be shorter--is presumed float until more is known.  Because of the larger size of these unknown fields, the bytes tend to run out before all properties are defined.
+
 ## Unknown (bit 6.7, float)
-Note: This field may be omitted for the last ship in the packet, even if the corresponding bit is on. Test to make sure that the least significant byte is not ``0x00`` before reading this field.
-Note: field type may be shorter--is presumed float until more is known.  Because of the larger size of these unknown fields, the bytes tend to run out before all properties are defined.
