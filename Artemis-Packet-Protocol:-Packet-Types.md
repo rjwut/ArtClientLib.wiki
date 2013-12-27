@@ -1,6 +1,6 @@
 [[Home]] > [[Artemis Packet Protocol]] > Packet Types
 
-The known packet types are listed below. The type names derived from API project class names. The value used to identify the packet type is given in hex after its name. Note: The subtype values for object status update packets correspond to the object type [[enumeration|Artemis Packet Protocol: Enumerations]], which changed significantly in Artemis 2.0. The new type values are still being confirmed.
+The known packet types are listed below. The type names are derived from API project class names. The value used to identify the packet type is given in hex after its name. Note: The subtype values for object status update packets correspond to the object type [[enumeration|Artemis Packet Protocol: Enumerations]], which changed significantly in Artemis 2.0. The new type values are still being confirmed.
 
 # Server to Client
 * [[CommsIncomingPacket|Artemis Packet Protocol: CommsIncomingPacket]] (``0xd672c35f``)
