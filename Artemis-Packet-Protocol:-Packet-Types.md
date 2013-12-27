@@ -31,6 +31,7 @@ The known packet types are listed below. The type names derived from API project
 * [[WelcomePacket|Artemis Packet Protocol: WelcomePacket]] (``0x6d04b3da``)
 * Unknown (``0x3de66711``) (GameStart??)
 * Unknown (``0xf5821226``)
+* Unknown (``0xb83fd2c4``) (Sample data: 44:3E:00:00:00:00:00:00:64:00:00:00:00:00:00:00:04:00:00:00:05:00:00:00:EA:39:00:00:C6:38:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00)
 
 # Client to Server
 * [[AudioCommandPacket|Artemis Packet Protocol: AudioCommandPacket]] (``0x6aadc57f``)
