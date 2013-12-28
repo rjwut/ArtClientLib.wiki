@@ -13,9 +13,12 @@ The known packet types are listed below. The type names are derived from API pro
 * ... [[GameMessagePacket|Artemis Packet Protocol: GameMessagePacket]] (subtypes ``0x06`` and ``0x0a``)
 * ... [[GameStartPacket|Artemis Packet Protocol: GameStartPacket]] (subtype ``0x00``)
 * ... [[JumpStatusPacket|Artemis Packet Protocol: JumpStatusPacket]] (subtypes ``0x0c`` and ``0x0d``)
-* ... Unknown (subtype ``0x08``) Includes a single float type property of unknown meaning.
-* ... Unknown (subtypes ``0x05``, ``0x07``, ``0x09``)
-* Object status update packet (``0x80803df9``)
+* ... Unknown (subtype ``0x05``)
+* ... Unknown (subtype ``0x07``)
+* ... Unknown (subtype ``0x08``): Contains a single 4-byte value
+* ... GameNumberPacket? (subtype ``0x09``): Contains an int that appears to increase with each new game
+* ... Unknown (subtype ``0x11``): Contains no data
+* Object status update packet (``0x80803df9``): Contains a single byte
 * ... [[DroneUpdatePacket|Artemis Packet Protocol: DroneUpdatePacket]] (subtype ``0x10``)
 * ... [[EnemyUpdatePacket|Artemis Packet Protocol: EnemyUpdatePacket]] (subtype ``0x04``; now apparently used for both enemies and civilians; called NpcUpdatePacket in current development version)
 * ... [[EngPlayerUpdatePacket|Artemis Packet Protocol: EngPlayerUpdatePacket]] (subtype ``0x03``)
@@ -28,8 +31,8 @@ The known packet types are listed below. The type names are derived from API pro
 * [[StationStatusPacket|Artemis Packet Protocol: StationStatusPacket]] (``0x19c6e2d4``)
 * [[VersionPacket|Artemis Packet Protocol: VersionPacket]] (``0xe548e74a``)
 * [[WelcomePacket|Artemis Packet Protocol: WelcomePacket]] (``0x6d04b3da``)
-* Unknown (``0x3de66711``) (GameStart??)
-* Unknown (``0xf5821226``)
+* Unknown (``0x3de66711``) Contains a single int (possibly a game start notification?)
+* Unknown (``0xf5821226``) Emitted frequently, but no apparent purpose
 * Unknown (``0xb83fd2c4``) (Sample data: 44:3E:00:00:00:00:00:00:64:00:00:00:00:00:00:00:04:00:00:00:05:00:00:00:EA:39:00:00:C6:38:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00)
 
 # Client to Server
