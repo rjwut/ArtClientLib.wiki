@@ -8,4 +8,5 @@ Causes the client to play a sound effect file.
 ## Message type (int)
 Always ``0x03`` for this packet class.
 
-TODO
+## Filename (string)
+Path to the file to play the sound effect from, e.g "dat/enemy-explode.wav".
