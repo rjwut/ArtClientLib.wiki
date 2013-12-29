@@ -14,11 +14,11 @@ The known packet types are listed below. The type names are derived from API pro
 * ... [[GameStartPacket|Artemis Packet Protocol: GameStartPacket]] (subtype ``0x00``)
 * ... [[JumpStatusPacket|Artemis Packet Protocol: JumpStatusPacket]] (subtypes ``0x0c`` and ``0x0d``)
 * ... [[PlayerShipDamagePacket|Artemis Packet Protocol: PlayerShipDamagePacket]] (subtype ``0x05``)
+* ... [[SoundEffectPacket|Artemis Packet Protocol: SoundEffectPacket]] (subtype ``0x03``)
 * ... Unknown (subtype ``0x07``)
 * ... Unknown (subtype ``0x08``): Contains a single float value, typically values of 0, 50 or 100, seems to relate to SoundEffectPackets.
 * ... GameNumberPacket? (subtype ``0x09``): Contains an int that appears to increase with each new game
 * ... Unknown (subtype ``0x11``): Contains no data
-* ... [[SoundEffectPacket|Artemis Packet Protocol: SoundEffectPacket]] (subtype ``0x03``)
 * Object status update packet (``0x80803df9``): Contains a single byte
 * ... [[DroneUpdatePacket|Artemis Packet Protocol: DroneUpdatePacket]] (subtype ``0x10``)
 * ... [[EnemyUpdatePacket|Artemis Packet Protocol: EnemyUpdatePacket]] (subtype ``0x04``; now apparently used for both enemies and civilians; called NpcUpdatePacket in current development version)
