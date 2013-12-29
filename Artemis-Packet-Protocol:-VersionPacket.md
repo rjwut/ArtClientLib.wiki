@@ -6,6 +6,7 @@ Gives the server version number. This packet is sent immediately after the [[Wel
 
 # Payload
 ## Unknown (int)
+The value of this can vary, even when connecting to the same version of server.
 
 ## Version (float)
 Server version number. If the client doesn't support the given version number, it should disconnect.
