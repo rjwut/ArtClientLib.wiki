@@ -3,6 +3,7 @@
 The known packet types are listed below. The type names are derived from API project class names. The value used to identify the packet type is given in hex after its name. Note: The subtype values for object status update packets correspond to the object type [[enumeration|Artemis Packet Protocol: Enumerations]], which changed significantly in Artemis 2.0. The new type values are still being confirmed.
 
 # Server to Client
+* [[BeamFiredPacket|Artemis Packet Protocol: BeamFiredPacket]] (``0xb83fd2c4``)
 * [[CommsIncomingPacket|Artemis Packet Protocol: CommsIncomingPacket]] (``0xd672c35f``)
 * [[DestroyObjectPacket|Artemis Packet Protocol: DestroyObjectPacket]] (``0xcc5a3e30``)
 * [[EngGridUpdatePacket|Artemis Packet Protocol: EngGridUpdatePacket]] (``0x077e9f3c``)
