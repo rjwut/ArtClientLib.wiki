@@ -15,6 +15,7 @@ A unique identifier assigned to the player object.
 This bit field indicates what field values are in this packet. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. (Each subsequent field indicates the bit in this bit field to which it corresponds.)
 
 ## Unknown (bit 1.1, int)
+This might be the ship targeted by the weapons console.
 
 ## Impulse (bit 1.2, float)
 Values range from 0 (all stop) to 1 (full speed).
