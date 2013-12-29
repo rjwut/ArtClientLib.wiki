@@ -18,6 +18,7 @@ The known packet types are listed below. The type names are derived from API pro
 * ... Unknown (subtype ``0x08``): Contains a single 4-byte value
 * ... GameNumberPacket? (subtype ``0x09``): Contains an int that appears to increase with each new game
 * ... Unknown (subtype ``0x11``): Contains no data
+* ... [[SoundEffectPacket|Artemis Packet Protocol: SoundEffectPacket]] (subtype ``0x03``)
 * Object status update packet (``0x80803df9``): Contains a single byte
 * ... [[DroneUpdatePacket|Artemis Packet Protocol: DroneUpdatePacket]] (subtype ``0x10``)
 * ... [[EnemyUpdatePacket|Artemis Packet Protocol: EnemyUpdatePacket]] (subtype ``0x04``; now apparently used for both enemies and civilians; called NpcUpdatePacket in current development version)
