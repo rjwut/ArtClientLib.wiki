@@ -5,6 +5,11 @@ _Packet type:_ ``0x077e9f3c``, _direction:_ in
 Updates damage to the various system grids on the ship and DAMCON team locations and status.
 
 # Payload
+
+## Unknown (byte)
+
+Values of 0 and 1 have been seen for this.
+
 ## System grid status (array)
 This contains a list of system nodes, terminated with ``0xff``. Each system node is formatted as follows:
 
