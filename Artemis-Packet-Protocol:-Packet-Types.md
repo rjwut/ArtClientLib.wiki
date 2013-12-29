@@ -13,7 +13,7 @@ The known packet types are listed below. The type names are derived from API pro
 * ... [[GameMessagePacket|Artemis Packet Protocol: GameMessagePacket]] (subtypes ``0x06`` and ``0x0a``)
 * ... [[GameStartPacket|Artemis Packet Protocol: GameStartPacket]] (subtype ``0x00``)
 * ... [[JumpStatusPacket|Artemis Packet Protocol: JumpStatusPacket]] (subtypes ``0x0c`` and ``0x0d``)
-* ... Unknown (subtype ``0x05``): Contains 8 bytes of payload data (unknown types) - seems to relate to a player ship receiving hits from enemy beams
+* ... [[PlayerShipDamagePacket|Artemis Packet Protocol: PlayerShipDamagePacket]] (subtype ``0x05``)
 * ... Unknown (subtype ``0x07``)
 * ... Unknown (subtype ``0x08``): Contains a single float value, typically values of 0, 50 or 100, seems to relate to SoundEffectPackets.
 * ... GameNumberPacket? (subtype ``0x09``): Contains an int that appears to increase with each new game
