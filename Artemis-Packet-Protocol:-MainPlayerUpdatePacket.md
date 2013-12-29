@@ -17,8 +17,10 @@ This bit field indicates what field values are in this packet. This allows packe
 ## Unknown (bit 1.1, int)
 
 ## Impulse (bit 1.2, float)
+Values range from 0 (all stop) to 1 (full speed).
 
 ## Rudder (bit 1.3, float)
+Values range from 0 (full to port/left), 0.5 (rudder amidships), to 1 (full to starboard/right).
 
 ## Top speed (bit 1.4, float)
 
