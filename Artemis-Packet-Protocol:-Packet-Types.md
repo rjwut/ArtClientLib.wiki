@@ -32,7 +32,7 @@ The known packet types are listed below. The type names are derived from API pro
 * [[VersionPacket|Artemis Packet Protocol: VersionPacket]] (``0xe548e74a``)
 * [[WelcomePacket|Artemis Packet Protocol: WelcomePacket]] (``0x6d04b3da``)
 * Unknown (``0x3de66711``) Contains a single int (possibly a game start notification?)
-* Unknown (``0xf5821226``) Emitted frequently, but no apparent purpose
+* Unknown (``0xf5821226``) Emitted frequently, but no apparent purpose (contains no additional data)
 * Unknown (``0xb83fd2c4``) (Sample data: 44:3E:00:00:00:00:00:00:64:00:00:00:00:00:00:00:04:00:00:00:05:00:00:00:EA:39:00:00:C6:38:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00)
 
 # Client to Server
