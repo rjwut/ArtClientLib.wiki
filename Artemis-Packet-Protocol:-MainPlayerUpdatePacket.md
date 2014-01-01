@@ -48,7 +48,8 @@ Values range from 0 (full to port/left), 0.5 (rudder amidships), to 1 (full to s
 ## Unknown (bit 2.7, int)
 Pitch?
 
-## Unknown (bit 2.8, int)
+## Unknown (bit 2.8, float)
+Roll? (typical values seen between -0.35 and +0.35)
 
 ## Heading (bit 3.1, float)
 A value from pi to negative pi. A value of pi corresponds to a heading of 0 degrees. The ship turns to port as the value decreases. A value of 0 corresponds to a heading of 180 degrees.
