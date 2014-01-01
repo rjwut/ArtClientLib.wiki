@@ -46,6 +46,7 @@ Values range from 0 (full to port/left), 0.5 (rudder amidships), to 1 (full to s
 ## Z position (bit 2.6, float)
 
 ## Unknown (bit 2.7, int)
+Pitch?
 
 ## Unknown (bit 2.8, int)
 
