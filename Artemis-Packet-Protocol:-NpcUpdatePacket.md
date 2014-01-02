@@ -1,8 +1,8 @@
-[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > EnemyUpdatePacket
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > NpcUpdatePacket
 
 _Packet type:_ ``0x80803df9``, _subtype:_ ``0x04``, _direction:_ in
 
-Provides updates on enemy ship status. As of Artemis 2, this packet contains updates for civilian ships, as well, and in the latest development version has been renamed to NpcUpdatePacket.
+Provides updates on NPC ship status.
 
 # Payload
 The payload consists of an array of ship entries, followed by four null (``0x00``) bytes. Since the first byte of each ship is always ``0x04``, you'll know you've reached the end when you read the first byte and get ``0x00`` instead. The fields for each ship entry are in the following order:
