@@ -22,11 +22,11 @@ The known packet types are listed below. The type names are derived from API pro
 * ... Unknown (subtype ``0x11``): Contains no data
 * Object status update packet (``0x80803df9``): Contains a single byte
 * ... [[DroneUpdatePacket|Artemis Packet Protocol: DroneUpdatePacket]] (subtype ``0x10``)
-* ... [[EnemyUpdatePacket|Artemis Packet Protocol: EnemyUpdatePacket]] (subtype ``0x04``; now apparently used for both enemies and civilians; called NpcUpdatePacket in current development version)
 * ... [[EngPlayerUpdatePacket|Artemis Packet Protocol: EngPlayerUpdatePacket]] (subtype ``0x03``)
 * ... [[GenericMeshPacket|Artemis Packet Protocol: GenericMeshPacket]] (subtype ``0x0d``?)
 * ... [[GenericUpdatePacket|Artemis Packet Protocol: GenericUpdatePacket]] (subtypes ``0x06``, ``0x07``, ``0x09``-``0x0c``, ``0x0e``)
 * ... [[MainPlayerUpdatePacket|Artemis Packet Protocol: MainPlayerUpdatePacket]] (subtype ``0x01``)
+* ... [[NpcUpdatePacket|Artemis Packet Protocol: NpcUpdatePacket]] (subtype ``0x04``)
 * ... [[StationPacket|Artemis Packet Protocol: StationPacket]] (subtype ``0x05``)
 * ... [[WeapPlayerUpdatePacket|Artemis Packet Protocol: WeapPlayerUpdatePacket]] (subtype ``0x02``)
 * ... [[WhaleUpdatePacket|Artemis Packet Protocol: WhaleUpdatePacket]] (subtype ``0x0f``)
