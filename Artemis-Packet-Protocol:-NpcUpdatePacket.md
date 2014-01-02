@@ -39,9 +39,9 @@ Indicates what type of ship this is. (see [[Enumerations|Artemis Packet Protocol
 
 ## Z position (bit 2.2, float)
 
-## Unknown (bit 2.3, float)
+## Pitch (bit 2.3, float)
 
-## Steering? (bit 2.4, float)
+## Roll (bit 2.4, float)
 
 ## Heading (bit 2.5, float)
 
@@ -88,15 +88,15 @@ This field appears to contain a different value for each side in the conflict. S
 
 ## Unknown (bit 5.2, int)
 
-## Shield frequency A (bit 5.3, float)
+## Unknown (bit 5.3, float)
 
-## Shield frequency B (bit 5.4, float)
+## Unknown (bit 5.4, float)
 
-## Shield frequency C (bit 5.5, float)
+## Unknown (bit 5.5, float)
 
-## Shield frequency D (bit 5.6, float)
+## Unknown (bit 5.6, float)
 
-## Shield frequency E (bit 5.7, float)
+## Unknown (bit 5.7, float)
 
 ## Unknown (bit 5.8, float)
 
@@ -104,12 +104,12 @@ This field appears to contain a different value for each side in the conflict. S
 
 ## Unknown (bit 6.2, float)
 
-## Unknown (bit 6.3, float)
+## Shield frequency A (bit 6.3, float)
 
-## Unknown (bit 6.4, float)
+## Shield frequency B (bit 6.4, float)
 
-## Unknown (bit 6.5, float)
+## Shield frequency C (bit 6.5, float)
 
-## Unknown (bit 6.6, float)
+## Shield frequency D (bit 6.6, float)
 
-## Unknown (bit 6.7, float)
+## Shield frequency E (bit 6.7, float)
