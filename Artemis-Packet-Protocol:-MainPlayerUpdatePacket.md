@@ -46,10 +46,10 @@ Values range from 0 (full to port/left), 0.5 (rudder amidships), to 1 (full to s
 ## Z position (bit 2.6, float)
 
 ## Pitch (bit 2.7, float)
-A value between -1 (bow pointing straight "up") and 1 (bow pointing straight "down"). When not climbing or diving, the ship typically has a pitch at or very close to 0.
+Not sure about the values on this yet, but I think a value of -1 makes the bow point straight "up", 1  makes the bow point straight "down", and 0 levels it out.
 
 ## Roll (bit 2.8, float)
-A value between -1 (port side pointing straight "up") and 1 (port side pointing straight "down"). When not turning while in motion, the ship typically has a roll at or very close to 0.
+Not sure about the values on this yet, but I think a value of -1 makes the port side point straight "up", 1 makes the port side point straight "down", and 0 levels it out.
 
 ## Heading (bit 3.1, float)
 A value from pi to negative pi. A value of pi corresponds to a heading of 0 degrees. The ship turns to port as the value decreases. A value of 0 corresponds to a heading of 180 degrees.
