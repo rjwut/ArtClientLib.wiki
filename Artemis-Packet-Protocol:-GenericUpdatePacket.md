@@ -28,9 +28,11 @@ This bit field indicates what field values are in this entry. This allows packet
 
 ## Unknown (bit 4, int) (mines, nebulae, torpedoes, and asteroids only)
 
-## Unknown (bit 5, int)
+## Unknown (bit 5, float)
+Appears to relate to torpedoes.
 
-## Unknown (bit 6, int)
+## Unknown (bit 6, float)
+Appears to relate to torpedoes.
 
 ## Unknown (bit 7, int)
 Appears to relate to torpedoes.
