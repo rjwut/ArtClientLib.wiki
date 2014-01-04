@@ -30,9 +30,9 @@ Always "WHALE" in non-custom missions.
 
 ## Z position (bit 1.6, float)
 
-## Unknown (bit 1.7, int)
+## Pitch (bit 1.7, float)
 
-## Unknown (bit 1.8, int)
+## Roll (bit 1.8, float)
 
 ## Heading (bit 2.1, float)
 
