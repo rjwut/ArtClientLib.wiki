@@ -19,7 +19,7 @@ The known packet types are listed below. The type names are derived from API pro
 * ... Unknown (subtype ``0x07``)
 * ... Unknown (subtype ``0x08``): Contains a single float value, typically values of 0, 50 or 100, seems to relate to SoundEffectPackets.
 * ... GameNumberPacket? (subtype ``0x09``): Contains an int that appears to increase with each new game
-* ... Unknown (subtype ``0x11``): Contains no data
+* ... Unknown (subtype ``0x11``): Contains no data; toggle key capture?
 * Object status update packet (``0x80803df9``): Contains a single byte
 * ... [[DroneUpdatePacket|Artemis Packet Protocol: DroneUpdatePacket]] (subtype ``0x10``)
 * ... [[EngPlayerUpdatePacket|Artemis Packet Protocol: EngPlayerUpdatePacket]] (subtype ``0x03``)
