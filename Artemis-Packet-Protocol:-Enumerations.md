@@ -82,6 +82,18 @@ To other ships:
 * ``0x00``: warp
 * ``0x01``: jump
 
+# Elite abilities
+_Note: Elite abilities can stack, in which case the values are added together. For example, cloak and warp would be ``0x14``._
+
+* ``0x01``: Stealth
+* ``0x02``: LowVis
+* ``0x04``: Cloak
+* ``0x08``: HET
+* ``0x10``: Warp
+* ``0x20``: Teleport
+* ``0x40``: Tractor
+* ``0x80``: Drones
+
 # Main screen view
 * ``0x00``: fore
 * ``0x01``: port
