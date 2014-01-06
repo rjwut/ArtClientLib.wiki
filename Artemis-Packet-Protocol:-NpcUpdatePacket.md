@@ -63,9 +63,11 @@ Indicates what type of ship this is. (see [[Enumerations|Artemis Packet Protocol
 
 ## Unknown (bit 3.6, byte)
 
-## Elite? (bit 3.7, int)
+## Elite abilities (bit 3.7, int)
+Contains a bit field describing the elite abilities this ship has (see [[Enumerations|Artemis Packet Protocol: Enumerations]]: Elite abilities). _Note: This seems to be completely accurate for ships that have elite abilities, but ships that don't still seem to have some bits enabled on this field, when one would expect that all bits should be off._
 
-## Elite abilities? (bit 3.8, int)
+## Active elite abilities (bit 3.8, int)
+Contains a bit field describing the elite abilities that are currently active on this ship (see [[Enumerations|Artemis Packet Protocol: Enumerations]]: Elite abilities).
 
 ## Scanned? (bit 4.1, int)
 
