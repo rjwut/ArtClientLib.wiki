@@ -83,7 +83,7 @@ To other ships:
 * ``0x01``: jump
 
 # Elite abilities
-_Note: Elite abilities can stack, in which case the values are added together. For example, cloak and warp would be ``0x14``._
+_Note: Elite abilities can stack, in which case the values are ORed together. For example, cloak and warp would be ``0x14``._
 
 * ``0x01``: Stealth
 * ``0x02``: LowVis
