@@ -85,14 +85,17 @@ To other ships:
 # Elite abilities
 _Note: Elite abilities can stack, in which case the values are ORed together. For example, cloak and warp would be ``0x14``._
 
-* ``0x01``: Stealth
-* ``0x02``: LowVis
-* ``0x04``: Cloak
-* ``0x08``: HET
-* ``0x10``: Warp
-* ``0x20``: Teleport
-* ``0x40``: Tractor
-* ``0x80``: Drones
+* ``0x0001``: Stealth
+* ``0x0002``: LowVis
+* ``0x0004``: Cloak
+* ``0x0008``: HET
+* ``0x0010``: Warp
+* ``0x0020``: Teleport
+* ``0x0040``: Tractor
+* ``0x0080``: Drones
+* ``0x0100``: Anti-Mine
+* ``0x0200``: Anti-Torp
+* ``0x0400``: Shield Drain
 
 # Main screen view
 * ``0x00``: fore
