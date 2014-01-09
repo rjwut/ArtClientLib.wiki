@@ -2,7 +2,7 @@
 
 _Packet type:_ ``0x4c821d3c``, _subtype:_ ``0x14``, direction: out
 
-Informs the server that the player at this station pressed a particular key. This is used for custom mission scripts to allow keystrokes to trigger events. This packet should only be sent when keystroke capture is enabled for the station in question. Keystroke capture is always enabled for the game master station; other stations require the script to activate keystroke capture first.
+Informs the server that the player at this station pressed a particular key. This is used for custom mission scripts to allow keystrokes to trigger events. This packet should only be sent when keystroke capture is enabled for the station in question. Keystroke capture is always enabled for the game master station; other stations require the script to [[activate keystroke capture|Artemis Packet Protocol: KeyCaptureTogglePacket]] first.
 
 # Payload
 ## Action Type (int)
