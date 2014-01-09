@@ -48,6 +48,7 @@ The known packet types are listed below. The type names are derived from API pro
 * ... [[HelmRequestDockPacket|Artemis Packet Protocol: HelmRequestDockPacket]] (subtype ``0x07``)
 * ... [[HelmSetWarpPacket|Artemis Packet Protocol: HelmSetWarpPacket]] (subtype ``0x00``)
 * ... [[HelmToggleReversePacket|Artemis Packet Protocol: HelmToggleReversePacket]] (subtype ``0x18``)
+* ... [[KeystrokePacket|Artemis Packet Protocol: KeystrokePacket]] (subtype ``0x14``)
 * ... [[ReadyPacket|Artemis Packet Protocol: ReadyPacket]] (subtype ``0x0f``)
 * ... [[ReadyPacket2|Artemis Packet Protocol: ReadyPacket2]] (subtype ``0x19``)
 * ... [[SciScanPacket|Artemis Packet Protocol: SciScanPacket]] (subtype ``0x13``)
