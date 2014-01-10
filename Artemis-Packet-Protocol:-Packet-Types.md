@@ -30,6 +30,7 @@ The known packet types are listed below. The type names are derived from API pro
 * ... [[StationPacket|Artemis Packet Protocol: StationPacket]] (subtype ``0x05``)
 * ... [[WeapPlayerUpdatePacket|Artemis Packet Protocol: WeapPlayerUpdatePacket]] (subtype ``0x02``)
 * ... [[WhaleUpdatePacket|Artemis Packet Protocol: WhaleUpdatePacket]] (subtype ``0x0f``)
+* ... [[UnknownPacket|Artemis Packet Protocol: UnknownPacket]] (subtype ``0x00``)
 * [[StationStatusPacket|Artemis Packet Protocol: StationStatusPacket]] (``0x19c6e2d4``)
 * [[VersionPacket|Artemis Packet Protocol: VersionPacket]] (``0xe548e74a``)
 * [[WelcomePacket|Artemis Packet Protocol: WelcomePacket]] (``0x6d04b3da``)
