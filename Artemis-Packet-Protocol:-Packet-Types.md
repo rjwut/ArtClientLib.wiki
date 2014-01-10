@@ -74,4 +74,4 @@ The known packet types are listed below. The type names are derived from API pro
 * ... [[HelmJumpPacket|Artemis Packet Protocol: HelmJumpPacket]] (subtype ``0x05``)
 * ... [[HelmSetImpulsePacket|Artemis Packet Protocol: HelmSetImpulsePacket]] (subtype ``0x00``)
 * ... [[HelmSetSteeringPacket|Artemis Packet Protocol: HelmSetSteeringPacket]] (subtype ``0x01``)
-* Unknown Packet (``0xc2bee72e``)
+* Unknown Packet (``0xc2bee72e``)  ??Possibly related to Weapons station.
