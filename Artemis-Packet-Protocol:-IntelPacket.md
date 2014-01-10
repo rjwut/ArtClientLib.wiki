@@ -9,6 +9,7 @@ Contains intel about another ship. Intel on allied ships and biomechs is sent ri
 The ID of the ship to which this intel pertains.
 
 ## Unknown (byte)
+??Solo game, only value 3 was here.
 
 ## Intel (string)
 The intel message about the ship.
