@@ -13,3 +13,4 @@ Only seen a value of 1 for this field.
 
 ## Unknown (float)
 Seen values of 1.0 and 2.0 for this field. Values of 1.0 seem to correspond to taking hits to the shields, and 2.0 seem to be when the hull is hit instead.
+?? in a separate solo game, observed 1.0 and 0.998004.  game had no hull hits.
