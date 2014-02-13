@@ -24,39 +24,3 @@ route delete <your_ip>
 
 # Hex Editor
 A good hex editor is also useful, especially one which will allow you to select a sequence of bytes and show you various interpretations of them. ([Hex Fiend](http://ridiculousfish.com/hexfiend/) is recommended for Mac users.)
-
-# Utility Classes
-The original author of ArtClientLib created several utility classes that you might find useful. Here are his notes on them:
-
-Another disclaimer: most of these are not really stand-alone utilities; I 
-modify them as needed before running.
-
-`RawPacketDumper` - As its name implies, if things are just going downhill
-and you just want the hex. 
-
-`PacketDemystifier` - Uses some black magic and educated guessing to attempt
-to simplify the process of extrapolating what types of fields (IE: int, byte,
-float, etc.) are where in a packet. Not perfect, and not very fancy (sorry,
-no machine learning here!) but proved quite helpful in the transition from
-1.661 to 1.700.
-
-`test.ObjectParsingTests` - A JUnit test to make sure the 
-packet parsing works as expected for all packets seen so far. If you get
-a crash, it should dump the raw packet out; throw it in the appropriate
-test here, and get to work! Note that any or all of these could become
-invalid with new releases.
-
-`util.ObjectParser` - Super helpful and flexible class for parsing raw packet
-data into actual usable stuff. It's not very well-documented, and some of the 
-terminology may be strange or misleading---it's based off my initial
-assumptions, and I never felt a need to change the terms after I got a better
-grasp of the packet structures---so check out the many many usages in just
-about any of the incoming packets.
-
-`net.PacketParser` - Reads in raw bytes and spits out `ArtemisPacket`s. If
-you create a new packet type, you'll have to parse it out in here. This is
-one of those bits of code that's very legacy and not pretty, but I haven't
-had the time or drive to make it better; it works well enough for now. 
-This class also has a bunch of static util methods for extracting 
-little-endian (Lend) numbers from raw bytes, as well as going the other way.
-For reading, though, you will probably want to be using `ObjectParser`.
