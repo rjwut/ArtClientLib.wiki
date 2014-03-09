@@ -90,21 +90,24 @@ This field appears to contain a different value for each side in the conflict. S
 
 ## Unknown (bit 5.2, int)
 
-## Unknown (bit 5.3, float)
+## Damage to Beams (bit 5.3, float)
+Contains a float from 0.0 to 1.0. If non-zero it means this subsystem is damaged. In the stock client, damaged systems can be seen via the Science console.
 
-## Unknown (bit 5.4, float)
+This value will slowly decrease back to 0.0 (at least in a Solo game) as the ship tries to repair itself.
 
-## Unknown (bit 5.5, float)
+## Damage to Torpedoes (bit 5.4, float)
 
-## Unknown (bit 5.6, float)
+## Damage to Sensors (bit 5.5, float)
 
-## Unknown (bit 5.7, float)
+## Damage to Maneuvering (bit 5.6, float)
 
-## Unknown (bit 5.8, float)
+## Damage to Impulse (bit 5.7, float)
 
-## Unknown (bit 6.1, float)
+## Damage to Warp (bit 5.8, float)
 
-## Unknown (bit 6.2, float)
+## Damage to Fore Shields (bit 6.1, float)
+
+## Damage to Aft Shields (bit 6.2, float)
 
 ## Shield frequency A (bit 6.3, float)
 
