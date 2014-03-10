@@ -93,8 +93,8 @@ What type of drive the ship has. (see [[Enumerations|Artemis Packet Protocol: En
 
 ## Reverse (bit 5.4, byte)
 
-## Unknown (bit 5.5, int)
-Value of 0 seen.
+## Unknown (bit 5.5, float)
+Values of 0 and -1 seen (most commonly 0).
 
 ## Unknown (bit 5.6, byte)
 Value of 2 seen.
