@@ -18,7 +18,8 @@ This bit field indicates what field values are in this packet. This allows packe
 
 ## X position (bit 1.2, float)
 
-## Unknown (bit 1.3, int)
+## Unknown (bit 1.3, float)
+Values seen to range from approx -0.01 to approx 53.7.
 
 ## Z position (bit 1.4, float)
 
