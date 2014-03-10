@@ -27,12 +27,13 @@ This bit field indicates what field values are in this entry. This allows packet
 ## Name (bit 4, string) (anomalies, black holes and monsters only)
 
 ## Unknown (bit 4, int) (mines, nebulae, torpedoes, and asteroids only)
+* Might be a float, ranging from -1 to 1 for torpedoes.
 
 ## Unknown (bit 5, float)
-Appears to relate to torpedoes.
+Appears to relate to torpedoes. Value ranges from -1 to 1.
 
 ## Unknown (bit 6, float)
-Appears to relate to torpedoes.
+Appears to relate to torpedoes. Value ranges from -1 to 1.
 
 ## Unknown (bit 7, int)
 Appears to relate to torpedoes.
