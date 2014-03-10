@@ -38,8 +38,11 @@ Always "WHALE" in non-custom missions.
 
 ## Unknown (bit 2.2, int)
 
-## Unknown (bit 2.3, int)
+## Unknown (bit 2.3, float)
+Values range from 0 to 1.
 
-## Unknown (bit 2.4, int)
+## Unknown (bit 2.4, float)
+Values range up to 1 (lowest value seen so far is approx 0.855, minimum _might_ be 0).
 
-## Unknown (bit 2.5, int)
+## Unknown (bit 2.5, float)
+Values range unknown, minimum seen is approx 0.5, maximum seen is approx 1.36.
