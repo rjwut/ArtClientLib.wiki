@@ -28,5 +28,5 @@ This contains a list of DAMCON teams, terminated with ``0xfe``. Each DAMCON team
 5. Current Y coordinate (int)
 6. Goal Z coordinate (int)
 7. Current Z coordinate (int)
-8. Progress (float)
+8. Progress (float), values between 0.0 and 1.0. Decreases to 0.0 as the team walks towards the *next* node.
 9. Number of team members (int)
