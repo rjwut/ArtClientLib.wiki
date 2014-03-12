@@ -11,7 +11,7 @@ Updates damage to the various system grids on the ship and DAMCON team locations
 Values of 0 and 1 have been seen for this.
 
 ## System grid status (array)
-This contains a list of system nodes, terminated with ``0xff``. Each system node is formatted as follows:
+This contains a list of system nodes, terminated with ``0xff00`` (short). Each system node is formatted as follows:
 
 1. X coordinate (byte)
 2. Y coordinate (byte)
@@ -19,7 +19,7 @@ This contains a list of system nodes, terminated with ``0xff``. Each system node
 4. Damage (float)
 
 ## DAMCON team status (array)
-This contains a list of DAMCON teams, terminated with ``0xfe``. Each DAMCON team is formatted as follows:
+This contains a list of DAMCON teams, terminated with ``0xfe`` (byte). Each DAMCON team is formatted as follows:
 
 1. Team number (byte, this value minus ``0x0a``)
 2. Goal X coordinate (int)
