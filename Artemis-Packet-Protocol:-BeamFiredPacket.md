@@ -17,7 +17,7 @@ Notifies the client that beam weapon has been fired.
 
 # Beam port (int)
  For ships with more than one beam port / beam emitter / gun (think "firing arcs"), from which one did the beam originate from.
- These are linked to the order of the <beam_port>s in shipData.xml. For example, in a TNS light cruiser, 0 means the starboard firing arc, and 1 the portside firing arc; in a kralien dreadnaught 2 is the aft firing arc.
+ These are linked to the order of the `<beam_port>`s in shipData.xml. For example, in a TNS light cruiser, 0 means the starboard firing arc, and 1 the portside firing arc; in a kralien dreadnaught 2 is the aft firing arc.
 
 # Unknown (int)
  ?? observed values only of 1 and 4.
