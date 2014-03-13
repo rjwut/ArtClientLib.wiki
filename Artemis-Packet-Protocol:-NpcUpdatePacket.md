@@ -48,7 +48,8 @@ Indicates what type of ship this is. (see [[Enumerations|Artemis Packet Protocol
 
 ## Velocity (bit 2.6, float)
 
-## Unknown (bit 2.7, byte)
+## Surrender (bit 2.7, byte)
+ 1 if the ship has surrendered.
 
 ## Unknown (bit 2.8, short)
 
