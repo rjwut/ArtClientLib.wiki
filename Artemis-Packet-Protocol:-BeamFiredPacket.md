@@ -33,7 +33,9 @@ Notifies the client that beam weapon has been fired.
 
 # Relative impact point X coordinate (float)
  Artemis calculates the impact point relative to the center of the target (e.g. for rendering the explosion).
- Units seem to be relative to the ones used in the ship's editor, around -100/+100 for a 200-meter-long ship.
+
+ Units seem to be meters (or whatever unit distance is measured in).
+
  A negative value means an impact on the target's starboard. A positive value means impact on portside.
 
 # Relative impact point Z coordinate (float)
