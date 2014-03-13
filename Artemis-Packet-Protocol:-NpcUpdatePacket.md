@@ -21,7 +21,8 @@ Name assigned to the enemy vessel.
 
 ## Unknown (bit 1.2, float)
 
-## Unknown (bit 1.3, float)
+## Rudder (bit 1.3, float)
+Values range from 0 (full to port/left), 0.5 (rudder amidships), to 1 (full to starboard/right).
 
 ## Max impulse (bit 1.4, float)
 
