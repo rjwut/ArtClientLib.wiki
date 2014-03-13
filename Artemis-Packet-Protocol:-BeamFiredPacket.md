@@ -31,17 +31,17 @@ Notifies the client that beam weapon has been fired.
 # Target object ID (int)
  The ID of the object which was struck by the beam.
 
-# Relative impact point X coordinate (float)
- Artemis calculates the impact point relative to the center of the target (e.g. for rendering the explosion).
+# Impact point relative X coordinate (float)
+ Artemis calculates the impact point relative to the center of the target (e.g. for rendering the explosion and making sure the beam will fly towards exactly the point on the hull that the weapons officer was shooting at. This might mean that beams can curve their trajectory while flying).
 
  Units seem to be meters (or whatever unit distance is measured in).
 
  A negative value means an impact on the target's starboard. A positive value means impact on portside.
 
-# Relative impact point Z coordinate (float)
+# Impact point relative Z coordinate (float)
  A positive value means an impact on the target's topside, a negative value means underside (belly or belowdecks).
 
-# Relative impact point Y coordinate (float)
+# Impact point relative Y coordinate (float)
  A positive value means an impact on the target's fore, a negative value means aft.  
  
 
