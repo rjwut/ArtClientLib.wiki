@@ -26,20 +26,22 @@ Notifies the client that beam weapon has been fired.
  ?? observed values only of 1 and 4.
 
 # Origin object ID (int)
-The ID of the object which fired the beam.
+ The ID of the object which fired the beam.
 
 # Target object ID (int)
-The ID of the object which was struck by the beam.
+ The ID of the object which was struck by the beam.
 
-# Horizontal manual bearing (float)
-  Horizontal bearing (or azimuth) of the beam, in degrees. Most probably relative to the relative bearing of the enemy vessel: it's positive when shooting manually to the right of the center of the enemy, and negative if shooted to the left.
+# Relative impact point X coordinate (float)
+ Artemis calculates the impact point relative to the center of the target (e.g. for rendering the explosion).
+ Units seem to be relative to the ones used in the ship's editor, around -100/+100 for a 200-meter-long ship.
+ A negative value means an impact on the target's starboard. A positive value means impact on portside.
 
-# Vertical manual bearing (float)
-  Vertical bearing (or astronomical altitude) of the beam, in degrees. Positive when shooting up from the enemy vessel, negative if shooting below. Probably relative to the horizontal plane between shooter and target, but need to test by diving/rising the player's vessel.
+# Relative impact point Z coordinate (float)
+ A positive value means an impact on the target's topside, a negative value means underside (belly or belowdecks).
 
-# Manual relative distance (float)
- Only for manual beams. Difference between the distance from the shooter to the target, and from the target to the point of impact.
- If less than zero, the beam flew past the centerpoint of the target before impacting. If more than zero, the beam impacted before reaching the centerpoint of the target.
+# Relative impact point Y coordinate (float)
+ A positive value means an impact on the target's fore, a negative value means aft.  
+ 
 
 # Mode (int)
  0 when shooting in auto mode, 1 when shooting in manual mode.
