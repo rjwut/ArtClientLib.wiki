@@ -92,24 +92,8 @@ This field appears to contain a different value for each side in the conflict. S
 
 ## Unknown (bit 5.2, int)
 
-## Damage to Beams (bit 5.3, float)
-Contains a float from 0.0 to 1.0. If non-zero it means this subsystem is damaged. In the stock client, damaged systems can be seen via the Science console.
-
-This value will slowly decrease back to 0.0 (at least in a Solo game) as the ship tries to repair itself.
-
-## Damage to Torpedoes (bit 5.4, float)
-
-## Damage to Sensors (bit 5.5, float)
-
-## Damage to Maneuvering (bit 5.6, float)
-
-## Damage to Impulse (bit 5.7, float)
-
-## Damage to Warp (bit 5.8, float)
-
-## Damage to Fore Shields (bit 6.1, float)
-
-## Damage to Aft Shields (bit 6.2, float)
+## System damage (bits 5.3 - 6.2, float array)
+An array of float values. Each active bit represents a single ship system (see [[Enumerations|Artemis Packet Protocol: Enumerations]]: Ship systems). A system with a damage value of 0.0 is undamaged; a higher value (up to 1.0) means the system is damaged. In the stock client, damaged systems can be seen via the science console. Barring further damage or actions by a custom script, damage values gradually decrease as the ship is repaired, until it returns to 0.0.
 
 ## Shield frequency A (bit 6.3, float)
 
