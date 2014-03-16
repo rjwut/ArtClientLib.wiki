@@ -90,7 +90,8 @@ This field appears to contain a different value for each side in the conflict. S
 
 ## Unknown (bit 5.1, int)
 
-## Unknown (bit 5.2, int)
+## Unknown (bit 5.2, float)
+Observed values of 0 and -100000.
 
 ## System damage (bits 5.3 - 6.2, float array)
 An array of float values. Each active bit represents a single ship system (see [[Enumerations|Artemis Packet Protocol: Enumerations]]: Ship systems). A system with a damage value of 0.0 is undamaged; a higher value (up to 1.0) means the system is damaged. In the stock client, damaged systems can be seen via the science console. Barring further damage or actions by a custom script, damage values gradually decrease as the ship is repaired, until it returns to 0.0.
