@@ -4,6 +4,8 @@ _Packet type:_ ``0x80803df9``, _subtype:_ ``0x03``, _direction:_ in
 
 Engineering-related player status updates.
 
+This packet is received only at the Engineering console. Any other stations do *not* get updates about the engineering status.
+
 # Payload
 ## Object type (byte)
 Always ``0x03`` (engineering bridge station).
