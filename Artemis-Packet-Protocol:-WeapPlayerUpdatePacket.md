@@ -4,6 +4,8 @@ _Packet type:_ ``0x80803df9``, _subtype:_ ``0x02``, _direction:_ in
 
 Weapons-related player status updates.
 
+This packet is received only at the Weapons console. Any other stations do *not* get updates about the torpedo tube status.
+
 # Payload
 
 ## Object type (byte)
