@@ -29,6 +29,7 @@ Stations only have one shield, but all shielded objects in Artemis are encoded w
 The index of this station. Each station will have a unique index from 0 to (number of stations - 1). In a standard solo game, DS1 is 0, DS2 is 1, DS3 is 2, and DS4 is 3.
 
 ## Unknown (bit 1.5, int)
+Observed value of 1000. This field might be the "Ship Type", because in ShipData.xml, stations are assigned uniqueID 1000. If this is true, we'll see more possible values when Artemis 2.1 is released. 
 
 ## X position (bit 1.6, float)
 
