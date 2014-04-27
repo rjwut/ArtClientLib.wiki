@@ -20,10 +20,12 @@ This bit field indicates what field values are in this packet. This allows packe
 
 ## Unknown (bit 1.3, float)
 Values seen to range from approx -0.01 to approx 53.7.
+Might be related to pitch/yaw.
 
 ## Z position (bit 1.4, float)
 
 ## Unknown (bit 1.5, int)
+Might be a float related to pitch/yaw.
 
 ## Y position (bit 1.6, float)
 
