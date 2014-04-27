@@ -22,3 +22,6 @@ This array contains nine elements of one byte each. Each element indicates the s
 9. Game master
 
 Note that the helm, weapons, engineering, and game master stations permit only one client to claim them. Once they've been claimed, their status will report as unavailable to other clients. All other stations will remain available to other clients when claimed.
+
+## Unknown (int)
+Value of 0 observed.
