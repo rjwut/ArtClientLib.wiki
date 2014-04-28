@@ -36,7 +36,7 @@ The known packet types are listed below. The type names are derived from API pro
 * [[StationStatusPacket|Artemis Packet Protocol: StationStatusPacket]] (``0x19c6e2d4``)
 * [[VersionPacket|Artemis Packet Protocol: VersionPacket]] (``0xe548e74a``)
 * [[WelcomePacket|Artemis Packet Protocol: WelcomePacket]] (``0x6d04b3da``)
-* Unknown (``0x3de66711``) Contains a single int (possibly a game start notification?)
+* [[DifficultyPacket|Artemis Packet Protocol: DifficultyPacket]] (``0x3de66711``) 
 * Unknown (``0xf5821226``) Emitted frequently, but no apparent purpose (contains no additional data)
 
 
