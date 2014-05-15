@@ -18,11 +18,9 @@ The known packet types are listed below. The type names are derived from API pro
 * ... [[PlayerShipDamagePacket|Artemis Packet Protocol: PlayerShipDamagePacket]] (subtype ``0x05``)
 * ... [[SkyboxPacket|Artemis Packet Protocol: SkyboxPacket]] (subtype ``0x09``)
 * ... [[SoundEffectPacket|Artemis Packet Protocol: SoundEffectPacket]] (subtype ``0x03``)
-* ... Unknown (subtype ``0x07``): Contains three floats: map cordinates of vessels with special abilities. Could relate to cloak/decloak graphical effects.
-* ... Unknown (subtype ``0x08``): Contains a single float value, typically values of 0, 50 or 100, seems to relate to SoundEffectPackets.
 * ... [[GameOverReason|Artemis Packet Protocol: GameOverReason]] (subtype ``0x14``)
 * ... [[GameOverStats|Artemis Packet Protocol: GameOverStats]] (subtype ``0x15``)
-* Object status update packet (``0x80803df9``): Contains a single byte
+* Object status update packet (``0x80803df9``):
 * ... [[DroneUpdatePacket|Artemis Packet Protocol: DroneUpdatePacket]] (subtype ``0x10``)
 * ... [[EngPlayerUpdatePacket|Artemis Packet Protocol: EngPlayerUpdatePacket]] (subtype ``0x03``)
 * ... [[GenericMeshPacket|Artemis Packet Protocol: GenericMeshPacket]] (subtype ``0x0d``?)
@@ -32,14 +30,16 @@ The known packet types are listed below. The type names are derived from API pro
 * ... [[StationPacket|Artemis Packet Protocol: StationPacket]] (subtype ``0x05``)
 * ... [[WeapPlayerUpdatePacket|Artemis Packet Protocol: WeapPlayerUpdatePacket]] (subtype ``0x02``)
 * ... [[WhaleUpdatePacket|Artemis Packet Protocol: WhaleUpdatePacket]] (subtype ``0x0f``)
-* ... [[UnknownPacket|Artemis Packet Protocol: UnknownPacket]] (subtype ``0x00``)
 * [[StationStatusPacket|Artemis Packet Protocol: StationStatusPacket]] (``0x19c6e2d4``)
 * [[VersionPacket|Artemis Packet Protocol: VersionPacket]] (``0xe548e74a``)
 * [[WelcomePacket|Artemis Packet Protocol: WelcomePacket]] (``0x6d04b3da``)
 * [[DifficultyPacket|Artemis Packet Protocol: DifficultyPacket]] (``0x3de66711``) 
 * Heartbeat (``0xf5821226``) Emitted frequently, but no apparent purpose (contains no additional data)
-
-
+* Unknown
+** ``0xf754c8fe`` subtype ``0x07``: Contains three floats: map cordinates of vessels with special abilities. Could relate to cloak/decloak graphical effects.
+** ``0xf754c8fe`` subtype ``0x08``: Contains a single float value, typically values of 0, 50 or 100, seems to relate to SoundEffectPackets.
+** ``0x80803df9`` subtype ``0x00``
+** ``0xf5821226``: Emitted frequently, but no apparent purpose (contains no additional data). Heartbeat packet, perhaps?
 # Client to Server
 * [[AudioCommandPacket|Artemis Packet Protocol: AudioCommandPacket]] (``0x6aadc57f``)
 * [[CommsOutgoingPacket|Artemis Packet Protocol: CommsOutgoingPacket]] (``0x574c4c4b``)
@@ -77,4 +77,5 @@ The known packet types are listed below. The type names are derived from API pro
 * ... [[HelmJumpPacket|Artemis Packet Protocol: HelmJumpPacket]] (subtype ``0x05``)
 * ... [[HelmSetImpulsePacket|Artemis Packet Protocol: HelmSetImpulsePacket]] (subtype ``0x00``)
 * ... [[HelmSetSteeringPacket|Artemis Packet Protocol: HelmSetSteeringPacket]] (subtype ``0x01``)
-* Unknown Packet (``0xc2bee72e``)  ??Possibly related to Weapons station.
+* Unknown
+** ``0xc2bee72e``: Possibly related to Weapons station
