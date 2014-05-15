@@ -2,8 +2,8 @@
 
 _Packet type:_ ``0x3de66711``, _direction:_ in
 
-sent when starting the game, provides clients with the difficulty level
+Informs clients of the difficulty level when starting or connecting to a game.
 
 # Payload
 ## Difficulty (int)
-The difficulty level from the server.
+The difficulty level (a value from 1 to 11)
