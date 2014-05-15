@@ -33,8 +33,7 @@ The known packet types are listed below. The type names are derived from API pro
 * [[StationStatusPacket|Artemis Packet Protocol: StationStatusPacket]] (``0x19c6e2d4``)
 * [[VersionPacket|Artemis Packet Protocol: VersionPacket]] (``0xe548e74a``)
 * [[WelcomePacket|Artemis Packet Protocol: WelcomePacket]] (``0x6d04b3da``)
-* [[DifficultyPacket|Artemis Packet Protocol: DifficultyPacket]] (``0x3de66711``) 
-* Heartbeat (``0xf5821226``) Emitted frequently, but no apparent purpose (contains no additional data)
+* [[DifficultyPacket|Artemis Packet Protocol: DifficultyPacket]] (``0x3de66711``)
 * Unknown:
 * ... ``0xf754c8fe`` subtype ``0x07``: Contains three floats: map cordinates of vessels with special abilities. Could relate to cloak/decloak graphical effects.
 * ... ``0xf754c8fe`` subtype ``0x08``: Contains a single float value, typically values of 0, 50 or 100, seems to relate to SoundEffectPackets.
