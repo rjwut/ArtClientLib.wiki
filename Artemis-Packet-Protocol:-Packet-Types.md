@@ -18,7 +18,7 @@ The known packet types are listed below. The type names are derived from API pro
 * ... [[PlayerShipDamagePacket|Artemis Packet Protocol: PlayerShipDamagePacket]] (subtype ``0x05``)
 * ... [[SkyboxPacket|Artemis Packet Protocol: SkyboxPacket]] (subtype ``0x09``)
 * ... [[SoundEffectPacket|Artemis Packet Protocol: SoundEffectPacket]] (subtype ``0x03``)
-* ... [[GameOverReason|Artemis Packet Protocol: GameOverReason]] (subtype ``0x14``)
+* ... [[GameOverReasonPacket|Artemis Packet Protocol: GameOverReason]] (subtype ``0x14``)
 * ... [[GameOverStats|Artemis Packet Protocol: GameOverStats]] (subtype ``0x15``)
 * Object status update packet (``0x80803df9``):
 * ... [[DroneUpdatePacket|Artemis Packet Protocol: DroneUpdatePacket]] (subtype ``0x10``)
