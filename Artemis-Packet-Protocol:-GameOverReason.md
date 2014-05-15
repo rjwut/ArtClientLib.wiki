@@ -5,7 +5,7 @@ _Packet type:_ ``0xf754c8fe``, _message type:_ ``0x14``, _direction:_ in
 Provides the reason why the game ended.
 
 # Payload
-# Unknown (int)
+## Unknown (int)
 
-# Text (string array)
+## Text (string array)
 Text describing why the game ended. Each string is one line.
