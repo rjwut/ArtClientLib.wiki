@@ -16,7 +16,8 @@ A unique identifier assigned to this object.
 ## Bit field (byte)
 This bit field indicates what field values are in this entry. This allows packets to be shorter by only including the values to be updated rather than all of them every time. If a bit is set to 1, that data value is included. (Each subsequent field indicates the bit in this bit field to which it corresponds.)
 
-## Unknown (byte) (always present for torpedoes)
+## Unknown (byte)
+This field always appears to be present for torpedoes.
 
 ## X position (bit 1, float)
 
@@ -26,8 +27,8 @@ This bit field indicates what field values are in this entry. This allows packet
 
 ## Name (bit 4, string) (anomalies, black holes and monsters only)
 
-## Unknown (bit 4, int) (mines, nebulae, torpedoes, and asteroids only)
-* Might be a float, ranging from -1 to 1 for torpedoes.
+## Unknown (bit 4, 4 bytes) (mines, nebulae, torpedoes, and asteroids only)
+Might be a float, ranging from -1 to 1 for torpedoes.
 
 ## Unknown (bit 5, float)
 Appears to relate to torpedoes. Value ranges from -1 to 1.
