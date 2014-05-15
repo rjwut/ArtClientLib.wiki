@@ -1,15 +1,11 @@
-Contains a string with the reason why the game is over.
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > GameOverReasonPacket
 
-The wireshark dump looks like this:
+_Packet type:_ ``0xf754c8fe``, _message type:_ ``0x14``, _direction:_ in
 
+Provides the reason why the game ended.
 
-`ef be ad de 9c 00 00 00  01 00 00 00 00 00 00 00 ........ ........`
-`88 00 00 00 fe c8 54 f7  14 00 00 00 0d 00 00 00 ......T. ........`
-`47 00 41 00 4d 00 45 00  20 00 52 00 45 00 53 00 G.A.M.E.  .R.E.S.`
-`55 00 4c 00 54 00 53 00  00 00 2f 00 00 00 47 00 U.L.T.S. ../...G.`
-`61 00 6d 00 65 00 20 00  65 00 6e 00 64 00 65 00 a.m.e. . e.n.d.e.`
-`64 00 20 00 62 00 65 00  63 00 61 00 75 00 73 00 d. .b.e. c.a.u.s.`
-`65 00 20 00 74 00 68 00  65 00 20 00 73 00 69 00 e. .t.h. e. .s.i.`
-`6d 00 75 00 6c 00 61 00  74 00 69 00 6f 00 6e 00 m.u.l.a. t.i.o.n.`
-`20 00 77 00 61 00 73 00  20 00 73 00 74 00 6f 00  .w.a.s.  .s.t.o.`
-`70 00 70 00 65 00 64 00  2e 00 00 00             p.p.e.d. ....    `
+# Payload
+# Unknown (int)
+
+# Text (string array)
+Text describing why the game ended. Each string is one line.
