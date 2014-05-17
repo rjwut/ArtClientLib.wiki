@@ -6,20 +6,22 @@ The known packet types are listed below. The type names are derived from API pro
 * [[BeamFiredPacket|Artemis Packet Protocol: BeamFiredPacket]] (``0xb83fd2c4``)
 * [[CommsIncomingPacket|Artemis Packet Protocol: CommsIncomingPacket]] (``0xd672c35f``)
 * [[DestroyObjectPacket|Artemis Packet Protocol: DestroyObjectPacket]] (``0xcc5a3e30``)
+* [[DifficultyPacket|Artemis Packet Protocol: DifficultyPacket]] (``0x3de66711``)
 * [[EngGridUpdatePacket|Artemis Packet Protocol: EngGridUpdatePacket]] (``0x077e9f3c``)
 * [[IncomingAudioPacket|Artemis Packet Protocol: IncomingAudioPacket]] (``0xae88e058``)
 * [[IntelPacket|Artemis Packet Protocol: IntelPacket]] (``0xee665279``)
 * Game message packet (``0xf754c8fe``)
 * ... [[AllShipSettingsPacket|Artemis Packet Protocol: AllShipSettingsPacket]] (subtype ``0x0f``)
-* ... [[GameMessagePacket|Artemis Packet Protocol: GameMessagePacket]] (subtypes ``0x06`` and ``0x0a``)
+* ... [[GameMessagePacket|Artemis Packet Protocol: GameMessagePacket]] (subtype ``0x0a``)
+* ... [[GameOverPacket|Artemis Packet Protocol: GameOverPacket]] (subtype ``0x06``)
+* ... [[GameOverReasonPacket|Artemis Packet Protocol: GameOverReasonPacket]] (subtype ``0x14``)
+* ... [[GameOverStats|Artemis Packet Protocol: GameOverStats]] (subtype ``0x15``)
 * ... [[GameStartPacket|Artemis Packet Protocol: GameStartPacket]] (subtype ``0x00``)
 * ... [[JumpStatusPacket|Artemis Packet Protocol: JumpStatusPacket]] (subtypes ``0x0c`` and ``0x0d``)
 * ... [[KeyCaptureTogglePacket|Artemis Packet Protocol: KeyCaptureTogglePacket]] (subtype ``0x11``)
 * ... [[PlayerShipDamagePacket|Artemis Packet Protocol: PlayerShipDamagePacket]] (subtype ``0x05``)
 * ... [[SkyboxPacket|Artemis Packet Protocol: SkyboxPacket]] (subtype ``0x09``)
 * ... [[SoundEffectPacket|Artemis Packet Protocol: SoundEffectPacket]] (subtype ``0x03``)
-* ... [[GameOverReasonPacket|Artemis Packet Protocol: GameOverReasonPacket]] (subtype ``0x14``)
-* ... [[GameOverStats|Artemis Packet Protocol: GameOverStats]] (subtype ``0x15``)
 * Object status update packet (``0x80803df9``):
 * ... [[DroneUpdatePacket|Artemis Packet Protocol: DroneUpdatePacket]] (subtype ``0x10``)
 * ... [[EngPlayerUpdatePacket|Artemis Packet Protocol: EngPlayerUpdatePacket]] (subtype ``0x03``)
@@ -33,7 +35,6 @@ The known packet types are listed below. The type names are derived from API pro
 * [[StationStatusPacket|Artemis Packet Protocol: StationStatusPacket]] (``0x19c6e2d4``)
 * [[VersionPacket|Artemis Packet Protocol: VersionPacket]] (``0xe548e74a``)
 * [[WelcomePacket|Artemis Packet Protocol: WelcomePacket]] (``0x6d04b3da``)
-* [[DifficultyPacket|Artemis Packet Protocol: DifficultyPacket]] (``0x3de66711``)
 * Unknown:
 * ... ``0xf754c8fe`` subtype ``0x07``: Contains three floats: map cordinates of vessels with special abilities. Could relate to cloak/decloak graphical effects.
 * ... ``0xf754c8fe`` subtype ``0x08``: Contains a single float value, typically values of 0, 50 or 100, seems to relate to SoundEffectPackets.
@@ -78,4 +79,4 @@ The known packet types are listed below. The type names are derived from API pro
 * ... [[HelmSetImpulsePacket|Artemis Packet Protocol: HelmSetImpulsePacket]] (subtype ``0x00``)
 * ... [[HelmSetSteeringPacket|Artemis Packet Protocol: HelmSetSteeringPacket]] (subtype ``0x01``)
 * Unknown
-* ... ``0xc2bee72e``: Possibly related to Weapons station
+* ... ``0xc2bee72e``: Possibly related to weapons station
