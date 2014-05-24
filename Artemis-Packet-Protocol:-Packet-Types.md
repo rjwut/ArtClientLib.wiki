@@ -15,7 +15,7 @@ The known packet types are listed below. The type names are derived from API pro
 * ... [[GameMessagePacket|Artemis Packet Protocol: GameMessagePacket]] (subtype ``0x0a``)
 * ... [[GameOverPacket|Artemis Packet Protocol: GameOverPacket]] (subtype ``0x06``)
 * ... [[GameOverReasonPacket|Artemis Packet Protocol: GameOverReasonPacket]] (subtype ``0x14``)
-* ... [[GameOverStats|Artemis Packet Protocol: GameOverStats]] (subtype ``0x15``)
+* ... [[GameOverStatsPacket|Artemis Packet Protocol: GameOverStatsPacket]] (subtype ``0x15``)
 * ... [[GameStartPacket|Artemis Packet Protocol: GameStartPacket]] (subtype ``0x00``)
 * ... [[JumpStatusPacket|Artemis Packet Protocol: JumpStatusPacket]] (subtypes ``0x0c`` and ``0x0d``)
 * ... [[KeyCaptureTogglePacket|Artemis Packet Protocol: KeyCaptureTogglePacket]] (subtype ``0x11``)
