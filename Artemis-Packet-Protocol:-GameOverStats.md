@@ -1,48 +1,24 @@
-It seems to contain an array of strings and numbers, them being the statistics for the game that just ended.
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > GameOverStatsPacket
 
-The wireshark dump looks like this:
+_Packet type:_ ``0xf754c8fe``, _message type:_ ``0x15``, _direction:_ in
 
-`ef be ad de 28 01 00 00  01 00 00 00 00 00 00 00 ....(... ........`
-`14 01 00 00 fe c8 54 f7  15 00 00 00 00 00 00 00 ......T. ........`
-`00 00 12 00 00 00 45 00  6e 00 65 00 6d 00 69 00 ......E. n.e.m.i.`
-`65 00 73 00 20 00 64 00  65 00 73 00 74 00 72 00 e.s. .d. e.s.t.r.`
-`6f 00 79 00 65 00 64 00  00 00 00 00 00 00 00 14 o.y.e.d. ........`
-`00 00 00 45 00 6e 00 65  00 6d 00 69 00 65 00 73 ...E.n.e .m.i.e.s`
-`00 20 00 73 00 75 00 72  00 72 00 65 00 6e 00 64 . .s.u.r .r.e.n.d`
-`00 65 00 72 00 65 00 64  00 00 00 00 07 00 00 00 .e.r.e.d ........`
-`11 00 00 00 45 00 6e 00  65 00 6d 00 69 00 65 00 ....E.n. e.m.i.e.`
-`73 00 20 00 73 00 75 00  72 00 76 00 69 00 76 00 s. .s.u. r.v.i.v.`
-`65 00 64 00 00 00 00 00  00 00 00 10 00 00 00 42 e.d..... .......B`
-`00 61 00 73 00 65 00 73  00 20 00 64 00 65 00 73 .a.s.e.s . .d.e.s`
-`00 74 00 72 00 6f 00 79  00 65 00 64 00 00 00 00 .t.r.o.y .e.d....`
-`04 00 00 00 0f 00 00 00  42 00 61 00 73 00 65 00 ........ B.a.s.e.`
-`73 00 20 00 73 00 75 00  72 00 76 00 69 00 76 00 s. .s.u. r.v.i.v.`
-`65 00 64 00 00 00 00 00  00 00 00 14 00 00 00 4e e.d..... .......N`
-`00 50 00 43 00 20 00 53  00 68 00 69 00 70 00 73 .P.C. .S .h.i.p.s`
-`00 20 00 64 00 65 00 73  00 74 00 72 00 6f 00 79 . .d.e.s .t.r.o.y`
-`00 65 00 64 00 00 00 ce                          .e.d.... `
-`ef be ad de 8d 01 00 00  01 00 00 00 00 00 00 00 ........ ........`
-`79 01 00 00 fe c8 54 f7  15 00 00 00 01 00 00 00 y.....T. ........`
-`00 00 13 00 00 00 4e 00  50 00 43 00 20 00 53 00 ......N. P.C. .S.`
-`68 00 69 00 70 00 73 00  20 00 73 00 75 00 72 00 h.i.p.s.  .s.u.r.`
-`76 00 69 00 76 00 65 00  64 00 00 00 00 00 00 00 v.i.v.e. d.......`
-`00 13 00 00 00 50 00 6c  00 61 00 79 00 65 00 72 .....P.l .a.y.e.r`
-`00 20 00 62 00 65 00 61  00 6d 00 73 00 20 00 66 . .b.e.a .m.s. .f`
-`00 69 00 72 00 65 00 64  00 00 00 00 00 00 00 00 .i.r.e.d ........`
-`17 00 00 00 50 00 6c 00  61 00 79 00 65 00 72 00 ....P.l. a.y.e.r.`
-`20 00 74 00 6f 00 72 00  70 00 65 00 64 00 6f 00  .t.o.r. p.e.d.o.`
-`65 00 73 00 20 00 66 00  69 00 72 00 65 00 64 00 e.s. .f. i.r.e.d.`
-`00 00 00 00 00 00 00 19  00 00 00 53 00 75 00 63 ........ ...S.u.c`
-`00 63 00 65 00 73 00 73  00 66 00 75 00 6c 00 20 .c.e.s.s .f.u.l. `
-`00 64 00 6f 00 63 00 6b  00 20 00 61 00 74 00 74 .d.o.c.k . .a.t.t`
-`00 65 00 6d 00 70 00 74  00 73 00 00 00 00 00 00 .e.m.p.t .s......`
-`00 00 14 00 00 00 41 00  6e 00 6f 00 6d 00 61 00 ......A. n.o.m.a.`
-`6c 00 69 00 65 00 73 00  20 00 63 00 6f 00 6c 00 l.i.e.s.  .c.o.l.`
-`6c 00 65 00 63 00 74 00  65 00 64 00 00 00 00 00 l.e.c.t. e.d.....`
-`00 00 00 11 00 00 00 4d  00 69 00 6e 00 65 00 20 .......M .i.n.e. `
-`00 64 00 65 00 74 00 6f  00 6e 00 61 00 74 00 69 .d.e.t.o .n.a.t.i`
-`00 6f 00 6e 00 73 00 00  00 00 00 00 00 00 1d 00 .o.n.s.. ........`
-`00 00 4d 00 69 00 73 00  73 00 69 00 6f 00 6e 00 ..M.i.s. s.i.o.n.`
-`20 00 64 00 75 00 72 00  61 00 74 00 69 00 6f 00  .d.u.r. a.t.i.o.`
-`6e 00 20 00 28 00 20 00  6d 00 69 00 6e 00 75 00 n. .(. . m.i.n.u.`
-`74 00 65 00 73 00 20 00  29 00 00 00 ce          t.e.s. . )....`
+Provides endgame statistics.
+
+# Payload
+## Message type (int)
+Always ``0x15``.
+
+## Column index (byte)
+Stats are presented in vertical columns; each packet contains one column of stats data. This fields is the index for this column of data. In practice, there are only two possible values: ``0x00`` and ``0x01``.
+
+## Stat array
+The remaining bytes in the packet is an array, where each element constitutes a row in the stats column. Each contains the following values:
+
+### Delimiter (byte)
+If this byte is ``0x00``, then a new row of data follows; if it's ``0xce``, the most recently read row was the last one.
+
+### Value (int)
+The numeric value for this statistic.
+
+### Label (string)
+The description for this statistic.
