@@ -16,8 +16,7 @@ Notifies the client that beam weapon has been fired.
   ?? observed only values of 1200 (from Artemis) and 100 (from enemy).
 
 # Beam port (int)
- For ships with more than one beam port / beam emitter / gun (think "firing arcs"), from which one did the beam originate from.
- These are linked to the order of the `<beam_port>`s in shipData.xml. For example, in a TNS light cruiser, 0 means the starboard firing arc, and 1 the portside firing arc; in a kralien dreadnaught 2 is the aft firing arc.
+For ships with more than one beam port / beam emitter / gun (think "firing arcs"), this field indicates the index of the port from which the beamed originated. These are linked to the order of the `<beam_port>` entries in shipData.xml. For example, in a TSN Light Cruiser, `0x00` means the starboard firing arc, and `0x01` the port firing arc; in a Kralien Dreadnaught, `0x02` is the aft firing arc.
 
 # Unknown (int)
  ?? observed values only of 1 and 4.
@@ -32,18 +31,13 @@ Notifies the client that beam weapon has been fired.
  The ID of the object which was struck by the beam.
 
 # Impact point relative X coordinate (float)
- Artemis calculates the impact point relative to the center of the target (e.g. for rendering the explosion and making sure the beam will fly towards exactly the point on the hull that the weapons officer was shooting at. This might mean that beams can curve their trajectory while flying).
-
- Units seem to be meters (or whatever unit distance is measured in).
-
- A negative value means an impact on the target's starboard. A positive value means impact on portside.
-
-# Impact point relative Z coordinate (float)
- A positive value means an impact on the target's topside, a negative value means underside (belly or belowdecks).
+The X-coordinate (relative to the center of the target) of the impact point. This is used to determine the endpoint for the beam. A negative value means an impact on the target's starboard; a positive value means an impact on the target's port.
 
 # Impact point relative Y coordinate (float)
- A positive value means an impact on the target's fore, a negative value means aft.  
- 
+The Y-coordinate (relative to the center of the target) of the impact point. This is used to determine the endpoint for the beam. A negative value means an impact on the target's ventral (bottom) side; a positive value means an impact on the target's dorsal (top) side.
+
+# Impact point relative Z coordinate (float)
+The Z-coordinate (relative to the center of the target) of the impact point. This is used to determine the endpoint for the beam. A negative value means an impact on the target's aft; a positive value means an impact on the target's fore.
 
 # Mode (int)
- 0 when shooting in auto mode, 1 when shooting in manual mode.
+Indicates whether the beam was auto-fired (`0x00`) or manually-fired (`0x01`).
