@@ -7,3 +7,5 @@ Informs clients of the difficulty level when starting or connecting to a game.
 # Payload
 ## Difficulty (int)
 The difficulty level (a value from 1 to 11)
+
+## Unknown (10 bytes)
