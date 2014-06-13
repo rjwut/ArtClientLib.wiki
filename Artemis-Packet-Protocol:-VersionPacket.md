@@ -11,7 +11,7 @@ The value of this can vary, even when connecting to the same version of the serv
 ## Version (legacy) (float)
 **DEPRECATED since version 2.1**
 
-The version of Artemis running on the server. If the client doesn't support the given version, it should disconnect. This field is deprecated as of Artemis 2.1; its value should be ignored unless there are no more bytes after it in the packet.
+The version of Artemis running on the server. If the client doesn't support the given version, it should disconnect. This field is deprecated as of Artemis 2.1; it is still sent by the server, but client should ignore its value unless there are no more bytes after it in the packet.
 
 ## Version (3 ints)
 _Since version 2.1_
