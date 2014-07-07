@@ -101,9 +101,9 @@ _Note: Elite abilities can stack, in which case the values are ORed together. Fo
 * ``0x00``: Seige
 * ``0x01``: Single Front
 * ``0x02``: Double Front
-* ``0x03``: Deep Strike
-* ``0x04``: Peacetime
-* ``0x05``: Border War
+* ``0x03``: Deep Strike _(since version 2.1)_
+* ``0x04``: Peacetime _(since version 2.1)_
+* ``0x05``: Border War _(since version 2.1)_
 
 # Main screen view
 * ``0x00``: fore
