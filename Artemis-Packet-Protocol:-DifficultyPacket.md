@@ -8,4 +8,5 @@ Informs clients of the difficulty level when starting or connecting to a game.
 ## Difficulty (int)
 The difficulty level (a value from 1 to 11)
 
-## Unknown (10 bytes)
+## Game type (int)
+A value indicating the type of game. Applies only to solo and co-op games, field is present but value is undefined for PvP and scripted games. See [[Enumerations|Artemis Packet Protocol: Enumerations]], Game type.
