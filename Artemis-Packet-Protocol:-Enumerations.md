@@ -97,6 +97,14 @@ _Note: Elite abilities can stack, in which case the values are ORed together. Fo
 * ``0x0200``: Anti-Torp
 * ``0x0400``: Shield Drain
 
+# Game type
+* ``0x00``: Seige
+* ``0x01``: Single Front
+* ``0x02``: Double Front
+* ``0x03``: Deep Strike
+* ``0x04``: Peacetime
+* ``0x05``: Border War
+
 # Main screen view
 * ``0x00``: fore
 * ``0x01``: port
