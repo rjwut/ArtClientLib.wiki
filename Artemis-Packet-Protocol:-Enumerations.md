@@ -177,3 +177,9 @@ _Modifications to the vesselData.xml file may result in changes to this list: sh
 * ``0x1771``: Biomech (Child)
 * ``0x1772``: Biomech (Adolescent)
 * ``0x1773``: Biomech (Adult)
+
+# Tube status
+* ``0x00``: Unloaded
+* ``0x01``: Loaded
+* ``0x02``: Loading
+* ``0x03``: Unloading
