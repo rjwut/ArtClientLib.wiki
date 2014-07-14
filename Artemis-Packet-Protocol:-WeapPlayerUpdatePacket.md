@@ -23,10 +23,10 @@ This array contains up to four byte elements. Each element gives how many of a p
 ## Unknown (bit 1.5, byte)
 
 ## Tube (un)load times (bits 1.6-2.3, array)
-This array contains up to six float elements. Each element gives the (un)load time for the corresponding tube.
+This array contains up to six float elements. Each element gives the (un)load time for the corresponding tube. This field should be ignored (even when present) if the tube's status is not loading or unloading.
 
 ## Tube status (bits 2.4-3.1, array)
 This array contains up to six byte elements. Each element indicates the occupation status of each tube, corresponding to the tube status values on the [[Enumerations|Artemis Packet Protocol: Enumerations]] page.
 
 ## Tube contents (bits 3.2-3.7, array)
-This array contains up to six byte elements. Each element indicates the type of ordnance in each tube. If the tube's status is UNLOADED, the tube is empty regardless of this field's value. Otherwise, the value corresponds to the ordnance values on the [[Enumerations|Artemis Packet Protocol: Enumerations]] page.
+This array contains up to six byte elements. Each element indicates the type of ordnance in each tube. If the tube's status is unloaded, the tube is empty, and this field should be ignored even when present. Otherwise, the value corresponds to the ordnance values on the [[Enumerations|Artemis Packet Protocol: Enumerations]] page.
