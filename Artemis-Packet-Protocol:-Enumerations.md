@@ -154,7 +154,15 @@ _Modifications to the vesselData.xml file may result in changes to this list: sh
 * ``0x0002``: TSN Battleship
 * ``0x0003``: TSN Missile Cruiser
 * ``0x0004``: TSN Dreadnought
-* ``0x03e8``: TSN Base
+* ``0x03e8``: Deep Space Base
+* ``0x03e9``: Civilian Base
+* ``0x03ea``: Command Base
+* ``0x03eb``: Industrial Base
+* ``0x03ec``: Science Base
+* ``0x03ed``: Kralien Base
+* ``0x03ee``: Arvonian Base
+* ``0x03ef``: Torgoth Base
+* ``0x03f0``: Skaraan Base
 * ``0x05dc``: Civilian Escort
 * ``0x05dd``: Civilian Destroyer
 * ``0x05de``: Civilian Science Vessel
