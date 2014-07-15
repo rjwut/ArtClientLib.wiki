@@ -8,8 +8,7 @@ The known packet types are listed below. The type names are derived from API pro
 * [[DestroyObjectPacket|Artemis Packet Protocol: DestroyObjectPacket]] (``0xcc5a3e30``)
 * [[DifficultyPacket|Artemis Packet Protocol: DifficultyPacket]] (``0x3de66711``)
 * [[EngGridUpdatePacket|Artemis Packet Protocol: EngGridUpdatePacket]] (``0x077e9f3c``)
-* [[IncomingAudioPacket|Artemis Packet Protocol: IncomingAudioPacket]] (``0xae88e058``)
-* [[IntelPacket|Artemis Packet Protocol: IntelPacket]] (``0xee665279``)
+* [[GameMasterMessagePacket|Artemis Packet Protocol: GameMasterMessagePacket]] (``0x809305a7``)
 * Game message packet (``0xf754c8fe``)
 * ... [[AllShipSettingsPacket|Artemis Packet Protocol: AllShipSettingsPacket]] (subtype ``0x0f``)
 * ... [[DmxMessagePacket|Artemis Packet Protocol: DmxMessagePacket]] (subtype ``0x10``)
@@ -23,6 +22,8 @@ The known packet types are listed below. The type names are derived from API pro
 * ... [[PlayerShipDamagePacket|Artemis Packet Protocol: PlayerShipDamagePacket]] (subtype ``0x05``)
 * ... [[SkyboxPacket|Artemis Packet Protocol: SkyboxPacket]] (subtype ``0x09``)
 * ... [[SoundEffectPacket|Artemis Packet Protocol: SoundEffectPacket]] (subtype ``0x03``)
+* [[IncomingAudioPacket|Artemis Packet Protocol: IncomingAudioPacket]] (``0xae88e058``)
+* [[IntelPacket|Artemis Packet Protocol: IntelPacket]] (``0xee665279``)
 * Object status update packet (``0x80803df9``):
 * ... [[DroneUpdatePacket|Artemis Packet Protocol: DroneUpdatePacket]] (subtype ``0x10``)
 * ... [[EngPlayerUpdatePacket|Artemis Packet Protocol: EngPlayerUpdatePacket]] (subtype ``0x03``)
