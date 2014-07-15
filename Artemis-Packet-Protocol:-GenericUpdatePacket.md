@@ -25,9 +25,9 @@ This field always appears to be present for torpedoes.
 
 ## Z position (bit 3, float)
 
-## Name (bit 4, string) (anomalies, black holes and monsters only)
+## Name (bit 4, string) (anomalies and monsters only)
 
-## Unknown (bit 4, 4 bytes) (mines, nebulae, torpedoes, and asteroids only)
+## Unknown (bit 4, 4 bytes) (black holes, mines, nebulae, torpedoes, and asteroids only)
 Might be a float, ranging from -1 to 1 for torpedoes.
 
 ## Unknown (bit 5, float)
