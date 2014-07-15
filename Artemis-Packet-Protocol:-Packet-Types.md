@@ -8,7 +8,6 @@ The known packet types are listed below. The type names are derived from API pro
 * [[DestroyObjectPacket|Artemis Packet Protocol: DestroyObjectPacket]] (``0xcc5a3e30``)
 * [[DifficultyPacket|Artemis Packet Protocol: DifficultyPacket]] (``0x3de66711``)
 * [[EngGridUpdatePacket|Artemis Packet Protocol: EngGridUpdatePacket]] (``0x077e9f3c``)
-* [[GameMasterMessagePacket|Artemis Packet Protocol: GameMasterMessagePacket]] (``0x809305a7``)
 * Game message packet (``0xf754c8fe``)
 * ... [[AllShipSettingsPacket|Artemis Packet Protocol: AllShipSettingsPacket]] (subtype ``0x0f``)
 * ... [[DmxMessagePacket|Artemis Packet Protocol: DmxMessagePacket]] (subtype ``0x10``)
@@ -46,6 +45,7 @@ The known packet types are listed below. The type names are derived from API pro
 # Client to Server
 * [[AudioCommandPacket|Artemis Packet Protocol: AudioCommandPacket]] (``0x6aadc57f``)
 * [[CommsOutgoingPacket|Artemis Packet Protocol: CommsOutgoingPacket]] (``0x574c4c4b``)
+* [[GameMasterMessagePacket|Artemis Packet Protocol: GameMasterMessagePacket]] (``0x809305a7``)
 * Ship action packet (``0x4c821d3c``)
 * ... [[CaptainSelectPacket|Artemis Packet Protocol: CaptainSelectPacket]] (subtype ``0x11``)
 * ... [[ClimbDivePacket|Artemis Packet Protocol: ClimbDivePacket]] (subtype ``0x1b``)
