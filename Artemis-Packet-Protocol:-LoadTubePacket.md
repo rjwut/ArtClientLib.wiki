@@ -13,3 +13,7 @@ Indicates which tube is to be loaded.
 
 ## Ordnance type (int)
 The type of ordnance to load into the tube. (see [[Enumerations|Artemis Packet Protocol: Enumerations]])
+
+## Unknown (int)
+
+## Unknown (int)
