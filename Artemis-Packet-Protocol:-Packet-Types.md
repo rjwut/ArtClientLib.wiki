@@ -12,6 +12,7 @@ The known packet types are listed below. The type names are derived from API pro
 * [[IntelPacket|Artemis Packet Protocol: IntelPacket]] (``0xee665279``)
 * Game message packet (``0xf754c8fe``)
 * ... [[AllShipSettingsPacket|Artemis Packet Protocol: AllShipSettingsPacket]] (subtype ``0x0f``)
+* ... [[DmxMessagePacket|Artemis Packet Protocol: DmxMessagePacket]] (subtype ``0x10``)
 * ... [[GameMessagePacket|Artemis Packet Protocol: GameMessagePacket]] (subtype ``0x0a``)
 * ... [[GameOverPacket|Artemis Packet Protocol: GameOverPacket]] (subtype ``0x06``)
 * ... [[GameOverReasonPacket|Artemis Packet Protocol: GameOverReasonPacket]] (subtype ``0x14``)
