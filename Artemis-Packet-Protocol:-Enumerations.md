@@ -9,12 +9,12 @@ When the protocol needs to refer to an item from a static list (enumeration), it
 * ``0x03``: D
 * ``0x04``: E
 
-# Bridge station status
+# Console status
 * ``0x00``: available
 * ``0x01``: yours
 * ``0x02``: unavailable
 
-# Bridge station type
+# Console type
 * ``0x00``: main screen
 * ``0x01``: helm
 * ``0x02``: weapons
@@ -116,8 +116,8 @@ _Note: Elite abilities can stack, in which case the values are ORed together. Fo
 
 # Object type
 * ``0x01``: player ship
-* ``0x02``: weapons bridge station
-* ``0x03``: engineering bridge station
+* ``0x02``: weapons console
+* ``0x03``: engineering console
 * ``0x04``: other ship (enemy or civilian)
 * ``0x05``: space station
 * ``0x06``: mine
