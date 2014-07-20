@@ -199,5 +199,7 @@ Add your listeners to both the client and server objects. In addition to perform
 
 If your proxy is only interested in certain packets, you can create listeners for just those packets, plus one listener for `RawPacket`. A `RawPacket` listener will be invoked whenever ArtClientLib receives a packet that it doesn't know how to parse, or that no other listeners are interested in receiving. This is more efficient, because ArtClientLib won't have to expend effort parsing these packets. Make sure all your listeners send received packets to the other connection; otherwise, your proxy will be "eating" packets and the other side won't get them.
 
+The example above isn't interested in doing anything with the packets other than printing out the raw bytes ir receives, so it invokes `setParsePackets(false)` on both connections. This causes ArtClientLib to not attempt to parse any of the packets it receives.
+
 ## Step 5: When one side disconnects, close the connection to the other side
 Listen for the `DisconnectEvent` from both sides. When you receive it from one side, invoke `ThreadedArtemisNetworkInterface.stop()` on the other connection (or both connections, if that's easier; calling `stop()` on an already closed connection has no effect).
