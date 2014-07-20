@@ -130,8 +130,10 @@ public class ArtemisProxy implements Runnable {
 			Socket skt = listener.accept();
 			System.out.println("Received connection from " + skt.getRemoteSocketAddress());
 			ThreadedArtemisNetworkInterface client = new ThreadedArtemisNetworkInterface(skt, ConnectionType.CLIENT);
+			client.setParsePackets(false);
 			System.out.println("Connecting to server at " + serverAddr + ":" + serverPort + "...");
 			ThreadedArtemisNetworkInterface server = new ThreadedArtemisNetworkInterface(serverAddr, serverPort);
+			server.setParsePackets(false);
 			new ProxyListener(server, client);
 			System.out.println("Connection established.");
 		} catch (IOException ex) {
