@@ -9,22 +9,6 @@ When the protocol needs to refer to an item from a static list (enumeration), it
 * ``0x03``: D
 * ``0x04``: E
 
-# Console status
-* ``0x00``: available
-* ``0x01``: yours
-* ``0x02``: unavailable
-
-# Console type
-* ``0x00``: main screen
-* ``0x01``: helm
-* ``0x02``: weapons
-* ``0x03``: engineering
-* ``0x04``: science
-* ``0x05``: communications
-* ``0x06``: observer
-* ``0x07``: captain's map
-* ``0x08``: game master
-
 # COMM messages
 To players:
 * ``0x00``: Yes.
@@ -77,6 +61,22 @@ To other ships:
 # Connection type
 * ``0x01``: server
 * ``0x02``: client
+
+# Console status
+* ``0x00``: available
+* ``0x01``: yours
+* ``0x02``: unavailable
+
+# Console type
+* ``0x00``: main screen
+* ``0x01``: helm
+* ``0x02``: weapons
+* ``0x03``: engineering
+* ``0x04``: science
+* ``0x05``: communications
+* ``0x06``: observer
+* ``0x07``: captain's map
+* ``0x08``: game master
 
 # Drive type
 * ``0x00``: warp
@@ -146,45 +146,6 @@ _Note: Elite abilities can stack, in which case the values are ORed together. Fo
 * ``0x05``: warp/jump drive
 * ``0x06``: fore shields
 * ``0x07``: aft shields
-
-# Ship type
-_Modifications to the vesselData.xml file may result in changes to this list: ship types can be added, removed or modified. This list reflects the ship types available in a stock Artemis install. Values are presented in big-endian order, as they would be written in Java source code. In the packets themselves, they are little-endian._
-* ``0x0000``: TSN Light Cruiser
-* ``0x0001``: TSN Scout
-* ``0x0002``: TSN Battleship
-* ``0x0003``: TSN Missile Cruiser
-* ``0x0004``: TSN Dreadnought
-* ``0x03e8``: Deep Space Base
-* ``0x03e9``: Civilian Base
-* ``0x03ea``: Command Base
-* ``0x03eb``: Industrial Base
-* ``0x03ec``: Science Base
-* ``0x03ed``: Kralien Base
-* ``0x03ee``: Arvonian Base
-* ``0x03ef``: Torgoth Base
-* ``0x03f0``: Skaraan Base
-* ``0x05dc``: Civilian Escort
-* ``0x05dd``: Civilian Destroyer
-* ``0x05de``: Civilian Science Vessel
-* ``0x05df``: Civilian Bulk Cargo
-* ``0x05e0``: Civilian Luxury Liner
-* ``0x05e1``: Civilian Transport
-* ``0x07d0``: Kralien Cruiser
-* ``0x07d1``: Kralien Battleship
-* ``0x07d2``: Kralien Dreadnought
-* ``0x0bb8``: Arvonian Fighter
-* ``0x0bb9``: Arvonian Light Carrier
-* ``0x0bba``: Arvonian Carrier
-* ``0x0fa0``: Torgoth Goliath
-* ``0x0fa1``: Torgoth Leviathan
-* ``0x0fa2``: Torgoth Behemoth
-* ``0x1388``: Skaraan Defiler
-* ``0x1389``: Skaraan Enforcer
-* ``0x138a``: Skaraan Executor
-* ``0x1770``: Biomech (Infant)
-* ``0x1771``: Biomech (Child)
-* ``0x1772``: Biomech (Adolescent)
-* ``0x1773``: Biomech (Adult)
 
 # Tube status
 * ``0x00``: Unloaded
