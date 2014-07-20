@@ -176,6 +176,7 @@ public class ArtemisProxy implements Runnable {
 			ConnectionType type = pkt.getConnectionType();
 			ArtemisNetworkInterface dest = type == ConnectionType.SERVER ? client : server;
 			dest.send(pkt);
+			System.out.println(type + "> " + pkt);
 		}
 	}
 }
