@@ -79,3 +79,122 @@ To send packets to the Artemis server, construct an instance of the appropriate 
 
 ## Step 5: Disconnect
 To disconnect from the Artemis server, invoke the `ThreadedArtemisNetworkInterface.stop()` method. Make sure you do this so that the send and receive threads will be terminated; otherwise, your application won't stop.
+
+# Sample Proxy Server
+The application below starts up a proxy Artemis server which accepts a connection from a single client, connects to the Artemis server on their behalf, and prints out all the traffic that passes between them.
+
+```java
+import java.io.IOException;
+import java.net.ServerSocket;
+import java.net.Socket;
+
+import net.dhleong.acl.enums.ConnectionType;
+import net.dhleong.acl.iface.ArtemisNetworkInterface;
+import net.dhleong.acl.iface.DisconnectEvent;
+import net.dhleong.acl.iface.Listener;
+import net.dhleong.acl.iface.ThreadedArtemisNetworkInterface;
+import net.dhleong.acl.protocol.RawPacket;
+
+public class ArtemisProxy implements Runnable {
+	public static void main(String[] args) {
+		String serverAddr = args[0];
+		int port = args.length > 1 ? Integer.parseInt(args[1]) : 2010;
+		new Thread(new ArtemisProxy(port, serverAddr)).start();
+	}
+
+	private int port;
+	private String serverAddr;
+	private int serverPort = 2010;
+	private PacketPersistingProxyDebugger debugger;
+
+	public ArtemisProxy(int port, String serverAddr) {
+		this.port = port;
+		int colonPos = serverAddr.indexOf(':');
+
+		if (colonPos == -1) {
+			this.serverAddr = serverAddr;
+		} else {
+			this.serverAddr = serverAddr.substring(0, colonPos);
+			serverPort = Integer.parseInt(serverAddr.substring(colonPos + 1));
+		}
+	}
+
+	@Override
+	public void run() {
+		ServerSocket listener = null;
+
+		try {
+			listener = new ServerSocket(this.port, 0);
+			listener.setSoTimeout(0);
+			System.out.println("Listening for connections on port " + this.port + "...");
+			Socket skt = listener.accept();
+			System.out.println("Received connection from " + skt.getRemoteSocketAddress());
+			ThreadedArtemisNetworkInterface client = new ThreadedArtemisNetworkInterface(skt, ConnectionType.CLIENT);
+			System.out.println("Connecting to server at " + serverAddr + ":" + serverPort + "...");
+			ThreadedArtemisNetworkInterface server = new ThreadedArtemisNetworkInterface(serverAddr, serverPort);
+			new ProxyListener(server, client);
+			System.out.println("Connection established.");
+		} catch (IOException ex) {
+			ex.printStackTrace();
+		} finally {
+			if (listener != null && !listener.isClosed()) {
+				try {
+					listener.close();
+				} catch (IOException ex) {
+					ex.printStackTrace();
+				}
+			}
+		}
+	}
+
+	public class ProxyListener {
+		private ArtemisNetworkInterface server;
+		private ArtemisNetworkInterface client;
+
+		private ProxyListener(ArtemisNetworkInterface server, ArtemisNetworkInterface client) {
+			this.server = server;
+			this.client = client;
+			server.addListener(this);
+			client.addListener(this);
+			server.start();
+			client.start();
+		}
+
+		@Listener
+		public void onDisconnect(DisconnectEvent event) {
+			server.stop();
+			client.stop();
+			System.out.println("Disconnect: " + event);
+
+			if (event.getException() != null) {
+				event.getException().printStackTrace();
+			}
+		}
+
+		@Listener
+		public void onPacket(RawPacket pkt) {
+			ConnectionType type = pkt.getConnectionType();
+			ArtemisNetworkInterface dest = type == ConnectionType.SERVER ? client : server;
+			dest.send(pkt);
+		}
+	}
+}
+```
+
+# Creating an Artemis proxy server
+## Step 1: Listen for a client connection
+Open a `ServerSocket` on the desired port, then call `accept()` on it to listen for a connecting client. The `accept()` method will block until a client connects or it times out, and return a `Socket` object when the client connects. You can set the timeout by calling `ServerSocket.setSoTimeout()`; passing in `0` will cause it to wait indefinitely for a connection.
+
+## Step 2: Wrap the client `Socket` in a `ThreadedArtemisNetworkInterface` object
+`ThreadedArtemisNetworkInterface` has a constructor that accepts a `Socket` and a `ConnectionType` (`CLIENT` in this case). The resulting object will be responsible for managing the connection to the client.
+
+## Step 3: Connect to the Artemis server
+This is done exactly the same way as you would for creating an Artemis client, as documented above. You now have two `ThreadedArtemisNetworkInterface` objects: one for the client and one for the server.
+
+## Step 4: Add listeners and pass through all packets
+Add your listeners to both the client and server objects. In addition to performing any additional operations your proxy may want to do, it's important to ensure that every packet that gets received is passed through to the other connection. There are two ways to do this. One way is to simply listen for `ArtemisPacket`; this will notify your listener about every packet received, which you can then pass to the other connection.
+
+If your proxy is only interested in certain packets, you can create listeners for just those packets, plus one listener for `RawPacket`. A `RawPacket` listener will be invoked whenever ArtClientLib receives a packet that it doesn't know how to parse, or that no other listeners are interested in receiving. This is more efficient, because ArtClientLib won't have to expend effort parsing these packets. Make sure all your listeners send received packets to the other connection; otherwise, your proxy will be "eating" packets and the other side won't get them.
+
+## Step 5: When one side disconnects, close the connection to the other side
+Listen for the `DisconnectEvent` from both sides. When you receive it from one side, invoke `ThreadedArtemisNetworkInterface.stop()` on the other connection (or both connections, if that's easier; calling `stop()` on an already closed connection has no effect).
