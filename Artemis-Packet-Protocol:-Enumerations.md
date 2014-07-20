@@ -68,15 +68,17 @@ To other ships:
 * `0x02`: unavailable
 
 # Console type
+_Note: Before Artemis 2.1, the data console did not exist, so the values of the subsequent stations was one less (e.g. observer was `0x06`)._
 * `0x00`: main screen
 * `0x01`: helm
 * `0x02`: weapons
 * `0x03`: engineering
 * `0x04`: science
 * `0x05`: communications
-* `0x06`: observer
-* `0x07`: captain's map
-* `0x08`: game master
+* `0x06`: data
+* `0x07`: observer
+* `0x08`: captain's map
+* `0x09`: game master
 
 # Drive type
 * `0x00`: warp
