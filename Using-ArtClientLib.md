@@ -1,5 +1,4 @@
 [[Home]] > Using ArtClientLib
-
 # Sample Client
 This simple application connects to an Artemis server as a science console and prints out information on every packet it receives:
 
@@ -203,3 +202,12 @@ The example above isn't interested in doing anything with the packets other than
 
 ## Step 5: When one side disconnects, close the connection to the other side
 Listen for the `DisconnectEvent` from both sides. When you receive it from one side, invoke `ThreadedArtemisNetworkInterface.stop()` on the other connection (or both connections, if that's easier; calling `stop()` on an already closed connection has no effect).
+
+# Tracking World State
+The most frequently received packets from the server are ones which provide updates on the status of objects in the game world. These updates typically contain only that information which has changed, not the complete state of the object. The `SystemManager` class aggregates the received updates in order to provide an up-to-the-moment view of the game world. To use it, simply construct a new `SystemManager` and add it as a listener to your `ThreadedArtemisNetworkInterface`; it has several listener methods which collect the relevant packets to build the game world. You can then use the various `get*()` methods to retrieve game state from the `SystemManager`.
+
+# Reading `vesselData.xml`
+The `VesselData` class allows you to access the information about the vessels and factions in the game. 
+By default, ArtClientLib assumes that you have a stock Artemis install. However, the user may have a mod installed that makes changes to the `vesselData.xml` file. To allow your application to correctly reflect a mod's changes, you can use the `VesselData.load()` static method, passing in the path to the Artemis install. This should be done before you attempt to read any information from `VesselData` or connect to other machines.
+
+Invoke the `VesselData.get()` static method to get the `VesselData` instance. This is a singleton that exposes the information in the `vesselData.xml` file. From there, you can invoke `getFaction(int)` or `getVessel(int)` to retrieve the `Faction` or `Vessel` with the corresponding ID. You should make sure that your code deals gracefully with the possibility that no `Faction` or `Vessel` with the given ID exists (in which case, the `get*()` methods will return `null`). For example, if the user's `vesselData.xml` file doesn't match the server's, this can occur.
