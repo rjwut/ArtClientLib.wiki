@@ -6,7 +6,7 @@ Sets the amount of energy to be allocated to a system.
 
 # Payload
 ## Action type (int)
-Always ``0x03``.
+Always ``0x04``.
 
 ## Value (float)
 The amount of energy to allocate to the system (0.0 to 1.0 inclusive). Normal energy level is 0.333.
