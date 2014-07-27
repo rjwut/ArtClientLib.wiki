@@ -1,6 +1,6 @@
 [[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > EngSetEnergyPacket
 
-_Packet type:_ ``0x0351a5ac``, _subtype:_ ``0x03``, direction: out
+_Packet type:_ ``0x0351a5ac``, _subtype:_ ``0x04``, direction: out
 
 Sets the amount of energy to be allocated to a system.
 
