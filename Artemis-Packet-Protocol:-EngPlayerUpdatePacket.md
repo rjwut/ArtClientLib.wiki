@@ -18,8 +18,8 @@ This bit field indicates what field values are in this packet. This allows packe
 
 Bytes:
 
-1. Heat (float values)
-2. Energy allocation (float values)
+1. Heat (float values, 0 = no heat, 1 = max heat)
+2. Energy allocation (float values, 0 = no energy, 1 = max energy)
 3. Coolant (byte values)
 4. unused?
 
