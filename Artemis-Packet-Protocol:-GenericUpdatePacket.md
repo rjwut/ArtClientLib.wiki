@@ -1,11 +1,11 @@
 [[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > GenericUpdatePacket
 
-_Packet type:_ ``0x80803df9``, _subtypes:_ ``0x06``, ``0x07``, ``0x0a``-``0x0c``, ``0x0e``, _direction:_ in
+_Packet type:_ `0x80803df9`, _subtypes:_ `0x06`, `0x07`, `0x0a`-`0x0c`, `0x0e`, _direction:_ in
 
 This packet updates the status of miscellaneous objects (mines, anomalies, torpedoes, black holes, asteroids, and monsters).
 
 # Payload
-The payload consists of an array of object entries. Parsing continues in a loop until the end of the packet is reached, or the object type byte is ``0x00``. The fields for each object entry are in the following order:
+The payload consists of an array of object entries. Parsing continues in a loop until the end of the packet is reached, or the object type byte is `0x00`. The fields for each object entry are in the following order:
 
 ## Object type (byte)
 Indicates the type of object being updated by this entry (see: [[Enumerations|Artemis Packet Protocol: Enumerations]]). Only mines, anomalies, torpedoes, black holes, asteroids, and monsters are handled by this packet class; other object types have their own packet classes.
