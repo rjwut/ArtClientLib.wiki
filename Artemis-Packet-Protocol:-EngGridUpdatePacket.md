@@ -19,7 +19,7 @@ This contains a list of system nodes, terminated with ``0xff``. Each system node
 4. Damage (float)
 
 ## DAMCON team status (array)
-This contains a list of DAMCON teams, terminated with ``0xfe``. Each DAMCON team is formatted as follows:
+This contains a list of DAMCON teams, terminated with ``0xff``. Each DAMCON team is formatted as follows:
 
 1. Team number (byte, this value minus ``0x0a``)
 2. Goal X coordinate (int)
