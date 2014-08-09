@@ -28,8 +28,8 @@ Bases only have one shield, but all shielded objects in Artemis are encoded with
 ## Index (bit 1.4, int)
 The index of this base. Each base will have a unique index from 0 to (number of bases - 1). In a standard solo game, DS1 is 0, DS2 is 1, etc.
 
-## Unknown (bit 1.5, 4 bytes)
-Believed to be the vessel type ID, as found in `vesselData.xml`.
+## Vessel type (bit 1.5, 4 bytes)
+The vessel type ID, as found in `vesselData.xml`.
 
 ## X position (bit 1.6, float)
 
