@@ -6,7 +6,7 @@ Directs a DAMCON team to go to a particular grid location on the ship.
 
 # Payload
 ## Action type (int)
-Always ``0x03``.
+Always ``0x04``.
 
 ## Team number (int)
 The number assigned to the team (0 to 2 inclusive).
