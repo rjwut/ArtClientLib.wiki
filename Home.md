@@ -4,7 +4,7 @@ Please read the [disclaimer](https://github.com/rjwut/ArtClientLib/wiki/Disclaim
 
 * [[Getting ArtClientLib]]
 * [[Using ArtClientLib]]
-* [Development Milestones](https://github.com/rjwut/ArtClientLib/issues/milestones)
+* [Development Milestones](https://github.com/rjwut/ArtClientLib/milestones)
 * [[Known Issues]]
 * [[Contributing to ArtClientLib]]
 * [[Artemis Packet Protocol]]
