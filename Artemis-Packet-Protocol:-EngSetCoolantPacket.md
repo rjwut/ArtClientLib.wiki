@@ -13,3 +13,9 @@ A value indicating which system's coolant level is being adjusted. (see [[Enumer
 
 ## Value (int)
 The number of coolant units to allocate to the system (0 to 8 inclusive).
+
+## Unused (int)
+Value 0
+
+## Unused (int)
+Value 0
