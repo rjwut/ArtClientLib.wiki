@@ -48,6 +48,7 @@ The known packet types are listed below. The type names are derived from API pro
 * ... [[ClimbDivePacket|Artemis Packet Protocol: ClimbDivePacket]] (subtype `0x1b`)
 * ... [[EngSetAutoDamconPacket|Artemis Packet Protocol: EngSetAutoDamconPacket]] (subtype `0x0c`)
 * ... [[FireTubePacket|Artemis Packet Protocol: FireTubePacket]] (subtype `0x08`)
+* ... [[GameMasterSelectPacket|Artemis Packet Protocol: GameMasterSelectPacket]] (subtype `0x12`)
 * ... [[HelmRequestDockPacket|Artemis Packet Protocol: HelmRequestDockPacket]] (subtype `0x07`)
 * ... [[HelmSetWarpPacket|Artemis Packet Protocol: HelmSetWarpPacket]] (subtype `0x00`)
 * ... [[HelmToggleReversePacket|Artemis Packet Protocol: HelmToggleReversePacket]] (subtype `0x18`)
