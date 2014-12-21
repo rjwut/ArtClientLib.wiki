@@ -88,4 +88,4 @@ The known packet types are listed below. The type names are derived from API pro
 * `0xf5821226`: Emitted frequently, but no apparent purpose (contains no additional data). Heartbeat packet, perhaps?
 
 ## Client to Server
-* `0xc2bee72e`: Possibly related to weapons console
+* `0xc2bee72e`: Manual beam fire packet
