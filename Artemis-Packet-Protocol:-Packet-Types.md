@@ -42,6 +42,7 @@ The known packet types are listed below. The type names are derived from API pro
 # Client to Server
 * [[AudioCommandPacket|Artemis Packet Protocol: AudioCommandPacket]] (`0x6aadc57f`)
 * [[CommsOutgoingPacket|Artemis Packet Protocol: CommsOutgoingPacket]] (`0x574c4c4b`)
+* [[FireBeamPacket|Artemis Packet Protocol: FireBeamPacket]] (`0xc2bee72e`)
 * [[GameMasterMessagePacket|Artemis Packet Protocol: GameMasterMessagePacket]] (`0x809305a7`)
 * Ship action packet (`0x4c821d3c`)
 * ... [[CaptainSelectPacket|Artemis Packet Protocol: CaptainSelectPacket]] (subtype `0x11`)
@@ -86,6 +87,3 @@ The known packet types are listed below. The type names are derived from API pro
 * `0xf754c8fe` subtype `0x08`: Contains a single float value, typically values of 0, 50 or 100, seems to relate to SoundEffectPackets.
 * `0x80803df9` subtype `0x00`
 * `0xf5821226`: Emitted frequently, but no apparent purpose (contains no additional data). Heartbeat packet, perhaps?
-
-## Client to Server
-* `0xc2bee72e`: Manual beam fire packet
