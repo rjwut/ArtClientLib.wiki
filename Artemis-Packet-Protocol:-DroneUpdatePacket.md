@@ -33,7 +33,9 @@ Might be a float related to pitch/yaw.
 
 ## Unknown (bit 1.8, int)
 
-## Unused? (bit 2.1)
+## Unknown (bit 2.1, float?)
+
+New in Artemis 2.1.5
 
 ## Unused? (bit 2.2)
 
