@@ -1,4 +1,4 @@
-[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > MainPlayerUpdatePacket
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > SetPerspectivePacket
 
 _Packet type:_ ``0xf754c8fe``, _message type:_ ``0x12``, _direction:_ in
 
