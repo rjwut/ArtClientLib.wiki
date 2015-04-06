@@ -20,6 +20,7 @@ The known packet types are listed below. The type names are derived from API pro
 * ... [[JumpStatusPacket|Artemis Packet Protocol: JumpStatusPacket]] (subtypes `0x0c` and `0x0d`)
 * ... [[KeyCaptureTogglePacket|Artemis Packet Protocol: KeyCaptureTogglePacket]] (subtype `0x11`)
 * ... [[PlayerShipDamagePacket|Artemis Packet Protocol: PlayerShipDamagePacket]] (subtype `0x05`)
+* ... [[SetPerspectivePacket|Artemis Packet Protocol: SetPerspectivePacket]] (subtype `0x12`)
 * ... [[SkyboxPacket|Artemis Packet Protocol: SkyboxPacket]] (subtype `0x09`)
 * ... [[SoundEffectPacket|Artemis Packet Protocol: SoundEffectPacket]] (subtype `0x03`)
 * [[IncomingAudioPacket|Artemis Packet Protocol: IncomingAudioPacket]] (`0xae88e058`)
