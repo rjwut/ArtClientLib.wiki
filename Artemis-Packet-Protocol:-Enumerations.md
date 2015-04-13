@@ -139,6 +139,10 @@ _Note: Elite abilities can stack, in which case the values are ORed together. Fo
 * `0x02`: mine
 * `0x03`: EMP
 
+# Perspective
+* `0x00`: first person
+* `0x01`: third person
+
 # Ship systems
 * `0x00`: beams
 * `0x01`: torpedoes
