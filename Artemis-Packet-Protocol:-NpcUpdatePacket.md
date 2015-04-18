@@ -19,7 +19,8 @@ This bit field indicates what field values are in this packet. This allows packe
 ## Name (bit 1.1, string)
 Name assigned to the enemy vessel.
 
-## Unknown (bit 1.2, float)
+## Throttle (bit 1.2, float)
+Values range from 0 (all stop) to 1 (full speed).
 
 ## Rudder (bit 1.3, float)
 Values range from 0 (full to port/left), 0.5 (rudder amidships), to 1 (full to starboard/right).
@@ -63,7 +64,8 @@ Indicates what type of ship this is. (see [[Enumerations|Artemis Packet Protocol
 
 ## Unknown (bit 3.5, short)
 
-## Unknown (bit 3.6, byte)
+## Fleet number (bit 3.6, byte)
+Corresponds to the fleet number, as would be set in a mission file.
 
 ## Elite abilities (bit 3.7, int)
 Contains a bit field describing the elite abilities this ship has (see [[Enumerations|Artemis Packet Protocol: Enumerations]]: Elite abilities). _Note: This seems to be completely accurate for ships that have elite abilities, but ships that don't still seem to have some bits enabled on this field, when one would expect that all bits should be off._
