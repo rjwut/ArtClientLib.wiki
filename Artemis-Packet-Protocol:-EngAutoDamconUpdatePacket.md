@@ -1,4 +1,4 @@
-[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > AutonomousDamconPacket
+[[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > EngAutoDamconUpdatePacket
 
 _Packet type:_ ``0xf754c8fe``, _message type:_ ``0x0b``, _direction:_ in
 
