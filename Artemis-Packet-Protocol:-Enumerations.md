@@ -154,7 +154,7 @@ _Note: Elite abilities can stack, in which case the values are ORed together. Fo
 * `0x07`: aft shields
 
 # Tube status
-* `0x00`: Unloaded
-* `0x01`: Loaded
-* `0x02`: Loading
-* `0x03`: Unloading
+* `0x00`: unloaded
+* `0x01`: loaded
+* `0x02`: loading
+* `0x03`: unloading
