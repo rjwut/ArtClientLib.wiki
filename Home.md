@@ -19,6 +19,7 @@ Various GitHub users have contributed to ArtClientLib by helping to discover and
 * [@huin](https://github.com/huin)
 * [@IvanSanchez](https://github.com/IvanSanchez)
 * [@karafelix](https://github.com/karafelix)
+* [@kiwi13cubed](https://github.com/kiwi13cubed)
 * [@mrfishie](https://github.com/mrfishie)
 * [@prophile](https://github.com/prophile)
 * [@russjudge](https://github.com/russjudge)
