@@ -79,6 +79,7 @@ The known packet types are listed below. The type names are derived from API pro
 * Ship action packet 3 (`0x0351a5ac`)
 * ... [[EngSetEnergyPacket|Artemis Packet Protocol: EngSetEnergyPacket]] (subtype `0x04`)
 * ... [[HelmJumpPacket|Artemis Packet Protocol: HelmJumpPacket]] (subtype `0x05`)
+* ... [[HelmSetClimbDivePacket|Artemis Packet Protocol: HelmSetClimbDivePacket]] (subtype `0x02`)
 * ... [[HelmSetImpulsePacket|Artemis Packet Protocol: HelmSetImpulsePacket]] (subtype `0x00`)
 * ... [[HelmSetSteeringPacket|Artemis Packet Protocol: HelmSetSteeringPacket]] (subtype `0x01`)
 * Unknown
