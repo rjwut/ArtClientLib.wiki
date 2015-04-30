@@ -11,4 +11,4 @@ Sets the desired pitch for the player ship.
 Always `0x02`.
 
 ## Pitch (float)
-`0.0` is level, `-1.0` is a hard climb, and `1.0` is a hard dive.
+Any value between `-1.0` and `1.0`, where `0.0` is level, `-1.0` is a hard climb, and `1.0` is a hard dive.
