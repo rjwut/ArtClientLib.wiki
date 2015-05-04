@@ -8,3 +8,4 @@ Because ArtClientLib is written in Java, hexadecimal values in this documentatio
 * [[Enumerations|Artemis Packet Protocol: Enumerations]]
 * [[Common packet structure|Artemis Packet Protocol: Common Packet Structure]]
 * [[Packet types|Artemis Packet Protocol: Packet Types]]
+* [[Game events|Artemis Packet Protocol: Game Events]]
