@@ -1,11 +1,11 @@
 [[Home]] > [[Artemis Packet Protocol]] > [[Packet Types|Artemis Packet Protocol: Packet Types]] > NpcUpdatePacket
 
-_Packet type:_ ``0x80803df9``, _subtype:_ ``0x04``, _direction:_ in
+_Packet type:_ ``0x80803df9``, _subtype:_ ``0x05`` (was subtype ``0x04`` prior to 2.1.5), _direction:_ in
 
 Provides updates on NPC ship status.
 
 # Payload
-The payload consists of an array of ship entries, followed by four null (``0x00``) bytes. Since the first byte of each ship is always ``0x04``, you'll know you've reached the end when you read the first byte and get ``0x00`` instead. The fields for each ship entry are in the following order:
+The payload consists of an array of ship entries, followed by four null (``0x00``) bytes. Since the first byte of each ship is always ``0x05`` (``0x04`` prior to 2.1.5), you'll know you've reached the end when you read the first byte and get ``0x00`` instead. The fields for each ship entry are in the following order:
 
 ## Object type (byte)
 Always ``0x04`` (other ship).
