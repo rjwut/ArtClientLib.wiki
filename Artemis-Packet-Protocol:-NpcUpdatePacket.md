@@ -8,7 +8,7 @@ Provides updates on NPC ship status.
 The payload consists of an array of ship entries, followed by four null (``0x00``) bytes. Since the first byte of each ship is always ``0x05`` (``0x04`` prior to 2.1.5), you'll know you've reached the end when you read the first byte and get ``0x00`` instead. The fields for each ship entry are in the following order:
 
 ## Object type (byte)
-Always ``0x04`` (other ship).
+Always ``0x05`` (other ship), or ``0x04`` prior to 2.1.5.
 
 ## Object ID (int)
 A unique identifier assigned to the object.
