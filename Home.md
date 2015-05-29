@@ -7,7 +7,7 @@ Please read the [disclaimer](https://github.com/rjwut/ArtClientLib/wiki/Disclaim
 * [Development Milestones](https://github.com/rjwut/ArtClientLib/milestones)
 * [[Known Issues]]
 * [[Contributing to ArtClientLib]]
-* [[Artemis Packet Protocol]]
+* [Protocol Documentation](https://artemis-nerds.github.io/protocol-docs)
 
 ## Acknowledgements
 Thanks to Thom Robertson and Incandescent Workshop for creating Artemis, and for so graciously tolerating the community's desire to tinker with their baby.
