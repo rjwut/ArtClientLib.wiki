@@ -1,6 +1,6 @@
 [[Home]] > Contributing to ArtClientLib
 
-Pull requests are welcome, especially those which can fill in any of the gaps in our knowledge of the Artemis protocol. The protocol as currently understood is documented [[here on the wiki|Artemis Packet Protocol]].
+Pull requests are welcome, especially those which can fill in any of the gaps in our knowledge of the Artemis protocol. The protocol as currently understood is documented [here](https://artemis-nerds.github.io/protocol-docs).
 
 # Packet Sniffing
 A packet sniffer such as [Wireshark](http://www.wireshark.org/) is useful for inspecting Artemis packets, as they come across the wire. The filter `tcp dst port 2010` will show you packets the client sends to the server; `tcp src port 2010` will show you packets the server sends to the client.
